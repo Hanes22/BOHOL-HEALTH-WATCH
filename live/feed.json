@@ -10,7 +10,7 @@
             }
         ]
     },
-    "max_seq": 29,
+    "max_seq": 30,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -56,6 +56,25 @@
         }
     },
     "items": [
+        {
+            "seq": 30,
+            "id": "boholanos-voice-alarm-over-dengue-response-61e08e0a",
+            "title": "Boholanos voice alarm over dengue response",
+            "date": "2026-11-29",
+            "category": "dengue",
+            "trust": "news",
+            "alert": "watch",
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY DAVE SUAN ALBARADO Concerns are being raised over the Bohol provincial government’s handling of a dengue outbreak that has... The post Boholanos voice alarm over dengue response appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/boholanos-voice-alarm-over-dengue-response/"
+            },
+            "notify": true,
+            "alertNote": "From a news report. Health officials have not confirmed this here."
+        },
         {
             "seq": 29,
             "id": "people-s-tribune-3cd93917",
