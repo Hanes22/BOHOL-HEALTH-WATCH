@@ -10,7 +10,7 @@
             }
         ]
     },
-    "max_seq": 28,
+    "max_seq": 29,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -56,6 +56,24 @@
         }
     },
     "items": [
+        {
+            "seq": 29,
+            "id": "people-s-tribune-3cd93917",
+            "title": "PEOPLE’S TRIBUNE ",
+            "date": "2026-11-29",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Why Is the Dengue Death Rate So High? By Atty. Arthur C. Yap Secretary of Agriculture (2004–2005, 2006–2010) · Member,... The post PEOPLE’S TRIBUNE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/peoples-tribune-8/"
+            },
+            "notify": true
+        },
         {
             "seq": 28,
             "id": "doh-undersecretary-domingo-visits-philippine-red-cross-bohol-56263c13",
