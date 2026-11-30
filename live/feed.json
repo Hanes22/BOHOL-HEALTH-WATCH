@@ -10,7 +10,7 @@
             }
         ]
     },
-    "max_seq": 31,
+    "max_seq": 32,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -56,6 +56,24 @@
         }
     },
     "items": [
+        {
+            "seq": 32,
+            "id": "dengue-surge-grips-provinces-as-cases-death-toll-mount-c59a8001",
+            "title": "Dengue surge grips provinces as cases, death toll mount",
+            "date": "2026-12-01",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "ILIGAN CITY—Rising dengue cases and deaths have prompted local governments in Misamis Oriental, Eastern Samar and Bohol to intensify prevention measures, including the indefinite suspension of in-person classes in one town. In Talisayan…",
+            "facts": [],
+            "source": {
+                "name": "Philippine Daily Inquirer",
+                "url": "https://newsinfo.inquirer.net/2349712/dengue-surge-grips-provinces-as-cases-death-toll-mount"
+            },
+            "notify": true
+        },
         {
             "seq": 31,
             "id": "bohol-governor-urges-public-cooperation-as-dengue-cases-clim-505553a6",
