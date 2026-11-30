@@ -10,7 +10,7 @@
             }
         ]
     },
-    "max_seq": 30,
+    "max_seq": 31,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -56,6 +56,24 @@
         }
     },
     "items": [
+        {
+            "seq": 31,
+            "id": "bohol-governor-urges-public-cooperation-as-dengue-cases-clim-505553a6",
+            "title": "Bohol governor urges public cooperation as dengue cases climb to 6,828",
+            "date": "2026-11-30",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Bohol Gov. Aris Aumentado has urged residents to actively participate in the campaign against dengue as cases in the province climbed to 6,828, with 54 deaths recorded as of Nov. 25.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/30/bohol-governor-urges-public-cooperation-as-dengue-cases-climb-to-6828/"
+            },
+            "notify": true
+        },
         {
             "seq": 30,
             "id": "boholanos-voice-alarm-over-dengue-response-61e08e0a",
