@@ -4,11 +4,9 @@
         "facebook": [
             {
                 "page": "BOHOL news",
-                "status": "ok",
-                "posts_checked": 6,
-                "results": {
-                    "unchanged": 6
-                }
+                "status": "error",
+                "http_status": 200,
+                "error": "No answer from Facebook."
             }
         ]
     },
