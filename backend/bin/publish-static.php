@@ -70,7 +70,8 @@ foreach ($tried as $feed) {
 }
 // Facebook Page posts, using a Page access token stored as the GitHub Actions secret FB_ACCESS_TOKEN.
 // Never put a real token in this public file.
-$fbToken = getenv('FB_ACCESS_TOKEN') ?: '';
+// Tokens never contain spaces, so line breaks picked up when the token was copied are removed.
+$fbToken = preg_replace('/\s+/', '', (string) getenv('FB_ACCESS_TOKEN')) ?? '';
 $facebookDebug = [];
 foreach (bhw_config()['facebook_pages'] ?? [] as $page) {
     if ($fbToken === '') {
