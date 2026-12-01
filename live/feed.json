@@ -5,15 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 8,
+                "posts_checked": 9,
                 "results": {
                     "new": 1,
-                    "unchanged": 7
+                    "unchanged": 8
                 }
             }
         ]
     },
-    "max_seq": 44,
+    "max_seq": 45,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -59,6 +59,28 @@
         }
     },
     "items": [
+        {
+            "seq": 45,
+            "id": "bohol-dili-number-1-sa-dengue-sa-nasud-wala-gani-sa-top-3-do-765aa456",
+            "title": "Bohol Dili Number 1 sa Dengue sa Nasud, Wala Gani sa Top 3 — DOH-7 ug PHO",
+            "date": "2026-12-02",
+            "category": "dengue",
+            "trust": "news",
+            "alert": "watch",
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Bohol Dili Number 1 sa Dengue sa Nasud, Wala Gani sa Top 3 — DOH-7 ug PHO\n\nGipanghimakak sa Department of Health (DOH)-7 ug sa Provincial Health Office (PHO) ang mikatap nga taho gikan sa usa ka radio interview nga nag-ingon nga grabe ang pagsaka ug nag-una o number 1 ang probinsya sa Bohol sa kaso sa dengue sa tibuok Pilipinas.\n\nAtol sa tigum uban sa mga municipal mayor sa Bohol karong hapon, Disyembre 1, 2026, giklaro ni Dr. Ronald Buscato, pangulo sa DOH-7 Communicable Diseases Section, nga dili tinuod ang maong impormasyon. Matod ni Buscato, wala gani mahilakip ang Bohol sa top three nga adunay labing daghang kaso sa dengue sa tibuok nasud.\n\nBase sa datus nga gibutyag ni Buscato, ang nag-una o number 1 sa tibuok Pilipinas mao ang Region 3, gisundan sa Region 4-A isip number 2, ug ang NCR isip number 3.\n\nSa laing interbyu, gikompirmar usab ni PHO Head Dr. Fruserma Mary Uy nga sayop ang unang nanggawas nga taho sa radyo. \n\nGipasabot ni Uy nga makita mismo sa opisyal nga datus nga dili number 1 ang Bohol sa nasud, bisan pa man og adunay nasinati nga dengue outbreak ang probinsya karon. / J.P DYTR News",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117846211537045"
+            },
+            "notify": true,
+            "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931798438_1713042377502849_2598921250324855893_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGWrLvzcDgK0K_xpjPPkjZudAfKwKbgAYx0B8rApuABjM5_hlV1usAfFkxhcyUDRtDMLJQRz0actDtFc9PpYZ67&_nc_ohc=yab38zxjlVAQ7kNvwFO0jdx&_nc_oc=AdqGGo0SDC5Qs0jkL8g7n8LOGk3aHnpV0K7nv34Ah8uQSTxq7nzfGqrEidHAq3uEqxQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=RgH4Ig9Y3oR17ENmio9J8g&_nc_tpa=Q5bMBQJa2Pfuz_CENR9scpqISw4m1E7m-kZ9VoDr88biqbUrmekYlVnDkBCA5LIuuwhMuWeqfKXDj8qPwA&oh=00_AQUdZcwB89uishmmqzby0zaZUbjPKYA2HfpU3V27NgQxIw&oe=6B154479",
+            "time": "2026-12-02T07:36:55+08:00",
+            "via": "facebook",
+            "alertNote": "From a news report. Health officials have not confirmed this here."
+        },
         {
             "seq": 44,
             "id": "kaso-sa-dengue-sa-tibook-pilipinas-miabot-na-sa-223-292-cent-efce06e5",
