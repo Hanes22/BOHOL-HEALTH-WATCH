@@ -253,7 +253,6 @@ function Header({town, top, counts, feed, onTown, onRefresh, onOpen}) {
     <Hills/>
     <div className="wrap">
       <div className="topbar"><Logo/><span className="brand">Bohol Health Watch</span><span className="spacer"/>
-        <button className={"iconbtn" + (feed.refreshing ? " spin" : "")} onClick={onRefresh} aria-label="Check for new posts"><Icon name="refresh"/></button>
       </div>
       <button className="town-btn" onClick={onTown} aria-label={"Town: " + (town || "All Bohol") + ". Change town"}>
         <b>{town || "All Bohol"}</b><Icon name="chevron" size={26}/>
@@ -286,7 +285,7 @@ function PageRail({posts, seen, onOpen}) {
   </section>;
 }
 
-function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notifyOn, newVersion, onOpen, onTown, onRefresh, onMapTown, pull}) {
+function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notifyOn, newVersion, onOpen, onTown, onRefresh, onMapTown, pull, pullUp}) {
   const pagePosts = items.filter(isPagePost).slice(0, RAIL_SIZE);
   const local = items.filter((item) => appliesTo(item, town));
   const query = ui.query.trim().toLowerCase();
@@ -324,33 +323,14 @@ function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notify
           isNew={seen > 0 && Number(item.seq) > seen} onOpen={onOpen}/>)}</ul>
         {!shown.length && <p className="empty">Nothing matches. Try another word or filter.</p>}
         {limited && <button className="morebtn" onClick={() => setUi({showAll:true})}>Show all {shown.length}</button>}
+        <div className="pull" style={{height:pullUp || (feed.refreshing ? 40 : 0)}} aria-hidden={!pullUp}>
+          {feed.refreshing ? "Checking for new posts..." : pullUp > 60 ? "Release to check for new posts" : "Swipe up to check for new posts"}</div>
       </section>
     </div></div>
   </>;
 }
 
 /* ---------- Alerts ---------- */
-
-function TrendPanel({metrics}) {
-  const m = metrics && metrics.national;
-  if (!m) return null;
-  const bar = (value, max, color, label) => <div className="pair" title={label + ": " + num(value) + " cases"}>
-    <span className="pbar" style={{width:Math.max(2, Math.round(value / max * 74)) + "%", background:color}}/>
-    <span className="pval">{num(value)}</span></div>;
-  return <section className="sec"><div className="sec-head"><h2>Philippines, two-week trend</h2></div>
-    <div className="panel">
-      <div className="legend"><span><i className="key k-prev"/>{m.prevLabel}</span><span><i className="key k-cur"/>{m.curLabel}</span></div>
-      {m.rows.map((r) => {
-        const pct = r.prev ? Math.round((r.cur - r.prev) / r.prev * 100) : 0;
-        const max = Math.max(r.prev, r.cur) || 1;
-        return <div className="trend" key={r.name}>
-          <div className="trend-head"><b>{r.name}</b><span className={"delta " + (pct > 0 ? "d-up" : "d-down")}>{pct > 0 ? "Up " : "Down "}{Math.abs(pct)}%</span></div>
-          {bar(r.prev, max, "var(--land-line)", m.prevLabel)}{bar(r.cur, max, "var(--teal)", m.curLabel)}
-        </div>;
-      })}
-      <p className="note">Nationwide cases, not specific to Bohol. Each illness uses its own scale. Source: <a href={safeUrl(m.source.url)} target="_blank" rel="noopener">{m.source.name}</a></p>
-    </div></section>;
-}
 
 function AlertsPage({data, items, town, seen, onOpen}) {
   const all = items.filter((i) => appliesTo(i, town) && i.alert);
@@ -363,7 +343,6 @@ function AlertsPage({data, items, town, seen, onOpen}) {
     <section className="sec"><div className="sec-head"><h2>Current</h2><span className="sub">{current.length}</span></div>
       {current.length ? list(current) : <p className="empty">No current alerts for {town || "Bohol"}.</p>}</section>
     {ended.length > 0 && <section className="sec"><div className="sec-head"><h2>Ended</h2><span className="sub">{ended.length}</span></div>{list(ended)}</section>}
-    <TrendPanel metrics={data.metrics}/>
   </div></div>;
 }
 
@@ -638,6 +617,10 @@ function App() {
   const [notifyOn, setNotifyOn] = useState(() => callNative("getNotificationStatus") !== "off");
   const [newVersion, setNewVersion] = useState(false);
   const [pull, setPull] = useState(0);
+  const [pullUp, setPullUp] = useState(0);
+  const [seenAlerts, setSeenAlerts] = useState(() => {
+    try { return JSON.parse(store("bhw.seenAlerts") || "[]"); } catch (e) { return []; }
+  });
   const setUi = (patch) => setUiState((u) => ({...u, ...patch}));
 
   // The logo screen in app.html shows while the app starts, for at least 1.4 seconds.
@@ -695,14 +678,21 @@ function App() {
   // Pull down from the top of Home to check for new posts.
   useEffect(() => {
     if (tab !== "home" || detail) return undefined;
-    let startY = null, dist = 0;
-    const down = (e) => { startY = window.scrollY <= 0 ? e.touches[0].clientY : null; dist = 0; };
+    // Pull down at the top, or swipe up at the bottom of the list, to check for new posts.
+    let startY = null, fromBottom = false, dist = 0;
+    const atBottom = () => window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    const down = (e) => {
+      fromBottom = atBottom();
+      startY = window.scrollY <= 0 || fromBottom ? e.touches[0].clientY : null;
+      dist = 0;
+    };
     const move = (e) => {
       if (startY === null) return;
-      dist = Math.max(0, Math.min(90, (e.touches[0].clientY - startY) * 0.5));
-      setPull(dist);
+      const dy = e.touches[0].clientY - startY;
+      if (fromBottom && dy < 0) { dist = Math.min(90, -dy * 0.5); setPullUp(dist); }
+      else if (!fromBottom || window.scrollY <= 0) { dist = Math.max(0, Math.min(90, dy * 0.5)); setPull(dist); }
     };
-    const up = () => { if (dist > 60) manualRefresh(); startY = null; dist = 0; setPull(0); };
+    const up = () => { if (dist > 60) manualRefresh(); startY = null; dist = 0; setPull(0); setPullUp(0); };
     window.addEventListener("touchstart", down, {passive:true});
     window.addEventListener("touchmove", move, {passive:true});
     window.addEventListener("touchend", up);
@@ -721,6 +711,14 @@ function App() {
   inTown.forEach((i) => { if (i.alert) counts[i.alert] = (counts[i.alert] || 0) + 1; });
   const current = inTown.filter((i) => i.alert === "active" || i.alert === "watch");
   const top = current.find((i) => i.alert === "active") || current[0];
+  const unseen = current.filter((i) => !seenAlerts.includes(i.id + ":" + i.alert));
+  // Opening the Alerts tab marks the current alerts as seen, so the badge only counts new ones.
+  useEffect(() => {
+    if (tab !== "alerts" || !unseen.length) return;
+    const next = current.map((i) => i.id + ":" + i.alert);
+    store("bhw.seenAlerts", JSON.stringify(next));
+    setSeenAlerts(next);
+  }, [tab, unseen.length]);
   const openReport = (id) => { location.hash = "report-" + encodeURIComponent(id); };
   const back = () => {
     const before = location.hash;
@@ -735,16 +733,19 @@ function App() {
   else if (tab === "profile") page = <ProfilePage data={data} prefs={prefs} setPrefs={setPrefs} notifyOn={notifyOn}/>;
   else page = <HomePage data={data} items={items} town={town} seen={seen} feed={feed} ui={ui} setUi={setUi} counts={counts} top={top}
     notifyOn={notifyOn} newVersion={newVersion} onOpen={openReport} onTown={() => setDialog(true)} onRefresh={manualRefresh}
-    onMapTown={(t) => { setMapTown(t); location.hash = "map"; }} pull={pull}/>;
+    onMapTown={(t) => { setMapTown(t); location.hash = "map"; }} pull={pull} pullUp={pullUp}/>;
 
   return <>
     <main>{page}</main>
     {fresh > 0 && !detail && <button className="toast" onClick={() => { clearFresh(); setUi({cat:"all", query:""}); location.hash = "home"; window.scrollTo({top:0, behavior:"smooth"}); }}>
       <Icon name="up" size={18}/>{fresh} new {fresh === 1 ? "post" : "posts"}</button>}
     <nav className="nav" aria-label="Main"><div className="nav-in">
-      {TABS.map(([id, label]) => <button key={id} aria-current={tab === id ? "page" : undefined} onClick={() => { location.hash = id; }}>
+      {TABS.map(([id, label]) => <button key={id} aria-current={tab === id ? "page" : undefined} onClick={() => {
+        if (id === "home") { manualRefresh(); if (tab === "home" && !detail) window.scrollTo({top:0, behavior:"smooth"}); }
+        location.hash = id;
+      }}>
         <span className="pill"><Icon name={id}/></span>{label}
-        {id === "alerts" && current.length > 0 && <span className="badge" aria-label={current.length + " current alerts"}>{current.length}</span>}
+        {id === "alerts" && unseen.length > 0 && <span className="badge" aria-label={unseen.length + " new alerts"}>{unseen.length}</span>}
       </button>)}
     </div></nav>
     {detail && <Detail item={detail} seen={seen} onBack={back}/>}
