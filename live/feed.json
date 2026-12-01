@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 2,
+                "posts_checked": 3,
                 "results": {
+                    "new": 1,
                     "unchanged": 2
                 }
             }
         ]
     },
-    "max_seq": 38,
+    "max_seq": 39,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,30 @@
         }
     },
     "items": [
+        {
+            "seq": 39,
+            "id": "provincial-ug-district-hospitals-sa-bohol-milapas-sa-158-ang-3eea5284",
+            "title": "Provincial ug District Hospitals sa Bohol, Milapas sa 158% ang Bed Capacity; 497 ka Pasiyente Naitala",
+            "date": "2026-12-01",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Clarin",
+                "Dagohoy"
+            ],
+            "summary": "Provincial ug District Hospitals sa Bohol, Milapas sa 158% ang Bed Capacity; 497 ka Pasiyente Naitala\n\nMilapas sa gitugot nga kapasidad ang mga provincial ug district hospital gipanag-iya ug gioperate sa kagamhanang probinsya sa Bohol, diin 497 ka pasyente ang naospital batok sa 335 ka awtorisadong higdaanan, o 158.12 porsiyento nga bed occupancy rate, base sa PHO report niadtong Nobyembre 29.\n\nNarekord usab ang 86 ka pasyente sa emergency room batok sa 54 ka awtorisadong higdaanan, o 158.63 porsiyento nga occupancy rate.\n\nNanguna sa inpatient census ang Garcia Memorial Provincial Hospital nga adunay 138 ka pasyente, gisundan sa Teodoro B. Galagar District Hospital (84) ug Francisco Dagohoy Memorial Hospital (68). Ang Francisco Dagohoy Memorial Hospital usab ang adunay pinakataas nga bed occupancy rate nga 272 porsiyento, gisundan sa Clarin Community Hospital nga 260 porsiyento.\n\nNarekord sa mga ospital ang 184 ka kaso sa dengue, diin 58 niini gikan sa Francisco Dagohoy Memorial Hospital ug 41 sa Garcia Memorial Provincial Hospital.\n\nAng Francisco Dagohoy Memorial Hospital usab ang adunay pinakadaghang pasyente sa emergency room nga mikabat sa 35. Samtang, 29 ka outpatient consultation ang natala, diin 19 niini sa Cong. Natalio Castillo Memorial Hospital.\n\nMatod sa Provincial Health Office, padayon ang pagmonitor sa kapasidad sa mga ospital ug sa gidaghanon sa mga pasyente aron matubag ang panginahanglan sa serbisyo panglawas. Gipasiugda usab niini ang padayong surveillance ug mga lakang sa paglikay batok sa dengue.\n\nsource : DYTR bohol",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117551083537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/930129302_122117550933537045_1635875444082468171_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEw5W5BST61eltgi4hZkLrA8AJvPSqKxh_wAm89KorGH7u-RiWCBkxCYBtSasFmZz8gbBOxAFJzZAPPVYWZr1Qw&_nc_ohc=RVLrWIDJG0AQ7kNvwEfMgN9&_nc_oc=AdrjB3SvfvVl6jGHWOELwtv6q5JNWvHRxTE8-IDxINl5jk1MEAToxBrAGXoGL5g5A_4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=65zWCIgrrStUoFvpy9-ryw&_nc_tpa=Q5bMBQL9aY0oaGWFQuwrwaynrT0FuMM3JHAK9EGwIdUTEP1CsrwaGl4YwcXeVpxFQzlDhW2TGKYAQUrRqA&oh=00_AQX28HCieE_qXRsuPxgZp2JIo6jqu31iySQnrxCVbn0qmQ&oe=6B1412BE",
+            "time": "2026-12-01T11:30:44+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 38,
             "id": "provincial-hospitals-daily-census-update-9c83e7ea",
