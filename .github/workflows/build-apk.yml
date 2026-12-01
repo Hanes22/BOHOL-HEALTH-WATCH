@@ -18,6 +18,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -51,12 +53,33 @@ jobs:
           path: android/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
 
+      # Play Store bundle, signed with the private release key. Skipped until the two RELEASE_ secrets exist.
+      - name: Build signed Play Store bundle (.aab)
+        if: env.RELEASE_KEYSTORE_BASE64 != ''
+        working-directory: android
+        env:
+          BHW_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+        run: |
+          export BHW_KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
+          printf '%s' "$RELEASE_KEYSTORE_BASE64" | tr -d ' \r\n' | base64 -d > "$BHW_KEYSTORE_FILE"
+          bash ./gradlew --no-daemon bundleRelease
+          cp app/build/outputs/bundle/release/app-release.aab ../BoholHealthWatch.aab
+          rm -f "$BHW_KEYSTORE_FILE"
+
+      - uses: actions/upload-artifact@v4
+        if: env.RELEASE_KEYSTORE_BASE64 != ''
+        with:
+          name: BoholHealthWatch-play-store-aab
+          path: BoholHealthWatch.aab
+
       - name: Publish the permanent download link
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp android/app/build/outputs/apk/debug/app-debug.apk BoholHealthWatch.apk
-          gh release create "build-${{ github.run_number }}" BoholHealthWatch.apk \
+          files="BoholHealthWatch.apk"
+          [ -f BoholHealthWatch.aab ] && files="$files BoholHealthWatch.aab"
+          gh release create "build-${{ github.run_number }}" $files \
             --title "Bohol Health Watch build ${{ github.run_number }}" \
-            --notes "Debug build for testing." --latest
+            --notes "BoholHealthWatch.apk: test build to install directly. BoholHealthWatch.aab (when present): signed bundle to upload to Google Play." --latest

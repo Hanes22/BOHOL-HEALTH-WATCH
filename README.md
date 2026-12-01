@@ -120,6 +120,14 @@ The collector does not extract case counts and does not declare outbreaks.
 
 Add these through the admin page's manual form, or ask each office for a feed.
 
+## Google Play
+
+- **Signing:** the Build APK workflow also makes `BoholHealthWatch.aab`, signed with a private release key, once the secrets `RELEASE_KEYSTORE_BASE64` and `RELEASE_KEYSTORE_PASSWORD` exist. The key lives only on your computer (`release-key/` folder, never committed) and in those secrets. Keep Play App Signing on.
+- **Upload:** use the `.aab` from the latest release. The `.apk` there stays the test build to install directly.
+- **Store graphics:** `store/play-icon-512.png` and `store/play-feature-graphic-1024x500.png`.
+- **Privacy policy URL:** https://github.com/Hanes22/BOHOL-HEALTH-WATCH/blob/main/PRIVACY.md
+- **New personal developer accounts:** Google requires a closed test with at least 12 testers for 14 days before production.
+
 ## Before a public release
 
 - Have the Provincial Health Office or a health professional review the Health Tips.

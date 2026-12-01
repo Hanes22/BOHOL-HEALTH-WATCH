@@ -17,8 +17,6 @@ const REPO = "Hanes22/BOHOL-HEALTH-WATCH";
 const PAGE_NAME = "BOHOL news";
 const PAGE_URL = "https://www.facebook.com/1448497761679246";
 const RELEASE_API = "https://api.github.com/repos/" + REPO + "/releases/latest";
-const WORKFLOW_API = "https://api.github.com/repos/" + REPO + "/actions/workflows/update-news.yml/runs?per_page=1";
-const WORKFLOW_PAGE = "https://github.com/" + REPO + "/actions/workflows/update-news.yml";
 const APK_URL = "https://github.com/" + REPO + "/releases/latest/download/BoholHealthWatch.apk";
 const RAIL_SIZE = 8;
 const LIST_SIZE = 8;
@@ -260,7 +258,6 @@ function Header({town, top, counts, feed, onTown, onRefresh, onOpen}) {
       <button className="town-btn" onClick={onTown} aria-label={"Town: " + (town || "All Bohol") + ". Change town"}>
         <b>{town || "All Bohol"}</b><Icon name="chevron" size={26}/>
       </button>
-      <div className={"live" + (feed.ok ? "" : " off")} role="status"><i/>{feed.text}</div>
       {status}
       <div className="counts">
         {[["active","Active"],["watch","Watch"],["ended","Ended"]].map(([key, label]) =>
@@ -289,22 +286,6 @@ function PageRail({posts, seen, onOpen}) {
   </section>;
 }
 
-function DengueCard({metrics, town, onTown}) {
-  const m = metrics && metrics.dengue;
-  if (!m) return null;
-  return <section className="sec"><div className="figure-card">
-    <h3>Dengue in Bohol</h3>
-    <div className="num"><b>{num(m.cases)}</b><span>cases</span></div>
-    <div className="num deaths"><b>{num(m.deaths)}</b><span>deaths</span></div>
-    <p className="asof">{formatDate(m.from)} to {formatDate(m.to)}, the latest count we could confirm. Source: <a href={safeUrl(m.source.url)} target="_blank" rel="noopener">{m.source.name}</a></p>
-    {m.towns && m.towns.length > 0 && <div className="towns">{m.towns.map((t) =>
-      <button key={t} className={t === town ? "mine" : ""} onClick={() => onTown(t)}>{t}</button>)}</div>}
-  </div>
-  <button className="care" onClick={() => { location.hash = "tips"; }}><Icon name="thermo"/>
-    <span className="t"><b>Have a fever?</b><small>See the dengue warning signs</small></span></button>
-  </section>;
-}
-
 function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notifyOn, newVersion, onOpen, onTown, onRefresh, onMapTown, pull}) {
   const pagePosts = items.filter(isPagePost).slice(0, RAIL_SIZE);
   const local = items.filter((item) => appliesTo(item, town));
@@ -327,7 +308,8 @@ function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notify
       {bridge && !notifyOn && <button className="care notify" onClick={() => callNative("requestNotifications")}>
         <Icon name="bell"/><span className="t"><b>Notifications are off</b><small>Turn them on to get new posts and alerts</small></span></button>}
       <PageRail posts={pagePosts} seen={seen} onOpen={onOpen}/>
-      <DengueCard metrics={data.metrics} town={town} onTown={onMapTown}/>
+      <section className="sec"><button className="care" style={{marginTop:0}} onClick={() => { location.hash = "tips"; }}><Icon name="thermo"/>
+        <span className="t"><b>Have a fever?</b><small>See the dengue warning signs</small></span></button></section>
       <section className="sec" id="latest">
         <div className="sec-head"><h2>{cat === "all" ? "Latest" : filters.find(([id]) => id === cat)[1]}</h2>
           <span className="sub">{shown.length} {shown.length === 1 ? "post" : "posts"}</span></div>
@@ -477,35 +459,9 @@ function Switch({checked, onChange, label}) {
   return <input type="checkbox" role="switch" className="switch" checked={checked} aria-label={label} onChange={(e) => onChange(e.target.checked)}/>;
 }
 
-function FeedStatus({data, feed, workflow, onRefresh}) {
-  const fb = (data.collector && data.collector.facebook) || [];
-  const pagePosts = data.items.filter(isPagePost).length;
-  const run = workflow.run;
-  const fbText = fb.length ? fb.map((x) => x.page + ": " + (x.status === "ok" ? "connected, checked " + (x.posts_checked || 0) + " posts" :
-    x.status === "missing_token" ? "not connected, the access token is missing" : "not connected. " + (x.error || x.status))).join(". ") :
-    "No Facebook check recorded in this feed yet.";
-  return <>
-    <h2 className="group-title">Live feed</h2>
-    <div className="group" style={{padding:"14px 18px"}}>
-      <dl className="diag" style={{margin:0}}>
-        <dt>App</dt><dd>{feed.text}{feed.http ? " (HTTP " + feed.http + ")" : ""}{feed.error ? ". " + feed.error : ""}</dd>
-        <dt>Facebook Page</dt><dd>{fbText}</dd>
-        <dt>Page posts in the app</dt><dd>{pagePosts}</dd>
-        <dt>Collector</dt><dd>{run ? run.event + " run, " + (run.status === "completed" ? run.conclusion || "completed" : run.status) + ", started " + clock(Date.parse(run.created_at)) : workflow.error || "Checking GitHub..."}</dd>
-      </dl>
-      <div className="btn-row">
-        <button className="btn" onClick={onRefresh}>{feed.refreshing ? "Checking..." : "Check for new posts"}</button>
-        <a className="btn ghost" href={run && run.html_url ? safeUrl(run.html_url) : WORKFLOW_PAGE} target="_blank" rel="noopener">Open collector log</a>
-      </div>
-      <p className="note" style={{marginTop:0}}>The collector checks the {PAGE_NAME} Page about every 2 minutes. New posts reach the app after that check, and the app looks for them every minute while open.</p>
-    </div>
-  </>;
-}
-
-function ProfilePage({data, prefs, setPrefs, notifyOn, feed, workflow, onRefresh}) {
+function ProfilePage({data, prefs, setPrefs, notifyOn}) {
   const update = (key, value) => setPrefs((p) => ({...p, [key]:value}));
   const toggleTopic = (c, on) => setPrefs((p) => ({...p, cats:on ? [...p.cats.filter((x) => x !== c), c] : p.cats.filter((x) => x !== c)}));
-  const [testSent, setTestSent] = useState(false);
   const version = callNative("getVersionCode");
   return <div className="pad"><div className="wrap">
     <div className="page-head"><h1>Profile</h1><p>No account needed. Your choices stay on this phone.</p></div>
@@ -515,9 +471,7 @@ function ProfilePage({data, prefs, setPrefs, notifyOn, feed, workflow, onRefresh
       </select></div>
     <h2 className="group-title">Notifications</h2>
     {bridge ? <div className="group" style={{padding:"14px 18px"}}><b>{notifyOn ? "Notifications are on" : "Notifications are off"}</b>
-      <div className="btn-row">{notifyOn ?
-        <button className="btn ghost" onClick={() => { callNative("sendTestNotification"); setTestSent(true); }}>{testSent ? "Test sent. Check your notifications." : "Send a test notification"}</button> :
-        <button className="btn" onClick={() => callNative("requestNotifications")}>Turn on notifications</button>}</div></div> :
+      {!notifyOn && <div className="btn-row"><button className="btn" onClick={() => callNative("requestNotifications")}>Turn on notifications</button></div>}</div> :
       <p className="note">Notifications arrive through the Android app. In a browser, these choices only save your preferences.</p>}
     <div className="group">
       <label className="toggle"><span>My town<small>Posts that name {prefs.town || "your town"}</small></span>
@@ -530,7 +484,6 @@ function ProfilePage({data, prefs, setPrefs, notifyOn, feed, workflow, onRefresh
     <h2 className="group-title">Topics</h2>
     <div className="group">{TOPICS.map((c) => <label className="toggle" key={c}><span>{CATS[c]}</span>
       <Switch checked={prefs.cats.includes(c)} label={CATS[c]} onChange={(v) => toggleTopic(c, v)}/></label>)}</div>
-    <FeedStatus data={data} feed={feed} workflow={workflow} onRefresh={onRefresh}/>
     <h2 className="group-title">About these reports</h2>
     <div className="group" style={{padding:"4px 18px"}}>
       <p><b>Official</b> means a government health body or LGU made the statement. <b>News report</b> means a news outlet reported it and we have not confirmed it with an official source. Posts marked with the Facebook logo come from the {PAGE_NAME} Page.</p>
@@ -683,23 +636,25 @@ function App() {
   const [mapTown, setMapTown] = useState(null);
   const [dialog, setDialog] = useState(false);
   const [notifyOn, setNotifyOn] = useState(() => callNative("getNotificationStatus") !== "off");
-  const [workflow, setWorkflow] = useState({run:null, error:""});
   const [newVersion, setNewVersion] = useState(false);
   const [pull, setPull] = useState(0);
   const setUi = (patch) => setUiState((u) => ({...u, ...patch}));
+
+  // The logo screen in app.html shows while the app starts, for at least 1.4 seconds.
+  useEffect(() => {
+    const splash = document.getElementById("splash");
+    if (!splash) return undefined;
+    const wait = Math.max(0, 1400 - (Date.now() - (window.__bhwStart || Date.now())));
+    const t = setTimeout(() => { splash.classList.add("done"); setTimeout(() => splash.remove(), 500); }, wait);
+    return () => clearTimeout(t);
+  }, []);
 
   const items = useMemo(() => sortItems(data.items), [data.items]);
   const tab = hash.indexOf("report-") === 0 ? lastTab : tabFrom(hash);
   const detail = hash.indexOf("report-") === 0 ? data.items.find((i) => String(i.id) === hash.slice(7)) : null;
   const feed = feedSummary(data, status);
 
-  const loadWorkflow = useCallback(() => {
-    fetch(WORKFLOW_API, {cache:"no-store"})
-      .then((r) => { if (!r.ok) throw new Error("GitHub answered with HTTP " + r.status); return r.json(); })
-      .then((j) => setWorkflow({run:(j.workflow_runs || [])[0] || null, error:(j.workflow_runs || []).length ? "" : "No collector runs found."}))
-      .catch((e) => setWorkflow({run:null, error:"Collector status unavailable. " + e.message}));
-  }, []);
-  const manualRefresh = useCallback(() => { refresh(); loadWorkflow(); }, [refresh, loadWorkflow]);
+  const manualRefresh = refresh;
 
   useEffect(() => {
     store("bhw.prefs", JSON.stringify(prefs));
@@ -724,7 +679,6 @@ function App() {
     window.bhwRefresh = refresh;
     window.bhwNotifyChanged = () => setNotifyOn(callNative("getNotificationStatus") !== "off");
     refresh();
-    loadWorkflow();
     const mine = Number(callNative("getVersionCode"));
     if (mine) {
       fetch(RELEASE_API, {cache:"no-store"}).then((r) => (r.ok ? r.json() : null)).then((j) => {
@@ -736,7 +690,7 @@ function App() {
     const onVisible = () => { if (!document.hidden) refresh(); };
     document.addEventListener("visibilitychange", onVisible);
     return () => { clearInterval(timer); document.removeEventListener("visibilitychange", onVisible); };
-  }, [refresh, loadWorkflow]);
+  }, [refresh]);
 
   // Pull down from the top of Home to check for new posts.
   useEffect(() => {
@@ -778,7 +732,7 @@ function App() {
   if (tab === "alerts") page = <AlertsPage data={data} items={items} town={town} seen={seen} onOpen={openReport}/>;
   else if (tab === "map") page = <MapPage items={items} town={town} mapTown={mapTown} setMapTown={setMapTown} seen={seen} onOpen={openReport}/>;
   else if (tab === "tips") page = <TipsPage data={data}/>;
-  else if (tab === "profile") page = <ProfilePage data={data} prefs={prefs} setPrefs={setPrefs} notifyOn={notifyOn} feed={feed} workflow={workflow} onRefresh={manualRefresh}/>;
+  else if (tab === "profile") page = <ProfilePage data={data} prefs={prefs} setPrefs={setPrefs} notifyOn={notifyOn}/>;
   else page = <HomePage data={data} items={items} town={town} seen={seen} feed={feed} ui={ui} setUi={setUi} counts={counts} top={top}
     notifyOn={notifyOn} newVersion={newVersion} onOpen={openReport} onTown={() => setDialog(true)} onRefresh={manualRefresh}
     onMapTown={(t) => { setMapTown(t); location.hash = "map"; }} pull={pull}/>;

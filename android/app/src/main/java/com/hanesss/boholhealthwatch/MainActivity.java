@@ -30,6 +30,8 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         web = new WebView(this);
+        // Same sea blue as the logo screen, so the page never flashes white while it loads.
+        web.setBackgroundColor(0xFF06374A);
         setContentView(web);
 
         WebSettings s = web.getSettings();

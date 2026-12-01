@@ -35,6 +35,16 @@ android {
             keyAlias "androiddebugkey"
             keyPassword "android"
         }
+        // Play Store builds. The key is never in this repo: the Build APK workflow writes it from the
+        // RELEASE_KEYSTORE_BASE64 and RELEASE_KEYSTORE_PASSWORD secrets and passes its path here.
+        if (System.getenv("BHW_KEYSTORE_FILE")) {
+            release {
+                storeFile file(System.getenv("BHW_KEYSTORE_FILE"))
+                storePassword System.getenv("BHW_KEYSTORE_PASSWORD")
+                keyAlias "bohol-health-watch"
+                keyPassword System.getenv("BHW_KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
@@ -43,6 +53,9 @@ android {
         }
         release {
             minifyEnabled false
+            if (System.getenv("BHW_KEYSTORE_FILE")) {
+                signingConfig signingConfigs.release
+            }
         }
     }
 }

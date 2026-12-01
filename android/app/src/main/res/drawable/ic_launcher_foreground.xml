@@ -3,7 +3,13 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- A hill line, like the Chocolate Hills, under a health cross. -->
+    <path
+        android:pathData="M29.25,70.5C37.5,56.06 43.69,49.88 54,49.88S70.5,56.06 78.75,70.5"
+        android:strokeColor="#59FFFFFF"
+        android:strokeWidth="4.1"
+        android:strokeLineCap="round" />
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M47,34h14v13h13v14H61v13H47V61H34V47h13z" />
+        android:pathData="M49.88,35.44h8.25v8.25h8.25v8.25h-8.25v8.25h-8.25v-8.25h-8.25v-8.25h8.25z" />
 </vector>

@@ -9,3 +9,5 @@ build-output/
 BoholHealthWatch.apk
 .buildtools/
 node_modules
+release-key/
+*.jks
