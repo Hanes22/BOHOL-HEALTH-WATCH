@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 7,
+                "posts_checked": 8,
                 "results": {
+                    "new": 1,
                     "unchanged": 7
                 }
             }
         ]
     },
-    "max_seq": 43,
+    "max_seq": 44,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,27 @@
         }
     },
     "items": [
+        {
+            "seq": 44,
+            "id": "kaso-sa-dengue-sa-tibook-pilipinas-miabot-na-sa-223-292-cent-efce06e5",
+            "title": "KASO SA DENGUE SA TIBOOK PILIPINAS, MIABOT NA SA 223,292; CENTRAL VISAYAS NAKATALA OG 17,382 KA KASO, IKA-4…",
+            "date": "2026-12-02",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "KASO SA DENGUE SA TIBOOK PILIPINAS, MIABOT NA SA 223,292; CENTRAL VISAYAS NAKATALA OG 17,382 KA KASO, IKA-4 SA TIBOOK NASUD\n\nMiabot na sa 223,292 ang natala nga kaso sa Dengue sa tibuok Pilipinas base sa datos sa Epidemiology Bureau sa Department of Health (DOH), alang sa panahon gikan Enero 4 hangtod Oktubre 24, 2026.\n\nGipakita sa Weekly Dengue Surveillance Report 2026 nga ang Region III o Central Luzon maoy adunay pinakadaghang natala nga kaso nga mikabat sa 70,892, gisundan sa Region IV-A o CALABARZON nga adunay 56,689 ka kaso.\n\nNakapagtala usab ang National Capital Region (NCR) og 21,970 ka kaso, samtang ang Central Visayas o Region VII adunay 17,382 ka kaso.\n\nLakip usab sa mga rehiyon nga adunay taas nga ihap sa natala nga kaso ang Davao Region (Region XI) nga adunay 14,938 ug Ilocos Region (Region I) nga adunay 13,350.\n\nAng maong datos nagpakita sa padayon nga hagit sa pagpugong sa pagkaylap sa Dengue, ilabi na sa panahon nga adunay mga lugar nga mahimong breeding ground sa mga lamok nga nagdala sa maong sakit.\n\nGiawhag ang publiko nga magpadayon sa pagpanglimpyo sa palibot, pagwagtang sa mga nagbarog nga tubig ug pagpatuman sa 4S Kontra Dengue aron malikayan ang pagdaghan sa mga lamok.\n\nSource: Department of Health – Epidemiology Bureau, Weekly Dengue Surveillance Report 2026.",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117846067537045"
+            },
+            "notify": true,
+            "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935030589_1787992912899510_6309622546535831059_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFoBGLbaVv7GYkabXJm5r-lS3ieXohaSiFLeJ5eiFpKId2qNzvfvWfUnbo9njFWDxx3Bk_UJ7seYpGBgU3dnkkb&_nc_ohc=U7P34fvNF9YQ7kNvwGGE6-P&_nc_oc=AdruzcElQguEX5ET8SpAdSlFAqU-bLCsSDEYSHDAtYIDxWPAqORnlVu5vHZYRD_EikU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=WkWSN1hD56v9x2gHBLaQGw&_nc_tpa=Q5bMBQLf3HWJRudx3vBdtkLyOkzQhpyOcWth_irdU6RbcG51lb9TXK6Euyu8NZmL0hWsjVKwflMOFFvx7w&oh=00_AQXHgzFirFqvzodsqmjsOxFjfJ_rIna3R8CwgfVou4hTZA&oe=6B153342",
+            "time": "2026-12-02T07:35:34+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 43,
             "id": "source-dytr-bohol-9b079e8d",
