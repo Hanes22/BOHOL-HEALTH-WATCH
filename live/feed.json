@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 7,
+                "posts_checked": 8,
                 "results": {
+                    "new": 1,
                     "unchanged": 7
                 }
             }
         ]
     },
-    "max_seq": 35,
+    "max_seq": 36,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,26 @@
         }
     },
     "items": [
+        {
+            "seq": 36,
+            "id": "bohol-dengeu-update-e8f8eb36",
+            "title": "bohol dengeu Update!",
+            "date": "2026-12-01",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "bohol dengeu Update!",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117532765537045"
+            },
+            "notify": true,
+            "time": "2026-12-01T10:30:25+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 35,
             "id": "new-test-fa95b03e",
