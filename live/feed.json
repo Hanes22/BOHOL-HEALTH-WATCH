@@ -7,7 +7,8 @@
                 "status": "ok",
                 "posts_checked": 10,
                 "results": {
-                    "unchanged": 10
+                    "unchanged": 8,
+                    "updated": 2
                 }
             }
         ]
@@ -79,7 +80,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117534331537045"
             },
             "notify": true,
-            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=Q4k38PYVYRkQ7kNvwHksugb&_nc_oc=AdqzqpxRbg2quEktdG_EfUMJ2WWEoqHnoogT0ZSVJ6HpVWtxkR9pYdaCoR-x2GWvvKI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=aQxwd7XV1Vc_N2gwWkVzLg&_nc_tpa=Q5bMBQLbcoMcIhoEpMPaP43wIxpiuDajhuUABwDWCrHj93DCK_vQM7nr7kJc-1pSAmPkEmT7v3pwAwMVjg&oh=00_AQUg0hGsbZOIlawLdECl2SEH8dEYVXxTtWpCIm902xsBzA&oe=6B13FF1E",
+            "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=Q4k38PYVYRkQ7kNvwEoSqAm&_nc_oc=Adp5BldsbIN8BhkaZlxW46qZTapqA_FeS_OTgzW71VbbBE_cC2o-p0wHW8pvyNfn51M&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=JdUsJZSbadQNxu5U26tk1Q&_nc_tpa=Q5bMBQIcZ3LetzsZi1Cl29G1er2DiHfEdwGRsB-KTw09dT6hkzwlIylo9NV-CjwVt1Ctv5bUgbOfy_eSVQ&oh=00_AQU4N1BfZgByq7Ww6PiW94mGOeeeihzIrhUEvoaUuVNGrA&oe=6B13FF1E",
             "time": "2026-12-01T10:40:53+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Health officials have not confirmed this here."
@@ -105,7 +106,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117533353537045"
             },
             "notify": true,
-            "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=jaYK3LKAA9kQ7kNvwEFe-MM&_nc_oc=AdpN_8gkaPsq2cYyF5jJvKIXUw9BTLjJ3dm4RPT0BDjMlCh6KY9yCRNXxj833iUdfKA&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=S84YYrhW7PANrc_oLgWrPg&_nc_tpa=Q5bMBQKP7BFAH7GPVd72UF3z6zgRsvmAJkj0svA2M43djkNT1vVnShGsx6tUUyryk-A6miUZAenMFwzcqw&oh=00_AQVQxZsJSX6WytnAVuZXBsIZbq8xVDje64Su8pPCNJTDHw&oe=6B13FE46",
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=jaYK3LKAA9kQ7kNvwFtLg5X&_nc_oc=AdqiE5Z2ffKvZ9fbExgrMWuF_F3w-SMOJ0uzWMfprxfLWiiNOHxO7KfhhjxQ3fZ4VwU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=JdUsJZSbadQNxu5U26tk1Q&_nc_tpa=Q5bMBQLN9NRH3l5IuPXeg_QlVMyyXX81u8kNIgZhLdbPGx2OrpxDnn8I7DPlM3VSwzPWDtEg9en06vBRAA&oh=00_AQUDSDoECcEPzQafgn-TWZahUxE-faSwwYvKUf-NpFXlkQ&oe=6B13FE46",
             "time": "2026-12-01T10:35:59+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Health officials have not confirmed this here."
