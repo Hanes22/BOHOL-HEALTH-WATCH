@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 5,
+                "posts_checked": 6,
                 "results": {
+                    "new": 1,
                     "unchanged": 5
                 }
             }
         ]
     },
-    "max_seq": 41,
+    "max_seq": 42,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,27 @@
         }
     },
     "items": [
+        {
+            "seq": 42,
+            "id": "kanunay-kitang-nagbantay-ug-nangandam-batok-sa-duha-ka-dakon-ddaaa7d2",
+            "title": "Kanunay kitang nagbantay ug nangandam batok sa duha ka dakong hulga nga atong giatubang karon kabahin sa…",
+            "date": "2026-12-01",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Kanunay kitang nagbantay ug nangandam batok sa duha ka dakong hulga nga atong giatubang karon kabahin sa dengue ug El Niño. \n\nPila ka bulan na kitang gasige ug monitor niini ug nag-implementar ug mga programa aron pagpaubos sa mga kaso sa dengue, ingon man pag-preparar sa atong sektor sa agrikultura nga maminosan ang epekto niini sa atong mga mag-uuma. \n\nDili kini sayon nga krisis maong giawhag ko ang tanan nga magtinabangay kita kay kinahanglan nato karon ang panaghiusa para sa atong Probinsya. \n\n#ABanteBohol",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117597613537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/925729074_1762816768741232_5878573355869094699_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGRykt2vv6xKf2a-410kU3yPyLxmQrcdhk_IvGZCtx2Ge9O_MOLEpDV-qaY9yooPfuJKvaHVz0ntVAtBKwbpRJd&_nc_ohc=ZSQNIsda8HYQ7kNvwHFF9oU&_nc_oc=AdoqwK1O98FWCOnvpZjAA6kPfTV4SYrUgt8ML10URlXJ8bj20WTIJyoR43qpxZh75pE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=R8xo4l0fgF6q1d5583SQ4g&_nc_tpa=Q5bMBQIjD1J_UYZXqcFQhOdGwG0C370YeHsioIGrAEaTTtvgxaVEzGyBKKgN95dA0gA8Y5vy5YwwApMlzQ&oh=00_AQWu28-ymrIt0294cIv0bNzyDb-QX4BOl2V2I4H84Bp16A&oe=6B144940",
+            "time": "2026-12-01T15:47:52+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 41,
             "id": "bohol-news-shared-7-photos-55b220d9",
