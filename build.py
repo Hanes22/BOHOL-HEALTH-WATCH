@@ -19,21 +19,20 @@ seed = json.loads((ROOT / "data/seed.json").read_text(encoding="utf-8"))
 # "<" is escaped so report text can never close the script tag.
 payload = json.dumps(seed, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
-esbuild = ROOT / "node_modules/esbuild/bin/esbuild"
-if not esbuild.exists():
+if not (ROOT / "node_modules/esbuild").exists():
     raise SystemExit("esbuild is missing. Run `npm ci` in this folder first.")
+# esbuild's JavaScript API works the same on Windows and Linux. (On Linux, npm replaces
+# node_modules/esbuild/bin/esbuild with a native program, so it can't be run with node.)
+BUNDLE_JS = """
+const [entry, out] = process.argv.slice(1);
+require("esbuild").buildSync({
+  entryPoints: [entry], outfile: out, bundle: true, minify: true, format: "iife",
+  target: "es2017", jsx: "automatic", define: {"process.env.NODE_ENV": '"production"'}, logLevel: "warning",
+});
+"""
 with tempfile.TemporaryDirectory() as temp_dir:
     bundle_path = pathlib.Path(temp_dir) / "app.js"
-    subprocess.run(
-        [
-            "node", str(esbuild), str(ROOT / "web/app.jsx"),
-            "--bundle", "--minify", "--format=iife", "--target=es2017",
-            "--jsx=automatic", "--define:process.env.NODE_ENV=\"production\"",
-            "--outfile=" + str(bundle_path),
-        ],
-        cwd=ROOT,
-        check=True,
-    )
+    subprocess.run(["node", "-e", BUNDLE_JS, str(ROOT / "web/app.jsx"), str(bundle_path)], cwd=ROOT, check=True)
     # "</script" inside the bundle would end the inline script early.
     bundle = bundle_path.read_text(encoding="utf-8").replace("</script", "<\\/script")
 
