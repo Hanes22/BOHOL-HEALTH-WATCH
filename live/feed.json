@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 6,
+                "posts_checked": 7,
                 "results": {
+                    "new": 1,
                     "unchanged": 6
                 }
             }
         ]
     },
-    "max_seq": 42,
+    "max_seq": 43,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,27 @@
         }
     },
     "items": [
+        {
+            "seq": 43,
+            "id": "source-dytr-bohol-9b079e8d",
+            "title": "SOURCE: DYTR bohol",
+            "date": "2026-12-01",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "SOURCE: DYTR bohol",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117609769537045"
+            },
+            "notify": true,
+            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=J079LjDT8wMQ7kNvwFzhWFN&_nc_oc=AdrJdg1qmI4n7giinlDiPPPecnMTnyWZx_0Iw-tDj6Nll2WY6AC7FtrswrAs9N2WunU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=odvMI0_FJ7Rl-f_AHmM0Pw&_nc_tpa=Q5bMBQKjlp8esJRHA8pBQBtRZB2Zn98n7Tuxr3G2-tzBGOxBKQGVSES4YzokquE2WE0FP-HKXb4LnZPqtA&oh=00_AQUdz4GDJZ9nZqVOGUQcuO4eTs6qtdNLpJKFZMyGWIG46Q&oe=6B14585E",
+            "time": "2026-12-01T16:56:22+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 42,
             "id": "kanunay-kitang-nagbantay-ug-nangandam-batok-sa-duha-ka-dakon-ddaaa7d2",
