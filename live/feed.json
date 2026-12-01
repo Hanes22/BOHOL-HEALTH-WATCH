@@ -6,7 +6,7 @@
                 "page": "BOHOL news",
                 "status": "error",
                 "http_status": 400,
-                "error": "Graph error 190. Error validating access token: The session is invalid because the user logged out."
+                "error": "Graph error 190. Invalid OAuth 2.0 Access Token"
             }
         ]
     },
