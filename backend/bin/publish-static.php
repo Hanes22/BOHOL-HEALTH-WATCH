@@ -71,13 +71,22 @@ foreach ($tried as $feed) {
 // Facebook Page posts, using a Page access token stored as the GitHub Actions secret FB_ACCESS_TOKEN.
 // Never put a real token in this public file.
 // Tokens never contain spaces, so line breaks picked up when the token was copied are removed.
-$fbToken = preg_replace('/\s+/', '', (string) getenv('FB_ACCESS_TOKEN')) ?? '';
+$fbToken = trim(preg_replace('/\s+/', '', (string) getenv('FB_ACCESS_TOKEN')) ?? '', '"\'');
 $facebookDebug = [];
 foreach (bhw_config()['facebook_pages'] ?? [] as $page) {
     if ($fbToken === '') {
         $facebookDebug[] = ['page' => $page['name'], 'status' => 'missing_token',
             'error' => 'GitHub Actions secret FB_ACCESS_TOKEN is empty.'];
         echo "SKIPPED Facebook {$page['name']}: FB_ACCESS_TOKEN is empty\n";
+        continue;
+    }
+    // Facebook tokens are letters and digits starting with EAA. Describe the saved value without revealing it.
+    if (!preg_match('/^EAA[A-Za-z0-9]{20,}$/', $fbToken)) {
+        $facebookDebug[] = ['page' => $page['name'], 'status' => 'error', 'http_status' => 0,
+            'error' => sprintf('FB_ACCESS_TOKEN does not look like a Facebook token: %d characters, %s with EAA, %s other symbols. Paste the token again.',
+                strlen($fbToken), str_starts_with($fbToken, 'EAA') ? 'starts' : 'does not start',
+                preg_match('/[^A-Za-z0-9]/', $fbToken) ? 'contains' : 'no')];
+        echo "FAILED Facebook {$page['name']}: the saved token is not a Facebook token\n";
         continue;
     }
     [$debug, $fbOk] = bhw_sync_facebook_page($db, $page, $fbToken);
