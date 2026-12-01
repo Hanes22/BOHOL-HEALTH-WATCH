@@ -61,7 +61,7 @@ function bhw_install(PDO $db): void
         created_at VARCHAR(25) NOT NULL
     )$tail");
     // Databases created by an earlier version gain the newer columns here.
-    foreach (['image_url' => 'VARCHAR(700) NULL', 'tone' => 'VARCHAR(10) NULL'] as $col => $type) {
+    foreach (['image_url' => 'VARCHAR(700) NULL', 'tone' => 'VARCHAR(10) NULL', 'images' => 'TEXT NULL', 'pub_time' => 'VARCHAR(30) NULL'] as $col => $type) {
         try {
             $db->query("SELECT $col FROM reports LIMIT 1");
         } catch (PDOException $e) {
@@ -130,6 +130,16 @@ function bhw_row_to_item(array $r): array
     ];
     if (!empty($r['image_url'])) {
         $item['image'] = $r['image_url'];
+    }
+    $images = json_decode((string) ($r['images'] ?? ''), true);
+    if (is_array($images) && count($images) > 1) {
+        $item['images'] = $images;
+    }
+    if (!empty($r['pub_time'])) {
+        $item['time'] = $r['pub_time'];
+    }
+    if (($r['origin'] ?? '') === 'facebook') {
+        $item['via'] = 'facebook';
     }
     if (!empty($r['tone'])) {
         $item['tone'] = $r['tone'];

@@ -8,3 +8,4 @@ android/local.properties
 build-output/
 BoholHealthWatch.apk
 .buildtools/
+node_modules

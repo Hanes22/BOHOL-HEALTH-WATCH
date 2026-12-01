@@ -1,26 +1,51 @@
 #!/usr/bin/env python3
-"""Injects data/seed.json into web/app.html and writes the outputs.
+"""Bundles the React app (web/app.jsx) with esbuild, injects data/seed.json and writes the outputs.
 
-  dist/artifact.html                      fragment for hosted preview
-  web/index.html                          full page for any web host
+  dist/artifact.html                           fragment for hosted preview
+  web/index.html                               full page for any web host
   android/app/src/main/assets/www/index.html   page bundled in the APK
-  backend/data/seed.json                  starting reports for the database
+  backend/data/seed.json                       starting reports for the database
+
+Run `npm ci` once first, so node_modules holds React and esbuild.
 """
 import json
 import pathlib
 import shutil
+import subprocess
+import tempfile
 
 ROOT = pathlib.Path(__file__).parent
 seed = json.loads((ROOT / "data/seed.json").read_text(encoding="utf-8"))
 # "<" is escaped so report text can never close the script tag.
 payload = json.dumps(seed, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-page = (ROOT / "web/app.html").read_text(encoding="utf-8").replace("/*SEED*/", payload)
-assert "/*SEED*/" not in page
+
+esbuild = ROOT / "node_modules/esbuild/bin/esbuild"
+if not esbuild.exists():
+    raise SystemExit("esbuild is missing. Run `npm ci` in this folder first.")
+with tempfile.TemporaryDirectory() as temp_dir:
+    bundle_path = pathlib.Path(temp_dir) / "app.js"
+    subprocess.run(
+        [
+            "node", str(esbuild), str(ROOT / "web/app.jsx"),
+            "--bundle", "--minify", "--format=iife", "--target=es2017",
+            "--jsx=automatic", "--define:process.env.NODE_ENV=\"production\"",
+            "--outfile=" + str(bundle_path),
+        ],
+        cwd=ROOT,
+        check=True,
+    )
+    # "</script" inside the bundle would end the inline script early.
+    bundle = bundle_path.read_text(encoding="utf-8").replace("</script", "<\\/script")
+
+page = (ROOT / "web/app.html").read_text(encoding="utf-8")
+# str.replace, not re.sub, so backslashes in the bundle stay as they are.
+page = page.replace("/*SEED*/", payload).replace("/*REACT_APP*/", bundle)
+assert "/*SEED*/" not in page and "/*REACT_APP*/" not in page
 
 full = (
     '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-    '<meta name="theme-color" content="#0a56b0">\n'
+    '<meta name="theme-color" content="#06374a">\n'
     + page.replace("<style>", "</head><body>\n<style>", 1)
     + "\n</body></html>\n"
 )
@@ -35,4 +60,4 @@ assets.mkdir(parents=True, exist_ok=True)
 (assets / "index.html").write_text(full, encoding="utf-8")
 (ROOT / "backend/data").mkdir(parents=True, exist_ok=True)
 shutil.copy(ROOT / "data/seed.json", ROOT / "backend/data/seed.json")
-print("built", len(seed["items"]), "reports,", len(seed["tips"]), "guides")
+print("built", len(seed["items"]), "reports,", len(seed["tips"]), "guides,", len(bundle) // 1024, "KB of app code")

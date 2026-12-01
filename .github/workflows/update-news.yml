@@ -1,8 +1,8 @@
 name: Update news
 
 # GitHub's `schedule` trigger is throttled on busy days and may fire only every few hours,
-# so it can't be the only thing keeping the feed fresh. Each run therefore collects every
-# ~5 minutes for about 50 minutes, then starts the next run itself (workflow_dispatch from
+# so it can't be the only thing keeping the feed fresh. Each run therefore checks the Facebook Page
+# every ~2 minutes and the news sites every ~6 minutes for about 50 minutes, then starts the next run itself (workflow_dispatch from
 # GITHUB_TOKEN is allowed and is not throttled). The cron below only restarts the chain if it ever stops.
 on:
   schedule:
@@ -37,7 +37,7 @@ jobs:
           extensions: pdo_sqlite, curl, simplexml, mbstring
           coverage: none
 
-      - name: Collect news every 5 minutes
+      - name: Check the Facebook Page every 2 minutes and the news sites every 6
         env:
           BHW_CONFIG: backend/config.github.php
           FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
@@ -50,14 +50,23 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           END=$(( $(date +%s) + 50 * 60 ))
           rounds=0
+          full=0
           failed=0
+          next_full=0
           while :; do
             rounds=$((rounds + 1))
             # Start every round from the newest main, so edits to data/seed.json or the code apply at once.
             git fetch --quiet origin main && git reset --quiet --hard origin/main
-            if ! php backend/bin/publish-static.php; then
-              failed=$((failed + 1))
-              echo "Round $rounds: every source failed."
+            if [ "$(date +%s)" -ge "$next_full" ]; then
+              full=$((full + 1))
+              next_full=$(( $(date +%s) + 6 * 60 ))
+              if ! php backend/bin/publish-static.php; then
+                failed=$((failed + 1))
+                echo "Round $rounds: every source failed."
+              fi
+            elif [ -n "$FB_ACCESS_TOKEN" ]; then
+              # Facebook only. A failure here is logged and the next full round reports it in the feed.
+              BHW_ONLY=facebook php backend/bin/publish-static.php || echo "Round $rounds: Facebook check failed."
             fi
             if [ -n "$(git status --porcelain live/feed.json)" ]; then
               git add live/feed.json live/state.sqlite
@@ -66,14 +75,12 @@ jobs:
                 echo "Round $rounds: push failed. The next round collects again."
                 git rebase --abort 2>/dev/null || true
               fi
-            else
-              echo "Round $rounds: no new reports."
             fi
-            [ $(( $(date +%s) + 270 )) -lt "$END" ] || break
-            sleep 270
+            [ $(( $(date +%s) + 120 )) -lt "$END" ] || break
+            sleep 110
           done
-          echo "Finished $rounds rounds, $failed with every source failing."
-          [ "$failed" -lt "$rounds" ]
+          echo "Finished $rounds rounds. $failed of $full full rounds had every source failing."
+          [ "$failed" -lt "$full" ]
 
       - name: Start the next run
         if: always() && !cancelled()

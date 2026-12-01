@@ -3,9 +3,11 @@
 A phone-first health news and alerts app for Bohol.
 
 ```
-web/app.html      The app screens, shared by the web and Android versions
+web/app.jsx       The app screens in React, shared by the web and Android versions
+web/app.html      Page shell and styles the React app is bundled into
 data/seed.json    The checked starting reports and health tips
-build.py          Puts the data into the app. Run it after editing either file
+build.py          Bundles React with esbuild and puts the data into the app.
+                  Run `npm ci` once, then `python build.py` after editing any of these
 build-apk-windows.bat   Builds the APK on Windows
 .github/workflows/      Builds the APK on GitHub
 backend/          PHP news collector, feed API and admin page
@@ -16,7 +18,8 @@ android/          Android Studio project
 
 | Part | Status |
 |---|---|
-| App screens | Tested in Chromium at Pixel 5 size, in light and dark |
+| App screens (React) | Tested in Chrome at phone size, in light and dark, with live feed data and sample Page posts |
+| Facebook Page sync | New, edited, deleted, photo-only and album posts tested against a stand-in for the Graph API |
 | Collector and classifier | `php backend/tests/run.php` passes |
 | Feed API, admin page, app reading live data | Tested together on PHP with SQLite |
 | MySQL | **Not tested.** No MySQL server was available. The SQL is kept portable |
@@ -31,7 +34,7 @@ This repo must stay **public**, because the app reads its news from it.
 1. Push or upload this folder to `main`, including `.github`, `live` and `android/app/debug.keystore`.
 2. **Build APK** runs by itself. Each build is published at
    `https://github.com/Hanes22/BOHOL-HEALTH-WATCH/releases/latest/download/BoholHealthWatch.apk`
-3. **Update news** writes `live/feed.json`. GitHub's own cron is throttled and can skip hours, so each run collects every ~5 minutes for about 50 minutes and then starts the next run itself. A cron at :07 and :37 restarts the chain if it ever stops. Starting it by hand (the app's **Collect Page posts** link or the Actions tab) replaces the running loop and collects right away.
+3. **Update news** writes `live/feed.json`. GitHub's own cron is throttled and can skip hours, so each run checks the Facebook Page every ~2 minutes and the news sites every ~6 minutes for about 50 minutes, then starts the next run itself. A cron at :07 and :37 restarts the chain if it ever stops. Starting it by hand (the Actions tab, or **Open collector log** in the app's Profile) replaces the running loop and collects right away.
 4. If "Update news" can't push, set Settings > Actions > General > Workflow permissions to "Read and write".
 
 The app reads the feed when opened, when reopened, and about every minute while open. Android background checks run about every 15 minutes. GitHub may delay scheduled runs, so updates are not guaranteed to arrive on an exact minute.
@@ -47,14 +50,22 @@ Stories from the feeds in `backend/config.github.php` publish without review, in
 - **Images:** taken from the feed or the article's sharing image. Stories about deaths or outbreaks get no image. Images load from the publisher and remain their property.
 - **Notifications:** stories naming Bohol or its towns can notify phones, subject to each person's Profile choices.
 
-### Trusted Facebook pages
-The **Update news** workflow checks the configured Facebook Page on scheduled runs (about every 5 minutes) and adds new health posts to the same feed used by the mobile app. The app's **Check feed** button only reloads the published feed; use **Collect Page posts** to start a fresh Facebook collection, then return and tap **Check feed**. It needs a Meta app and a Page access token with permission to read posts from that Page. A Page you manage can be tested with your app role; using the integration for other users or public Pages may require Meta App Review and Page Public Content Access.
+### The BOHOL news Facebook Page
+Every post on the **BOHOL news** Page (ID `1448497761679246`) is mirrored into the app: text posts, single photos, albums (up to 10 photos), shared links and videos (shown with their preview picture). **Update news** checks the Page about every 2 minutes. Posts edited on Facebook are updated in the app, and posts deleted from the Page are removed. Each new post can notify phones, following each person's Profile choices. Page posts show the Facebook logo and an "Open this post on Facebook" button; likes and comments stay on Facebook.
 
-1. The configured Page is **BOHOL news** (ID `1448497761679246`). In the GitHub repository, you can override its name with Actions variable `FB_PAGE_NAME`. You can optionally set `FB_PAGE_TRUST=official` only when it is an official government health Page; other Pages are labeled News report.
-2. Add the Page access token as an Actions secret named `FB_ACCESS_TOKEN`. Never commit or share the token in chat.
-3. Run **Actions > Update news > Run workflow**. Check its log for `Facebook <page>: {…}` or `FAILED Facebook`. The app's **Feed diagnostics** shows the last feed fetch, the Facebook collector result stored in that feed, and the number of Page posts currently shown. New health posts appear after the workflow finishes and you tap **Check feed**; phones can notify based on each user's Profile choices.
+It reads the Page through the Graph API with a Page access token kept in the Actions secret `FB_ACCESS_TOKEN`. Never commit the token or paste it in chat. The app's **Profile > Live feed** shows whether the last check worked.
 
-Set `FB_PAGE_ID` as an Actions variable to override the configured Page. Facebook posts from this configured health page are imported. Revoke and replace the token if it is exposed, and renew it if Meta expires it.
+#### Get a Page token that doesn't expire
+A token copied straight from Graph API Explorer lasts about an hour and dies when you log out. That is what stopped the feed in November ("The session is invalid because the user logged out"). Make a long-lived one instead:
+
+1. Open [Graph API Explorer](https://developers.facebook.com/tools/explorer/). Choose your Meta app. Under **User or Page**, choose **Get User Access Token** and tick `pages_show_list` and `pages_read_engagement`. Click **Generate Access Token** and allow it for BOHOL news.
+2. Open the [Access Token Debugger](https://developers.facebook.com/tools/debug/accesstoken/), paste that token, click **Debug**, then **Extend Access Token** at the bottom. Copy the new token.
+3. Back in Graph API Explorer, paste the extended token into **Access Token**, run `GET me/accounts?fields=name,access_token`, and copy the `access_token` shown under BOHOL news.
+4. Paste it into the Access Token Debugger to check it says **Expires: Never** and lists the two permissions.
+5. In this repo, open **Settings > Secrets and variables > Actions**, edit `FB_ACCESS_TOKEN` and paste the Page token.
+6. Run **Actions > Update news > Run workflow**. The log should show `Facebook BOHOL news: {...}`.
+
+This token keeps working until you change your Facebook password, remove the app, or stop being an admin of the Page. A Page you manage works while the Meta app stays in development mode; other Pages need Meta App Review.
 
 ### Other ways to build
 `build-apk-windows.bat` or Android Studio also work, using the `android` folder.

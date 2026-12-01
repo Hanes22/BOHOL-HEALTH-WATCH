@@ -5,7 +5,7 @@ declare(strict_types=1);
 if (PHP_SAPI !== 'cli') {
     exit("Run this from the command line.\n");
 }
-require_once dirname(__DIR__) . '/lib/collector.php';
+require_once dirname(__DIR__) . '/lib/facebook.php';
 
 $root = dirname(__DIR__, 2);
 if (!is_dir("$root/live")) {
@@ -49,7 +49,9 @@ foreach ($seed['items'] as $i) {
 
 $ok = 0;
 $anySourceOk = false;
-$tried = bhw_config()['feeds'];
+// BHW_ONLY=facebook checks the Facebook Page alone. The workflow does this between full rounds,
+// so Page posts reach the app within minutes while the news sites are read less often.
+$tried = getenv('BHW_ONLY') === 'facebook' ? [] : bhw_config()['feeds'];
 foreach ($tried as $feed) {
     $xml = bhw_fetch($feed['url']);
     $items = $xml === null ? [] : bhw_parse_feed($xml);
@@ -66,51 +68,24 @@ foreach ($tried as $feed) {
     }
     echo "{$feed['name']}: ", json_encode($tally), "\n";
 }
-// Facebook Page posts, using a Page access token stored as a GitHub Actions secret.
-// Search for FB_ACCESS_TOKEN in GitHub Settings > Secrets and variables > Actions.
-// Placeholder only (do not put a real token in this public file): FB_ACCESS_TOKEN=YOUR_PAGE_ACCESS_TOKEN_HERE
+// Facebook Page posts, using a Page access token stored as the GitHub Actions secret FB_ACCESS_TOKEN.
+// Never put a real token in this public file.
 $fbToken = getenv('FB_ACCESS_TOKEN') ?: '';
 $facebookDebug = [];
-if ($fbToken !== '') {
-    foreach (bhw_config()['facebook_pages'] ?? [] as $page) {
-        $query = http_build_query(['fields' => 'message,created_time,permalink_url,full_picture', 'limit' => 10, 'access_token' => $fbToken]);
-        $httpStatus = 0;
-        $body = bhw_fetch('https://graph.facebook.com/v26.0/' . rawurlencode($page['id']) . '/posts?' . $query, $httpStatus, true);
-        $posts = $body === null ? null : json_decode($body, true);
-        if (!is_array($posts) || !isset($posts['data'])) {
-            $graphError = is_array($posts) && is_array($posts['error'] ?? null) ? $posts['error'] : [];
-            $err = (string) ($graphError['message'] ?? 'invalid response');
-            $err = str_replace($fbToken, '[redacted]', $err);
-            $code = isset($graphError['code']) ? ' Graph error ' . (int) $graphError['code'] . '.' : '';
-            $facebookDebug[] = ['page' => $page['name'], 'status' => 'error', 'http_status' => $httpStatus,
-                'error' => trim($code . ' ' . $err)];
-            echo "FAILED Facebook {$page['name']}: HTTP {$httpStatus}.{$code} {$err}\n";
-            continue;
-        }
-        $tally = [];
-        foreach ($posts['data'] as $post) {
-            $message = trim((string) ($post['message'] ?? ''));
-            if ($message === '') {
-                continue;
-            }
-            $r = bhw_ingest($db, [
-                'title' => bhw_excerpt($message, 110), 'url' => (string) ($post['permalink_url'] ?? ''), 'html' => $message,
-                'date' => (string) ($post['created_time'] ?? ''), 'image' => $post['full_picture'] ?? null,
-            ], $page['name'], [
-                'trust' => ($page['trust'] ?? 'news') === 'official' ? 'official' : 'news',
-                'all_health' => !empty($page['all_health']),
-            ]);
-            $tally[$r] = ($tally[$r] ?? 0) + 1;
-        }
-        $facebookDebug[] = ['page' => $page['name'], 'status' => 'ok', 'posts_checked' => count($posts['data']),
-            'results' => $tally];
-        $anySourceOk = true;
-        echo "Facebook {$page['name']}: ", json_encode($tally), "\n";
-    }
-} else {
-    foreach (bhw_config()['facebook_pages'] ?? [] as $page) {
+foreach (bhw_config()['facebook_pages'] ?? [] as $page) {
+    if ($fbToken === '') {
         $facebookDebug[] = ['page' => $page['name'], 'status' => 'missing_token',
             'error' => 'GitHub Actions secret FB_ACCESS_TOKEN is empty.'];
+        echo "SKIPPED Facebook {$page['name']}: FB_ACCESS_TOKEN is empty\n";
+        continue;
+    }
+    [$debug, $fbOk] = bhw_sync_facebook_page($db, $page, $fbToken);
+    $facebookDebug[] = $debug;
+    if ($fbOk) {
+        $anySourceOk = true;
+        echo "Facebook {$page['name']}: ", json_encode($debug['results']), "\n";
+    } else {
+        echo "FAILED Facebook {$page['name']}: HTTP {$debug['http_status']}. {$debug['error']}\n";
     }
 }
 if ($ok > 0) {

@@ -1,0 +1,16 @@
+{
+  "name": "bohol-health-watch",
+  "private": true,
+  "version": "1.0.0",
+  "description": "React UI bundled into standalone web and Android pages",
+  "scripts": {
+    "build": "python build.py"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

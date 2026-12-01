@@ -7,6 +7,8 @@ on:
       - "android/**"
       - "web/**"
       - "build.py"
+      - "package.json"
+      - "package-lock.json"
       - ".github/workflows/build-apk.yml"
   workflow_dispatch:
 
@@ -28,7 +30,15 @@ jobs:
         with:
           packages: "platform-tools platforms;android-35 build-tools;35.0.0"
 
-      - name: Put the latest screens and data into the app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install React and esbuild
+        run: npm ci --no-audit --no-fund
+
+      - name: Bundle the React app and data into the APK
         run: python3 build.py
 
       - name: Build debug APK
