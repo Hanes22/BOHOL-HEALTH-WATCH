@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 8,
+                "posts_checked": 9,
                 "results": {
+                    "new": 1,
                     "unchanged": 8
                 }
             }
         ]
     },
-    "max_seq": 36,
+    "max_seq": 37,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,32 @@
         }
     },
     "items": [
+        {
+            "seq": 37,
+            "id": "provincial-hospitals-daily-census-update-22b0c2d1",
+            "title": "PROVINCIAL HOSPITALS DAILY CENSUS UPDATE",
+            "date": "2026-12-01",
+            "category": "dengue",
+            "trust": "news",
+            "alert": "watch",
+            "scope": "municipal",
+            "municipalities": [
+                "Clarin",
+                "Dagohoy",
+                "Maribojoc"
+            ],
+            "summary": "PROVINCIAL HOSPITALS DAILY CENSUS UPDATE\nAs of November 30, 2026\nThe Provincial Government of Bohol, through the Provincial Health Office, continues to closely monitor patient admissions, bed occupancy, and dengue cases across all 10 Capitol-run provincial and district hospitals to ensure responsive and accessible healthcare for every Boholano.\nKEY STATISTICAL HIGHLIGHTS:\n• Total Admissions: 520 patients across an Authorized Bed Capacity of 335 beds, reflecting a high overall Bed Occupancy Rate of 169.62%. Nine out of 10 hospitals are currently operating above 100% capacity, led by Francisco Dagohoy Memorial Hospital (376% Bed Occupancy Rate; 94 admissions) and Clarin Community Hospital (240.00% Bed Occupancy Rate; 36 admissions).\n• Dengue Share in Admissions: Out of the 520 total admitted patients, 189 are dengue cases—accounting for 36.35% (roughly 1 in every 3 admissions) province-wide.\n• Hospitals with Highest Dengue Case Loads:\n  - Francisco Dagohoy Memorial Hospital: 51 cases (54.26% of its admissions)\n  - Garcia Memorial Provincial Hospital: 39 cases (28.47% of its admissions)\n  - Teodoro B. Galagar District Hospital: 18 cases (26.09% of its admissions)\n  - Clarin Community Hospital: 18 cases (50.00% of its admissions)\n  (Note: Cong. Natalio Castillo Memorial Hospital and Maribojoc Community Hospital also recorded a 50.00% dengue share among their admitted patients.)\n• Emergency Room and Outpatient Department: 54 patients were catered to in Emergency Rooms across the province (101.91% Emergency Room Bed Occupancy Rate), alongside 15 Outpatient Department consultations recorded at Cong. Natalio Castillo Memorial Hospital as most Outpatient Departments are currently closed.\nPUBLIC HEALTH REMINDER:\nWith dengue accounting for over one-third of all hospital admissions, the Provincial Health Office urges every household to strictly practice the 4S Strategy against Dengue:\n1. Search and destroy mosquito-breeding sites.\n2. Self-protection measures (use insect repellent, wear long sleeves and pants).\n3. Seek early consultation at the nearest Rural Health Unit or hospital at the first sign of fever.\n4. Support fogging or spraying only in hotspot areas where an increase in cases is registered.\nMagtinabangay kita alang sa usa ka himsog ug luwas nga Bohol!\n\n-Bohol Provincial Health Office",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117533353537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=jaYK3LKAA9kQ7kNvwEFe-MM&_nc_oc=AdpN_8gkaPsq2cYyF5jJvKIXUw9BTLjJ3dm4RPT0BDjMlCh6KY9yCRNXxj833iUdfKA&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=S84YYrhW7PANrc_oLgWrPg&_nc_tpa=Q5bMBQKP7BFAH7GPVd72UF3z6zgRsvmAJkj0svA2M43djkNT1vVnShGsx6tUUyryk-A6miUZAenMFwzcqw&oh=00_AQVQxZsJSX6WytnAVuZXBsIZbq8xVDje64Su8pPCNJTDHw&oe=6B13FE46",
+            "time": "2026-12-01T10:35:59+08:00",
+            "via": "facebook",
+            "alertNote": "From a news report. Health officials have not confirmed this here."
+        },
         {
             "seq": 36,
             "id": "bohol-dengeu-update-e8f8eb36",
