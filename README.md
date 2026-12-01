@@ -62,8 +62,10 @@ A token copied straight from Graph API Explorer lasts about an hour and dies whe
 2. Open the [Access Token Debugger](https://developers.facebook.com/tools/debug/accesstoken/), paste that token, click **Debug**, then **Extend Access Token** at the bottom. Copy the new token.
 3. Back in Graph API Explorer, paste the extended token into **Access Token**, run `GET me/accounts?fields=name,access_token`, and copy the `access_token` shown under BOHOL news.
 4. Paste it into the Access Token Debugger to check it says **Expires: Never** and lists the two permissions.
-5. In this repo, open **Settings > Secrets and variables > Actions**, edit `FB_ACCESS_TOKEN` and paste the Page token.
-6. Run **Actions > Update news > Run workflow**. The log should show `Facebook BOHOL news: {...}`.
+5. In this repo, open **Settings > Secrets and variables > Actions**, edit `FB_ACCESS_TOKEN` and paste the Page token. Copy it from a text box (Ctrl+A, Ctrl+C), not from highlighted text, which can pick up extra characters.
+6. Run **Actions > Update news > Run workflow**. A run that is already going keeps the old token until it ends, so always start a new run after changing the secret. The app's Profile > Live feed should then say "connected".
+
+Quicker route, used on 1 Dec 2026: in Graph API Explorer pick **BOHOL news** under **User or Page**, click the blue (i) next to the token, **Open in Access Token Tool**, **Extend Access Token**, then **Debug** on the new token and copy it from the text box. That token lasts about 2 months (the current one until 30 Jan 2027), so renew it before then.
 
 This token keeps working until you change your Facebook password, remove the app, or stop being an admin of the Page. A Page you manage works while the Meta app stays in development mode; other Pages need Meta App Review.
 
