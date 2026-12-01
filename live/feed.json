@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 6,
+                "posts_checked": 7,
                 "results": {
+                    "new": 1,
                     "unchanged": 6
                 }
             }
         ]
     },
-    "max_seq": 34,
+    "max_seq": 35,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,26 @@
         }
     },
     "items": [
+        {
+            "seq": 35,
+            "id": "new-test-fa95b03e",
+            "title": "new test",
+            "date": "2026-12-01",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "new test",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117531901537045"
+            },
+            "notify": true,
+            "time": "2026-12-01T10:26:28+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 34,
             "id": "test-post-bohol-health-watch-app-sync-check-please-ignore-1f62fe11",
