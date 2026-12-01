@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 9,
+                "posts_checked": 10,
                 "results": {
+                    "new": 1,
                     "unchanged": 9
                 }
             }
         ]
     },
-    "max_seq": 37,
+    "max_seq": 38,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,32 @@
         }
     },
     "items": [
+        {
+            "seq": 38,
+            "id": "provincial-hospitals-daily-census-update-9c83e7ea",
+            "title": "PROVINCIAL HOSPITALS DAILY CENSUS UPDATE",
+            "date": "2026-12-01",
+            "category": "dengue",
+            "trust": "news",
+            "alert": "watch",
+            "scope": "municipal",
+            "municipalities": [
+                "Clarin",
+                "Dagohoy",
+                "Maribojoc"
+            ],
+            "summary": "PROVINCIAL HOSPITALS DAILY CENSUS UPDATE\nAs of November 30, 2026\nThe Provincial Government of Bohol, through the Provincial Health Office, continues to closely monitor patient admissions, bed occupancy, and dengue cases across all 10 Capitol-run provincial and district hospitals to ensure responsive and accessible healthcare for every Boholano.\nKEY STATISTICAL HIGHLIGHTS:\n• Total Admissions: 520 patients across an Authorized Bed Capacity of 335 beds, reflecting a high overall Bed Occupancy Rate of 169.62%. Nine out of 10 hospitals are currently operating above 100% capacity, led by Francisco Dagohoy Memorial Hospital (376% Bed Occupancy Rate; 94 admissions) and Clarin Community Hospital (240.00% Bed Occupancy Rate; 36 admissions).\n• Dengue Share in Admissions: Out of the 520 total admitted patients, 189 are dengue cases—accounting for 36.35% (roughly 1 in every 3 admissions) province-wide.\n• Hospitals with Highest Dengue Case Loads:\n  - Francisco Dagohoy Memorial Hospital: 51 cases (54.26% of its admissions)\n  - Garcia Memorial Provincial Hospital: 39 cases (28.47% of its admissions)\n  - Teodoro B. Galagar District Hospital: 18 cases (26.09% of its admissions)\n  - Clarin Community Hospital: 18 cases (50.00% of its admissions)\n  (Note: Cong. Natalio Castillo Memorial Hospital and Maribojoc Community Hospital also recorded a 50.00% dengue share among their admitted patients.)\n• Emergency Room and Outpatient Department: 54 patients were catered to in Emergency Rooms across the province (101.91% Emergency Room Bed Occupancy Rate), alongside 15 Outpatient Department consultations recorded at Cong. Natalio Castillo Memorial Hospital as most Outpatient Departments are currently closed.\nPUBLIC HEALTH REMINDER:\nWith dengue accounting for over one-third of all hospital admissions, the Provincial Health Office urges every household to strictly practice the 4S Strategy against Dengue:\n1. Search and destroy mosquito-breeding sites.\n2. Self-protection measures (use insect repellent, wear long sleeves and pants).\n3. Seek early consultation at the nearest Rural Health Unit or hospital at the first sign of fever.\n4. Support fogging or spraying only in hotspot areas where an increase in cases is registered.\nMagtinabangay kita alang sa usa ka himsog ug luwas nga Bohol!\n\nsource: Bohol Provincial Health Office",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117534331537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=Q4k38PYVYRkQ7kNvwHksugb&_nc_oc=AdqzqpxRbg2quEktdG_EfUMJ2WWEoqHnoogT0ZSVJ6HpVWtxkR9pYdaCoR-x2GWvvKI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=aQxwd7XV1Vc_N2gwWkVzLg&_nc_tpa=Q5bMBQLbcoMcIhoEpMPaP43wIxpiuDajhuUABwDWCrHj93DCK_vQM7nr7kJc-1pSAmPkEmT7v3pwAwMVjg&oh=00_AQUg0hGsbZOIlawLdECl2SEH8dEYVXxTtWpCIm902xsBzA&oe=6B13FF1E",
+            "time": "2026-12-01T10:40:53+08:00",
+            "via": "facebook",
+            "alertNote": "From a news report. Health officials have not confirmed this here."
+        },
         {
             "seq": 37,
             "id": "provincial-hospitals-daily-census-update-22b0c2d1",
