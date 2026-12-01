@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 4,
+                "posts_checked": 5,
                 "results": {
+                    "new": 1,
                     "unchanged": 4
                 }
             }
         ]
     },
-    "max_seq": 40,
+    "max_seq": 41,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,36 @@
         }
     },
     "items": [
+        {
+            "seq": 41,
+            "id": "bohol-news-shared-7-photos-55b220d9",
+            "title": "BOHOL news shared 7 photos",
+            "date": "2026-12-01",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BOHOL news shared 7 photos",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117591103537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927966689_1712507664222987_1242020709282789650_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFRB7EdgW7NQbkFNwqXdVrNL10C9FYzJW0vXQL0VjMlbYcm7shPtH7E0ZjuYqqzv4leDhe1AE54WTV4F7vEYVfk&_nc_ohc=oTZGOGeC6BIQ7kNvwEuvcaA&_nc_oc=AdrnGQg10OrUamCHawbZvWxENzOUAOfQF5dJC168A5FtQfCW0DPDvGYfR2pL8uxR34c&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQLFiCD_CNcEXwnhBKGzgXIMalKTOVzAR9tL28Ri7blZoOPllPYvSFfJFY72YNOR7uEynr0HpEHZqw&oh=00_AQXTbCD6Bf4MFGOXhmA-4fGNruQYl4z3ka2h5YAww0-iwg&oe=6B1450B0",
+            "images": [
+                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927966689_1712507664222987_1242020709282789650_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFRB7EdgW7NQbkFNwqXdVrNL10C9FYzJW0vXQL0VjMlbYcm7shPtH7E0ZjuYqqzv4leDhe1AE54WTV4F7vEYVfk&_nc_ohc=oTZGOGeC6BIQ7kNvwEuvcaA&_nc_oc=AdrnGQg10OrUamCHawbZvWxENzOUAOfQF5dJC168A5FtQfCW0DPDvGYfR2pL8uxR34c&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQLFiCD_CNcEXwnhBKGzgXIMalKTOVzAR9tL28Ri7blZoOPllPYvSFfJFY72YNOR7uEynr0HpEHZqw&oh=00_AQXTbCD6Bf4MFGOXhmA-4fGNruQYl4z3ka2h5YAww0-iwg&oe=6B1450B0",
+                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/930422668_1712507760889644_7192493842981727404_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHDrOboY1hH6fRPtpSToS85_nL-2WlT2fr-cv7ZaVPZ-ujxYnj5GRclbUY_6uOLsDvzVOib-E0II-ahY0fPCo8T&_nc_ohc=thWrCj3JLugQ7kNvwGZvTP4&_nc_oc=AdrVgAXG7xVNO02Sc-26qjUUPkS7PBkB8PUSXQxiRoQVr7XwAaQ1eba5GZ4E8fpx_IA&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQKc31xC0Zj2QD44fzJe6bZqTjpX6kPGhdVF22IhiH9JXVmKBnCuyGwe9HBHZ4zjvX8hxDNtqey11g&oh=00_AQWXJz-pyjhFrHEyBV6KavQHfbpg0f6YmEV7lvfXfwp2jQ&oe=6B14513F",
+                "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937445885_1712507714222982_4416957213957226047_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHnZW2M82N81MtEPSqWP5r_ERvja4dCW-gRG-Nrh0Jb6E8Z0q7Qvm8tyRRTXxrepZMQRIsNhPFYGMof8UbiC20H&_nc_ohc=QR7gOAlxVwAQ7kNvwFz5f8K&_nc_oc=AdrKvPUmmrD3QxucCAVWWx_pPo86AV9HzLkmioQdVhiJacYODHEPiK0Ad4NDIh2e5Vo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQLTkge6QwHm6O5z7zHXsXk5gGfWOLM5rOMQUWfw0PQu7uCIvqCfMWGcE_BhYJbipdIFvfv3y8zHJQ&oh=00_AQXkr9YDeWp4B3zMAdAl-rQx2EznA1yHdCb_rVIImeBnNA&oe=6B144FA1",
+                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/934055870_1712507654222988_7339481559160451898_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGcFBMiMGuuC6UHSNh8wpTSfV6cpfPI-k19Xpyl88j6TXRrwgs6KN6wWo19rMmptRHn1W9-C879Tmziqx5hDKDa&_nc_ohc=pOwl3p55p20Q7kNvwGCYmVB&_nc_oc=AdrdG8NZBNcCCFt7M2rmaz0lJv9HUvx0KSS9ZOW3wDrMqxTFR9BaFibNF_hm_pgGryk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQJr4e_qktUMFtd6iVfXQ1dQgXdzxP_wqtXCLKXGkq8XICvalvHhYe1vd7pGVdTkk7PAEGPcg84iEA&oh=00_AQXh_0WQgR33XE5R0-a0mNtZrVy01s13DKZu1Ss2bAqmkA&oe=6B14544C",
+                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927998930_1712507754222978_3749945942224538324_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGVhZZiA1VENaMIQCpa8HMLEf9C2zq6zf0R_0LbOrrN_Y_vfa-Y9tr78O-aw7GXiuecTDG1-3jaqmf9LY0bpLje&_nc_ohc=SC5w719swZwQ7kNvwHXwEB-&_nc_oc=AdqBAjXXicLQbc8KdXNkPeRPivGXatKl5wPMsKCm0mKcvFDgRg0FjCbaCLIj7zARi9A&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQLuV65P6X-ZaaWsfS-WM0HskR8qvJv6Z9COqdqnsHstWPgujNylVRnGcneMvRgL0ViWLdqAqt4Biw&oh=00_AQVt5sWRNL73t1QVQVFoZb6XZ8i18Ze3jNmmnyQTfbl1uA&oe=6B143E57",
+                "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/930348113_1712507730889647_6498773396252914969_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGiEXX-yfNqMHtrYBq80QYSyJHe_tioFZ_Ikd7-2KgVn-h8TCjSrauH9q11jZpdFSOUDqqETJcR3vR7FD8X0ESW&_nc_ohc=mxbj7fTajbcQ7kNvwGj5l8w&_nc_oc=AdrBYN-Sz3X2ejgTn7t5W1qmWR335tBCeHDYXAoz3MkO9vVVZmhELuZrImKc6OLYEkY&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQJw9Y35BD7Yw6_tIyTyrK5dEnL50zZ-v0Gu2buNUrzxKHj8mzlckW2qpehYUbVrY3duOPCZxzxd6w&oh=00_AQXrUCbAc3kIAzRHmjqBCG1rRZhexS0PLtoQcRmG8zhljQ&oe=6B145A08",
+                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927929257_1712507790889641_7548379989472594754_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFwd7ycqKGEvwGAEJltwEHT5loJ3K2vCTHmWgncra8JMbtjbLMWLnsAXuM7btrQFapEB3-DIlvsWRHpFcQ-02sN&_nc_ohc=_Tn3n8quvLMQ7kNvwHTDuIu&_nc_oc=Adp9kgaRnnLJiBVdY6a-gOQO1SfQcXk2cYXX6Ut8_iNRskq0BgkxiGsF122CuNuFFCw&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2Zng5k80HjIY-uLZmVwgPw&_nc_tpa=Q5bMBQLOn9ny_nc64Q46WxAl_v6AHbghsTRcruHG6nbYpGPO_aXbP-_4lMGXIsYNnPbRbqqCnNeIgjYs5Q&oh=00_AQU2ym7uFCIwda0pAJ4RtKgZAsNRTdkGlx4vScC8dlqxbg&oe=6B145A9B"
+            ],
+            "time": "2026-12-01T15:12:03+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 40,
             "id": "tagbilaran-citywide-cleanup-kontra-dengue-d9ffca03",
