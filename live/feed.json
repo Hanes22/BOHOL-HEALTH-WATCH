@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 3,
+                "posts_checked": 4,
                 "results": {
+                    "new": 1,
                     "unchanged": 3
                 }
             }
         ]
     },
-    "max_seq": 39,
+    "max_seq": 40,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,29 @@
         }
     },
     "items": [
+        {
+            "seq": 40,
+            "id": "tagbilaran-citywide-cleanup-kontra-dengue-d9ffca03",
+            "title": "🦟 TAGBILARAN CITYWIDE CLEANUP KONTRA DENGUE!",
+            "date": "2026-12-01",
+            "category": "dengue",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "🦟 TAGBILARAN CITYWIDE CLEANUP KONTRA DENGUE!\n\nSukad Lunes, 315 TUPAD workers ang nanglimpyo sa mga barangay ug eskwelahan sa Tagbilaran. \n\nKauban ang DOLE pinaagi sa TUPAD, atong partner agencies, city health office, barangay teams ug mga eskwelahan, gipanghipos ang daang ligid, botelya ug basura nga puwedeng matigoman og tubig ug puy-an sa lamok.\n\n🩺 Since August, padayon gihapon atong FREE CBC ug Dengue NS1 testing, sumala sa assessment sa health personnel, nga adunay priority lane. Abre ang City Health Office hangtod 10:00pm. \n\nHangyo lang jud ko sa atong mga parents & guardians nga di mo kumpyansa. Ug simbako ma hospital, naa pod ta tabang ma hatag adto lang ipaagi sa CMO office. \n\nAmping, Tagbilaran! 💚\n\n#BabaYapJaneYap\n#YapJala",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117586045537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/932135321_1691079002690497_2134913549257265640_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHVTV4dCwzbvVjALZSbxlzkOLdjWTJ3ZjM4t2NZMndmM9bSc7HfX_l25ZU25XNiFeWMsFI_X31OLTJrHUhWB0Kb&_nc_ohc=-XnaGGEhRsMQ7kNvwEoDUQh&_nc_oc=AdrOyMJsX-_uoNCwXogilE6wBvOe4n1kMGrkfMQTEE_q24GYg9YIrenatC8aDkuyFW4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=sQW6eT8mxjW0eA-5LYkI8A&_nc_tpa=Q5bMBQJJGJSnKAOWzhMhG0yXBk6TBmZANtCVwD3zJpgm5jlH9Rl1ri5qQAdYVxcw8kLzFckA15Ky__EdUQ&oh=00_AQVRsQ-sj3s9FEXytfagxlS_kKr5mNgEwybFRR_rAJRJUA&oe=6B142F1E",
+            "time": "2026-12-01T14:47:11+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 39,
             "id": "provincial-ug-district-hospitals-sa-bohol-milapas-sa-158-ang-3eea5284",
