@@ -4,13 +4,16 @@
         "facebook": [
             {
                 "page": "BOHOL news",
-                "status": "error",
-                "http_status": 400,
-                "error": "Graph error 190. Invalid OAuth 2.0 Access Token"
+                "status": "ok",
+                "posts_checked": 6,
+                "results": {
+                    "new": 2,
+                    "unchanged": 4
+                }
             }
         ]
     },
-    "max_seq": 32,
+    "max_seq": 34,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -56,6 +59,26 @@
         }
     },
     "items": [
+        {
+            "seq": 34,
+            "id": "test-post-bohol-health-watch-app-sync-check-please-ignore-1f62fe11",
+            "title": "Test post: Bohol Health Watch app sync check. Please ignore.",
+            "date": "2026-12-01",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Test post: Bohol Health Watch app sync check. Please ignore.",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117527245537045"
+            },
+            "notify": true,
+            "time": "2026-12-01T10:03:11+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 32,
             "id": "dengue-surge-grips-provinces-as-cases-death-toll-mount-c59a8001",
@@ -272,6 +295,26 @@
             "image": "https://i0.wp.com/theboholtribune.com/wp-content/uploads/2026/11/image-106.png?resize=343%2C240&ssl=1"
         },
         {
+            "seq": 33,
+            "id": "check-4-82b99b6a",
+            "title": "check 4",
+            "date": "2026-11-11",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "check 4",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122108341515537045"
+            },
+            "notify": true,
+            "time": "2026-11-11T14:56:33+08:00",
+            "via": "facebook"
+        },
+        {
             "seq": 21,
             "id": "test-3-75f4862c",
             "title": "test 3",
@@ -287,7 +330,9 @@
                 "name": "BOHOL news",
                 "url": "https://www.facebook.com/122108275887537045/posts/122108300439537045"
             },
-            "notify": false
+            "notify": false,
+            "time": "2026-11-11T13:55:56+08:00",
+            "via": "facebook"
         },
         {
             "seq": 20,
@@ -305,7 +350,9 @@
                 "name": "BOHOL news",
                 "url": "https://www.facebook.com/122108275887537045/posts/122108277273537045"
             },
-            "notify": false
+            "notify": false,
+            "time": "2026-11-11T13:21:51+08:00",
+            "via": "facebook"
         },
         {
             "seq": 19,
@@ -323,7 +370,9 @@
                 "name": "BOHOL news",
                 "url": "https://www.facebook.com/122108275887537045/posts/122108284569537045"
             },
-            "notify": false
+            "notify": false,
+            "time": "2026-11-11T13:32:13+08:00",
+            "via": "facebook"
         },
         {
             "seq": 18,
@@ -341,7 +390,9 @@
                 "name": "BOHOL news",
                 "url": "https://www.facebook.com/122108275887537045/posts/122106063747537045"
             },
-            "notify": false
+            "notify": false,
+            "time": "2026-11-09T12:33:43+08:00",
+            "via": "facebook"
         },
         {
             "seq": 17,
