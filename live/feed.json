@@ -5,10 +5,9 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 10,
+                "posts_checked": 2,
                 "results": {
-                    "unchanged": 8,
-                    "updated": 2
+                    "unchanged": 2
                 }
             }
         ]
