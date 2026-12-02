@@ -31,7 +31,7 @@ BOHOL news is not run by the Provincial Government of Bohol or any government of
 ## Graphics
 - App icon: store/play-icon-512.png
 - Feature graphic: store/play-feature-graphic-1024x500.png
-- Phone screenshots: at least 2. Take them on your phone (Home, a Facebook post, the topic filters, Alerts).
+- Phone screenshots: store/screenshots/phone-1-home.png to phone-5-alerts.png (1082x1922, made from the real app and live feed on 2 Dec 2026).
 
 ## App content answers
 - **Privacy policy:** the URL above.
