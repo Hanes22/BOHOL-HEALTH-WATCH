@@ -99,7 +99,7 @@
             "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931798438_1713042377502849_2598921250324855893_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGWrLvzcDgK0K_xpjPPkjZudAfKwKbgAYx0B8rApuABjM5_hlV1usAfFkxhcyUDRtDMLJQRz0actDtFc9PpYZ67&_nc_ohc=yab38zxjlVAQ7kNvwG2VW-n&_nc_oc=AdoeqUP4G-Gxx0-5qWwqXaFDHsat7DVlxDk-eiA19Y-EQBuVPCTdS_34DmDnPgCcLPg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIXzF14ZNuqeYxlniTrgMdsyia610AcvwEGQ4-g9X0YWu4LFFFv8zSMb6PEG6bVJ9J6rgU85vUn8w&oh=00_AQUky_zqxhJO9tItb706qBLppc5xKc0hxB6LBPi3g-KxiA&oe=6B15ED39",
             "time": "2026-12-02T07:36:55+08:00",
             "via": "facebook",
-            "alertNote": "From a news report. Health officials have not confirmed this here."
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 44,
@@ -289,7 +289,7 @@
             "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=Q4k38PYVYRkQ7kNvwFj0S0c&_nc_oc=AdoeFgSU94Opq5514m9KFueaRno8PnrBEhUrEo9oJYoz2xKvSgbP9XwlBQ-pftCJYVQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIsUO-gkIjG8ZBPVB-sUCAUu718t1o1UFaMQgN8mfO84uddnbswLVepqRCMtTSC9seTjjjmLnwxBg&oh=00_AQXkmTshLWmBbKMQpGkD9o2SkvTjE7Rzbq4ZvLJPoB-06A&oe=6B15F95E",
             "time": "2026-12-01T10:40:53+08:00",
             "via": "facebook",
-            "alertNote": "From a news report. Health officials have not confirmed this here."
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 37,
@@ -315,7 +315,7 @@
             "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=ZBUxJdS3rccQ7kNvwGuiGPz&_nc_oc=Adomrr_DWoaXvO5UCASvOvUI_VoILDyLrYmOizB1RPJ_MjUTW1A5rvxDQJKj15kLlxE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIKHZVt2Rb3cI6AuBb_5CMCVablQsxTvZ_zFx8D1JaNnKTfBlPn19ObcBVCfpVWrug89xT53KB3iQ&oh=00_AQV5DcxyBZnGkb-5YkiTX-0bjQhIpzfkezMhC4f9K6HF7Q&oe=6B15F886",
             "time": "2026-12-01T10:35:59+08:00",
             "via": "facebook",
-            "alertNote": "From a news report. Health officials have not confirmed this here."
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 36,
@@ -620,7 +620,7 @@
                 "url": "https://theboholtribune.com/2026/11/29/boholanos-voice-alarm-over-dengue-response/"
             },
             "notify": true,
-            "alertNote": "From a news report. Health officials have not confirmed this here."
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 29,
@@ -827,7 +827,7 @@
                 "url": "https://theboholtribune.com/2026/11/22/medical-insider-dr-ria-p-maslog-329/"
             },
             "notify": true,
-            "alertNote": "From a news report. Health officials have not confirmed this here."
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 26,
@@ -924,7 +924,7 @@
                 "url": "https://newsinfo.inquirer.net/2343540/dengue-cases-surge-in-eastern-visayas-bohol"
             },
             "notify": true,
-            "alertNote": "From a news report. Health officials have not confirmed this here."
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 22,
