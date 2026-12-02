@@ -57,6 +57,10 @@ foreach ($db->query("SELECT seq, title, summary, category FROM reports WHERE ori
     }
 }
 
+// Alerts saved before the app covered all news named health officials; the wording is now general.
+$db->exec("UPDATE reports SET alert_note = 'From a news report. Officials have not confirmed this here.'
+    WHERE alert_note = 'From a news report. Health officials have not confirmed this here.'");
+
 $ok = 0;
 $anySourceOk = false;
 // BHW_ONLY=facebook checks the Facebook Page alone. The workflow does this between full rounds,
