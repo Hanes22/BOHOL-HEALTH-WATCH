@@ -20,6 +20,7 @@ const TABS = [["home","Home"],["alerts","Alerts"],["map","Map"],["tips","Tips"],
 
 const REPO = "Hanes22/BOHOL-HEALTH-WATCH";
 const PAGE_NAME = "BOHOL news";
+const PRIVACY_URL = "https://github.com/Hanes22/BOHOL-HEALTH-WATCH/blob/main/PRIVACY.md";
 const PAGE_URL = "https://www.facebook.com/1448497761679246";
 const RELEASE_API = "https://api.github.com/repos/" + REPO + "/releases/latest";
 const APK_URL = "https://github.com/" + REPO + "/releases/latest/download/BoholHealthWatch.apk";
@@ -483,6 +484,7 @@ function ProfilePage({data, prefs, setPrefs, notifyOn}) {
       <p>{PAGE_NAME} gathers news from across Bohol in one place. Posts with the Facebook logo are shared by the {PAGE_NAME} Facebook Page. Other stories come from local news sites: we show the headline and a short excerpt, and the full story stays on the publisher's site.</p>
       <p><b>Official</b> means a government office or LGU made the statement. Other stories are as reported by the news outlet named on each one.</p>
       <p>This app is not run by the Provincial Government of Bohol or any government office. Health tips are general information, not medical advice.</p>
+      <p>{PAGE_NAME} collects no personal data. <a href={PRIVACY_URL} target="_blank" rel="noopener">Privacy policy</a></p>
       <p className="version">{version ? "Android app, build " + version : "Web version with live posts."}</p>
     </div>
     <Contact contact={data.contact}/>

@@ -22,7 +22,7 @@ BOHOL news brings local news from across Bohol into one simple app.
 • Choose your town to see stories that name it, on a map of Bohol's 48 towns and city
 • Health and disaster alerts, such as outbreaks and typhoon signals
 • Notifications for the topics you choose
-• Health tips and the Provincial Health Office hotline
+• Health tips and a link to the Provincial Health Office
 • Works offline with the stories you last loaded
 • No account, no ads, no tracking
 
