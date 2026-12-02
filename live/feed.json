@@ -7,12 +7,12 @@
                 "status": "ok",
                 "posts_checked": 10,
                 "results": {
-                    "unchanged": 10
+                    "updated": 10
                 }
             }
         ]
     },
-    "max_seq": 46,
+    "max_seq": 76,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -75,7 +75,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117977875537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938007837_1713795857427501_609394397011310240_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFNnlSHcuOG2ztZtOwUZuBJEk-8TdWaztAST7xN1ZrO0KM0Iju2i8WexDjAquomdQahOf0JBAOlehuR3pKaowo6&_nc_ohc=b57JV3bh3YAQ7kNvwHB08Iq&_nc_oc=AdpCDPxZojvzxjJVF_cQrObjM7GxAMcz9UE1fQT2JwSNd7lJOZTuBwxsKoou_6I7bvo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQKNKVwDth5PT83e044FZmTitdiVC_Oehm9Vu3TUwhh01X3Dbdebk80CbMP7JLILXqD6u9ctm9PY0Q&oh=00_AQVyMvg6Nci5iG57GTQO8fcIDxzdFIlTrGMPFW314eeQRg&oe=6B15C18C",
+            "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/938007837_1713795857427501_609394397011310240_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFNnlSHcuOG2ztZtOwUZuBJEk-8TdWaztAST7xN1ZrO0KM0Iju2i8WexDjAquomdQahOf0JBAOlehuR3pKaowo6&_nc_ohc=b57JV3bh3YAQ7kNvwEyTPyX&_nc_oc=AdpEe63qxEXVYfi1QzczojJ9V-PiCHUZCSLNkOZTI5mNlfua6cxL2I8J2HeejPir62M&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQLqcZtNBfrxOtruPYa0lZRRriny2TfMaClWTj3_TDyHW9G079cH8kcjC9S3HFwnQy5cfLRgkeXvDg&oh=00_AQUn8IEHu-4UUftltfkklZmF5v7CiJC1TQ67_LhPIRmVtQ&oe=6B15F9CC",
             "time": "2026-12-02T17:46:58+08:00",
             "via": "facebook"
         },
@@ -96,7 +96,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117846211537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/931798438_1713042377502849_2598921250324855893_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGWrLvzcDgK0K_xpjPPkjZudAfKwKbgAYx0B8rApuABjM5_hlV1usAfFkxhcyUDRtDMLJQRz0actDtFc9PpYZ67&_nc_ohc=yab38zxjlVAQ7kNvwEQejiN&_nc_oc=AdolvXxfGJNGtLJSnFA-rRjeIQHlOtMUGFMKS0oQbyBWaV3D7pDGzgO8g5IHpIj4218&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQLCUIfuIgcok-5QehamKPNrgVyWXmEhhO8VCtc2KaRt7hFZK5XGjyE_ELqLQfqpvDDPoexT_Mmsmg&oh=00_AQX9P-c3eKrcqjCRDp3QhloIyfrkhV8Izu6QC6oUrp0hog&oe=6B15ED39",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931798438_1713042377502849_2598921250324855893_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGWrLvzcDgK0K_xpjPPkjZudAfKwKbgAYx0B8rApuABjM5_hlV1usAfFkxhcyUDRtDMLJQRz0actDtFc9PpYZ67&_nc_ohc=yab38zxjlVAQ7kNvwG2VW-n&_nc_oc=AdoeqUP4G-Gxx0-5qWwqXaFDHsat7DVlxDk-eiA19Y-EQBuVPCTdS_34DmDnPgCcLPg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIXzF14ZNuqeYxlniTrgMdsyia610AcvwEGQ4-g9X0YWu4LFFFv8zSMb6PEG6bVJ9J6rgU85vUn8w&oh=00_AQUky_zqxhJO9tItb706qBLppc5xKc0hxB6LBPi3g-KxiA&oe=6B15ED39",
             "time": "2026-12-02T07:36:55+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Health officials have not confirmed this here."
@@ -118,9 +118,29 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117846067537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935030589_1787992912899510_6309622546535831059_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFoBGLbaVv7GYkabXJm5r-lS3ieXohaSiFLeJ5eiFpKId2qNzvfvWfUnbo9njFWDxx3Bk_UJ7seYpGBgU3dnkkb&_nc_ohc=U7P34fvNF9YQ7kNvwGN_WgU&_nc_oc=AdoZY1tycntlhUyLUW2faMWvzMOciWqpwXfjrbMw0mEvaeJRFvqcyTW2X_KUkTQx_II&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQI_8nP4E50UA1ACXkA8aMSUu-fO9jMuTi1HlwK7iu_mHvbglqzEX2tslXVES88TmYhjnYidrVk9jA&oh=00_AQV47OnxbbXmgpiy_FA0EDHnKIKlh5bx2dllcDLS3u1T8w&oe=6B15DC02",
+            "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935030589_1787992912899510_6309622546535831059_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFoBGLbaVv7GYkabXJm5r-lS3ieXohaSiFLeJ5eiFpKId2qNzvfvWfUnbo9njFWDxx3Bk_UJ7seYpGBgU3dnkkb&_nc_ohc=U7P34fvNF9YQ7kNvwGRpgiD&_nc_oc=AdotMFUvG2CfegDytl3Z0uYNSQCrcv1onLKUp4XnOaqLr8AHGl8asImj2kTtl9thbMQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQI647LvllrAtTMP1eMfkv8hx3Q4Zf9zT36llckIIn_tdygbfeefBrQPb5t29bz2_v7fFbV4uwaQIA&oh=00_AQXqDB4PMkkahz20J2JHHr2FoPtWGARa5zb7OldiKpYJbQ&oe=6B15DC02",
             "time": "2026-12-02T07:35:34+08:00",
             "via": "facebook"
+        },
+        {
+            "seq": 47,
+            "id": "bohol-police-officer-accused-of-rape-arrested-case-dismissed-0a274f51",
+            "title": "Bohol police officer accused of rape arrested; case dismissed after desistance",
+            "date": "2026-12-01",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Buenavista"
+            ],
+            "summary": "A police officer assigned to the Philippine National Police’s Drug Enforcement Group (PDEG) in Central Visayas was arrested following an alleged rape incident in Buenavista town, Bohol, on Nov. 29, the Bohol Police Provincial Office (BPPO)…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/01/bohol-police-officer-accused-of-rape-arrested-case-dismissed-after-desistance/"
+            },
+            "notify": true
         },
         {
             "seq": 43,
@@ -139,7 +159,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117609769537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=WPV9-gg772cQ7kNvwF2sToo&_nc_oc=AdrIqYZgT5bwkUaWN_pXEZlOVp6F_FkY-d6NNZDBEruyBIQYvq2GOGTol568LQkkq28&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQJn1J2s-zXP0_kHMnZriUrts2_CD6yTiUi0LgWWODpwiVZeDPHSZmHYRP7OclFWEN8wgdOtzYXpHQ&oh=00_AQXT-xChfUKGusOb4ZUA4cz50MhoKWdEHhHBpev-gMOvVw&oe=6B15E21E",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=WPV9-gg772cQ7kNvwGCtx0c&_nc_oc=Adrzfbh2OS73ZibNnf9qpm3LIHHrNnOiIFLhnjzTMcEhc3mS26rbxT5GqwZPlLBaULY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQK6aidZhpN-5B-vjxcQlIkqrRCPMunZm2gydbOQnPax3kMPLYp_FyzIw3VvylMyhNeewNHCXcirxQ&oh=00_AQXCsc_qz8oREw2g99gs_S5LoQylQXuVJNKz44loEg9_dQ&oe=6B15E21E",
             "time": "2026-12-01T16:56:22+08:00",
             "via": "facebook"
         },
@@ -160,7 +180,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117597613537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/925729074_1762816768741232_5878573355869094699_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGRykt2vv6xKf2a-410kU3yPyLxmQrcdhk_IvGZCtx2Ge9O_MOLEpDV-qaY9yooPfuJKvaHVz0ntVAtBKwbpRJd&_nc_ohc=ZSQNIsda8HYQ7kNvwFXlW0U&_nc_oc=AdqHaUwD339lgELvrQhc69wHY4rc3bojWR_wj4KqD_GoHptrXjPkkaJmTS4baIvCNJA&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQIo6teBRkOUEveBUeMMiXfWzs8gw1JebKpmyYwmzExZW4S5hfMttCaQ5wh0LDtGvTzZLQJA_R6c_g&oh=00_AQV0LRg2h63PnyqWu4CUFK04cIGxGNCh37PwO4VDU3N4HA&oe=6B15D300",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/925729074_1762816768741232_5878573355869094699_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGRykt2vv6xKf2a-410kU3yPyLxmQrcdhk_IvGZCtx2Ge9O_MOLEpDV-qaY9yooPfuJKvaHVz0ntVAtBKwbpRJd&_nc_ohc=ZSQNIsda8HYQ7kNvwFiwkfU&_nc_oc=Adr8quW0ituaA-CJs9rL301u2By2x9qgE8HRm58_jQR0aJwS9dWc0zTbNvE0arGuu3Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQJpFalLYCFtMSCq35dcyGsxiospQHpJOxdPavZOLrhNwGR8HX8CF_319HRMAK9iGQbIFk891LPpGQ&oh=00_AQV5caZ9MCz7ajskgXb_10y5cZKSkJi3C2pdqBAoJZ9LWg&oe=6B15D300",
             "time": "2026-12-01T15:47:52+08:00",
             "via": "facebook"
         },
@@ -181,15 +201,15 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117591103537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927966689_1712507664222987_1242020709282789650_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFRB7EdgW7NQbkFNwqXdVrNL10C9FYzJW0vXQL0VjMlbYcm7shPtH7E0ZjuYqqzv4leDhe1AE54WTV4F7vEYVfk&_nc_ohc=oTZGOGeC6BIQ7kNvwHb2Ar5&_nc_oc=Adq_2lOxjSnhiuEAZBgG6xrErePJjXfgBopLJKGbeuRKeU_LnZltiDgIEi_tPEDisrU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQJ_Jbl_iRZ0tMaR2KQZM3ny9wOYh5UEsTZuGvWIlZupyKHmhWVHLl49rATNFbQAK7nA9cn6qH7O4Q&oh=00_AQXqZRpM_yAxHF8L5WAAqTA7U4ps5cSnCldL3vwzzs5P_A&oe=6B15DA70",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/927966689_1712507664222987_1242020709282789650_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFRB7EdgW7NQbkFNwqXdVrNL10C9FYzJW0vXQL0VjMlbYcm7shPtH7E0ZjuYqqzv4leDhe1AE54WTV4F7vEYVfk&_nc_ohc=oTZGOGeC6BIQ7kNvwExl3mZ&_nc_oc=AdrAY9wcBwOP5BRd5ra5m3n4xPp38EEVcd2pGYaffobOaVc7yXRQdncC5epDzv8dTrg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQLOhI2RZWjg-jK0hqMHG_S-CVERLYUfkDRjuiQO-4kck892J3Au5BJibxAeaYmGjJ4zDcF-WcAVww&oh=00_AQVQxzobPzqC1rMnof2NCIhRBE1FNNcj51qiaZlSrgw8EA&oe=6B15DA70",
             "images": [
-                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927966689_1712507664222987_1242020709282789650_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFRB7EdgW7NQbkFNwqXdVrNL10C9FYzJW0vXQL0VjMlbYcm7shPtH7E0ZjuYqqzv4leDhe1AE54WTV4F7vEYVfk&_nc_ohc=oTZGOGeC6BIQ7kNvwHb2Ar5&_nc_oc=Adq_2lOxjSnhiuEAZBgG6xrErePJjXfgBopLJKGbeuRKeU_LnZltiDgIEi_tPEDisrU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQJ_Jbl_iRZ0tMaR2KQZM3ny9wOYh5UEsTZuGvWIlZupyKHmhWVHLl49rATNFbQAK7nA9cn6qH7O4Q&oh=00_AQXqZRpM_yAxHF8L5WAAqTA7U4ps5cSnCldL3vwzzs5P_A&oe=6B15DA70",
-                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/930422668_1712507760889644_7192493842981727404_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHDrOboY1hH6fRPtpSToS85_nL-2WlT2fr-cv7ZaVPZ-ujxYnj5GRclbUY_6uOLsDvzVOib-E0II-ahY0fPCo8T&_nc_ohc=thWrCj3JLugQ7kNvwFZJT_i&_nc_oc=AdrSP7j3zRn2Ddiwjm6bGFk2h6xFRmdRNiE8Vomq4PHZBh0HBqASjDYT_Z4qoAIFlKQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQIDu43xPaHLcu8VFeU3ahodnsEmLq3yCTDiZbAIEyXOTww8T024HK5jRHmlPPKv7It3SC8NRNwViQ&oh=00_AQVpElKAAxwAQfZgzxGH04xEj5nywYvFoWUzkCg1xayDfQ&oe=6B15DAFF",
-                "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937445885_1712507714222982_4416957213957226047_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHnZW2M82N81MtEPSqWP5r_ERvja4dCW-gRG-Nrh0Jb6E8Z0q7Qvm8tyRRTXxrepZMQRIsNhPFYGMof8UbiC20H&_nc_ohc=Th9SwEgde_EQ7kNvwE8SHKn&_nc_oc=Adrj-P7DxZWObtncl8NvysdXP3CsW0jIl8sJl5pGqCg2Bh78Be4EGwquR4UJTBgEnvY&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQJeReDhYa4aJWhYF07vlkOoXuYzWU_EhsMAqqxgFJXCopsFv7ktP9Z0bzdfVPzeMuyJ-UW_K9Lj6Q&oh=00_AQUH3Hw9aoEw_1dbeIbNbmb5bQUVJr8_nT4YMQDYz7zuDg&oe=6B15D961",
-                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/934055870_1712507654222988_7339481559160451898_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGcFBMiMGuuC6UHSNh8wpTSfV6cpfPI-k19Xpyl88j6TXRrwgs6KN6wWo19rMmptRHn1W9-C879Tmziqx5hDKDa&_nc_ohc=Zuywx5AiYpsQ7kNvwFNDKcN&_nc_oc=Adr0yUp6EfQ9MA3ujdTcaAoVgm2pCG9o7Rp9kmbIY6Sr_UvCrQk70-SRvushjou2MAw&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQKG6bsr8P4S7dopwfpvr9SPxGuaNLK6bu3RjQdLOdOdfYORnRq9lGI3CDJILBmdmwzQ_lwxu-12Wg&oh=00_AQV9KPMbP8PqNBOBoCbZzOhvvf9PyN4xd2Ta7ip2piSX9w&oe=6B15DE0C",
-                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927998930_1712507754222978_3749945942224538324_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGVhZZiA1VENaMIQCpa8HMLEf9C2zq6zf0R_0LbOrrN_Y_vfa-Y9tr78O-aw7GXiuecTDG1-3jaqmf9LY0bpLje&_nc_ohc=gHmFHO0mCTIQ7kNvwFph-UN&_nc_oc=AdrzMm9GmFs9xwOMq_wPLqTcDFs-rRXSYkEw050sYLbdAza-t4UOK0uEYsoXGJibhMU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQIVIoeOV3bc9WB2S6yoXeh5OaKOZSWQJhlVB3c44lhL9HcoqWfbsk9rY57UcLkoA6q7auXfGzQNuQ&oh=00_AQXuase_TYjSBUlc54BzzpIvGcwEh4iC5Q3jlEZOC2ho9w&oe=6B15C817",
-                "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/930348113_1712507730889647_6498773396252914969_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGiEXX-yfNqMHtrYBq80QYSyJHe_tioFZ_Ikd7-2KgVn-h8TCjSrauH9q11jZpdFSOUDqqETJcR3vR7FD8X0ESW&_nc_ohc=mxbj7fTajbcQ7kNvwH1dRop&_nc_oc=AdrXfelTjOBm_Gi6Ti_3dnTfeYRLwAYrHmzCLrEKfzzeGPpwOBwNDm1tINVbhCxGdGk&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQIyKlyk-594oonHohzpA935uXssCU73-KnGRakg1PesV2YBoS8p0txYkzCokut8Wn4xl_CtuVLi_A&oh=00_AQX80nFv_ewgpT-maeqAw7zS65nIRY8HRR3jfpLjtf2eEQ&oe=6B15E3C8",
-                "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927929257_1712507790889641_7548379989472594754_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFwd7ycqKGEvwGAEJltwEHT5loJ3K2vCTHmWgncra8JMbtjbLMWLnsAXuM7btrQFapEB3-DIlvsWRHpFcQ-02sN&_nc_ohc=7siEaf-1Tg0Q7kNvwF5EeXU&_nc_oc=Ado-hmQ9itIYYSI2LsBmdxdqgq4e1u9tQKApLTYer2yHyOWBW1vpTnYJvAlIhMyAiiM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQKCruEz1KNaYhi07dkF5irCCHGGNr3XJmZU86O-wrHc2YGtD6NSRPEHGG8_i7HdF2nvwI88Z6BYzA&oh=00_AQWog6IiOCaorQ_XZED7dmoMQrALjJaPLbJgMTZPjp3W_A&oe=6B15E45B"
+                "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/927966689_1712507664222987_1242020709282789650_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFRB7EdgW7NQbkFNwqXdVrNL10C9FYzJW0vXQL0VjMlbYcm7shPtH7E0ZjuYqqzv4leDhe1AE54WTV4F7vEYVfk&_nc_ohc=oTZGOGeC6BIQ7kNvwExl3mZ&_nc_oc=AdrAY9wcBwOP5BRd5ra5m3n4xPp38EEVcd2pGYaffobOaVc7yXRQdncC5epDzv8dTrg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQLOhI2RZWjg-jK0hqMHG_S-CVERLYUfkDRjuiQO-4kck892J3Au5BJibxAeaYmGjJ4zDcF-WcAVww&oh=00_AQVQxzobPzqC1rMnof2NCIhRBE1FNNcj51qiaZlSrgw8EA&oe=6B15DA70",
+                "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930422668_1712507760889644_7192493842981727404_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHDrOboY1hH6fRPtpSToS85_nL-2WlT2fr-cv7ZaVPZ-ujxYnj5GRclbUY_6uOLsDvzVOib-E0II-ahY0fPCo8T&_nc_ohc=thWrCj3JLugQ7kNvwFlr9Kp&_nc_oc=AdrHb52-Cw9mqLFx0cAc9Il8sCLNPj7E4dKw6hlPS6udg3vPEGVNAPFxjg-93Hszqhw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQI5KGNG4q1dz4Kuuoz92mD30Vop4J6GB3dZUTq-kBoidVCksZiJETBMgKUi-JG9ubKVJa2M_LRalw&oh=00_AQVT_L9aLgXNGxUbPBfM973kko91QBqAXQ-w8IdKe-eM6w&oe=6B15DAFF",
+                "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937445885_1712507714222982_4416957213957226047_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHnZW2M82N81MtEPSqWP5r_ERvja4dCW-gRG-Nrh0Jb6E8Z0q7Qvm8tyRRTXxrepZMQRIsNhPFYGMof8UbiC20H&_nc_ohc=Th9SwEgde_EQ7kNvwEyF-jZ&_nc_oc=AdqPxoPWKiSi9NManP_sWchKCI4fAzV2A4R9B65eQyxs6u1WdL5Kj_zDln_yFP3EVd8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQKYLIhhLUtkiB153RnOYLMCgPrXS5R7MHIb5OxMiieHe325GysUL3WBEMFmATdDgK4UBXlX0AmffA&oh=00_AQUSIq1D0meyJTVw9HE6zHrMKuP3x8U_wdw1X-wKvuxGYg&oe=6B15D961",
+                "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/934055870_1712507654222988_7339481559160451898_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGcFBMiMGuuC6UHSNh8wpTSfV6cpfPI-k19Xpyl88j6TXRrwgs6KN6wWo19rMmptRHn1W9-C879Tmziqx5hDKDa&_nc_ohc=Zuywx5AiYpsQ7kNvwGE-x9z&_nc_oc=AdrYz31ZPXJPiIUTukLHPvcKNc6mnGd_LYOQr-46nGrbwq3NX7Fv3jp-aZtNHK-hMxw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQLCAeHu-2hO6zhOjC_9D1u4XKq_2I_TKl8wYwFMGJy-4nITO7NWolKm6TJ2qfSVuMDr-5rRpOmC7A&oh=00_AQWLW7q-uqm9SKsj0EgBKgGLPwxXbWYCjLwa8dQ0f2JqGQ&oe=6B15DE0C",
+                "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/927998930_1712507754222978_3749945942224538324_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGVhZZiA1VENaMIQCpa8HMLEf9C2zq6zf0R_0LbOrrN_Y_vfa-Y9tr78O-aw7GXiuecTDG1-3jaqmf9LY0bpLje&_nc_ohc=gHmFHO0mCTIQ7kNvwGhux-1&_nc_oc=AdpEtXEA0DoXu_Th_4uDqnGmEj466rby6h4SAIlR-hfm5MV5f6Rwxvov4S0DlgWjsD4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQLNcMrK3rQzj_Hx_FaaFY3Ulpel72YEouILyWMUxHQaEes99kpQRaigmZBHSpKvB7T-w6E3FbAdng&oh=00_AQVa_4We-DjrwDRt59UMPMh5chZR_r48bmUCEeTHLwS1RA&oe=6B15C817",
+                "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/930348113_1712507730889647_6498773396252914969_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGiEXX-yfNqMHtrYBq80QYSyJHe_tioFZ_Ikd7-2KgVn-h8TCjSrauH9q11jZpdFSOUDqqETJcR3vR7FD8X0ESW&_nc_ohc=mxbj7fTajbcQ7kNvwFo8eYF&_nc_oc=Adr90RrddCfhG-3B2W8bvRYjoWTvHPpGGWajltiulK-8phCliExNtnnEeMAEJ8vbnWk&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQJjXDMeIAg0TXAAOlDnOmEKKtBh-R4JrS7cyPyGoxNUfxGcW98zd-us_uh9wRC8kDGpDFZgQ0DS5w&oh=00_AQVETKLtRzL4F9avKn1U2s6sCigSo6aiveIDmoZ7Dbr7nQ&oe=6B15E3C8",
+                "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/927929257_1712507790889641_7548379989472594754_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFwd7ycqKGEvwGAEJltwEHT5loJ3K2vCTHmWgncra8JMbtjbLMWLnsAXuM7btrQFapEB3-DIlvsWRHpFcQ-02sN&_nc_ohc=7siEaf-1Tg0Q7kNvwENIqR-&_nc_oc=AdqJ7CuYI6IuzzhHh_TCuai7X-xYHqeKWoxe9PVsyUxT3jxrIjkEzI2XewP7hDVdLqE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQK-63wYJMrLjHzjPNGAVS9llDoYAo4oCUoUm2VX13fEAvgLT2_eEMm-NXBDoLvZvYfLiZi_JIlFKw&oh=00_AQWWMbB4ht949a9Wm_x7FVtILM_3IyCeFNdJr6kAkNvRPw&oe=6B15E45B"
             ],
             "time": "2026-12-01T15:12:03+08:00",
             "via": "facebook",
@@ -217,7 +237,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117586045537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/932135321_1691079002690497_2134913549257265640_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHVTV4dCwzbvVjALZSbxlzkOLdjWTJ3ZjM4t2NZMndmM9bSc7HfX_l25ZU25XNiFeWMsFI_X31OLTJrHUhWB0Kb&_nc_ohc=-XnaGGEhRsMQ7kNvwHuq7Kx&_nc_oc=AdofKqm5TwGxkIUGjZDwKRSouWJAL1PXh2hxe-Jo3Q5brHMCQQklInLgsf9jw0E1eLY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQLSqoLkJCz4Xs2ALQR_TmzBqD_j8vEwuAA4Tsb1A5Q6lXRAQH37zJxEoBIkkcDu2MHeIyyu_ucd0Q&oh=00_AQU196KvITTS-VyY6F2I7-7k5zi7qvFS4QJgtePzdKjrbQ&oe=6B15F11E",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932135321_1691079002690497_2134913549257265640_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHVTV4dCwzbvVjALZSbxlzkOLdjWTJ3ZjM4t2NZMndmM9bSc7HfX_l25ZU25XNiFeWMsFI_X31OLTJrHUhWB0Kb&_nc_ohc=-XnaGGEhRsMQ7kNvwEcXdRk&_nc_oc=AdpCIL-5njSYzn9UM0P_bqvfsPVyAyCPosYcKhp434qD5XRQo7JgFmH4_xCg1znoVjY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQJ8ITWTU0rTerTubD6OLJkRWp1JOq9D2K835H_u7XSl0AkKrNfjA_aQ4C-U-iSQkF0-99Ns534tiQ&oh=00_AQUz9B6efjQyh5yFYA-o9EWUQ48eYecGSl09CLTODVc_Hg&oe=6B15F11E",
             "time": "2026-12-01T14:47:11+08:00",
             "via": "facebook"
         },
@@ -241,7 +261,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117551083537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/930129302_122117550933537045_1635875444082468171_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEw5W5BST61eltgi4hZkLrA8AJvPSqKxh_wAm89KorGH7u-RiWCBkxCYBtSasFmZz8gbBOxAFJzZAPPVYWZr1Qw&_nc_ohc=RVLrWIDJG0AQ7kNvwEOL0Tv&_nc_oc=AdoPXoZHrrdrISTMs7g2wjRSEaQftY-mcjcVy6QEgn7F-9g-q76ihAxLjdeBxINOunQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQKG_WI2mr22DpcN2YTRL-mTjh2Bzt3C0x0x5devhJghLvXfe3KxyTDfbP5u4d2IxTCQGZ6C4zL4ww&oh=00_AQU6c06KM6bEUlfmkbR2o22zZZNCKDvPP5t8Jkn1EBN8jA&oe=6B15D4BE",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930129302_122117550933537045_1635875444082468171_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEw5W5BST61eltgi4hZkLrA8AJvPSqKxh_wAm89KorGH7u-RiWCBkxCYBtSasFmZz8gbBOxAFJzZAPPVYWZr1Qw&_nc_ohc=RVLrWIDJG0AQ7kNvwGFh0FL&_nc_oc=Adon7qKhN3rNUSQDWLW2paOwDUDTa16ieNIf1BDSw5YI-vCDlL_IZZkNAPJmWnNYBL0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIJPgRv4W6OwmDfQ7ErSU4ME45RTcaIvQH2NefPLVEmLdh0K8tVXo5mFxN-cFKovWIJ41YXtkCIQA&oh=00_AQVQiQNKFq0so7d14eeZqSdgOw9sOWmOEI8W9A5iDhY1dQ&oe=6B15D4BE",
             "time": "2026-12-01T11:30:44+08:00",
             "via": "facebook"
         },
@@ -266,7 +286,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117534331537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=Q4k38PYVYRkQ7kNvwEmSDPx&_nc_oc=AdpphOqH5fChFqRBGlRrJoP7Do584_69egn9mSACB8C6Eu4jtrjBdw7bCBxL2rIu0DQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQLZH0T1T2zkxCZ_vSqnsGgwL3lHaqDeuVs9uX4Dt4wpRs1ZLUAMiUscmDnWdKRODl1klWumWaIPkw&oh=00_AQW6zW3PgoudP38Kd4rVH_0MmLDK3-dk1uJ2Hrf1Oitvmw&oe=6B15C11E",
+            "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=Q4k38PYVYRkQ7kNvwFj0S0c&_nc_oc=AdoeFgSU94Opq5514m9KFueaRno8PnrBEhUrEo9oJYoz2xKvSgbP9XwlBQ-pftCJYVQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIsUO-gkIjG8ZBPVB-sUCAUu718t1o1UFaMQgN8mfO84uddnbswLVepqRCMtTSC9seTjjjmLnwxBg&oh=00_AQXkmTshLWmBbKMQpGkD9o2SkvTjE7Rzbq4ZvLJPoB-06A&oe=6B15F95E",
             "time": "2026-12-01T10:40:53+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Health officials have not confirmed this here."
@@ -292,7 +312,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117533353537045"
             },
             "notify": true,
-            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=ZBUxJdS3rccQ7kNvwEyPd0i&_nc_oc=Ado8v_MnD-cBIMgGKUxM1B3s_WP97XSKln5AAm_GvBLuvgHhqlHvLAMM3rfK2xnhXxU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ZuEtk3tXJwFAEBUdUA7TJQ&_nc_tpa=Q5bMBQKDj7opMXLuEayDQS_G4exf2acY4afeVAINUvVHijzskQdPLw43pLfNSq3TAXQAYs8gvb7WtPxiag&oh=00_AQUxdaHsoQUwczDAdXVmlGm4j6WKfQWak8ehzqv58djXmA&oe=6B15C046",
+            "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=ZBUxJdS3rccQ7kNvwGuiGPz&_nc_oc=Adomrr_DWoaXvO5UCASvOvUI_VoILDyLrYmOizB1RPJ_MjUTW1A5rvxDQJKj15kLlxE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OxuAiMVa5a_nDYuLjWAurA&_nc_tpa=Q5bMBQIKHZVt2Rb3cI6AuBb_5CMCVablQsxTvZ_zFx8D1JaNnKTfBlPn19ObcBVCfpVWrug89xT53KB3iQ&oh=00_AQV5DcxyBZnGkb-5YkiTX-0bjQhIpzfkezMhC4f9K6HF7Q&oe=6B15F886",
             "time": "2026-12-01T10:35:59+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Health officials have not confirmed this here."
@@ -376,6 +396,24 @@
             "notify": true
         },
         {
+            "seq": 48,
+            "id": "mol-honors-135-filipino-seafarers-for-long-service-41b23364",
+            "title": "MOL honors 135 Filipino seafarers for long service",
+            "date": "2026-11-30",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Mitsui O.S.K. Lines (MOL) honored 135 Filipino seafarers for their long service and dedication to the safe operation of its vessels during a ceremony in Manila on Nov. 20.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/30/mol-honors-135-filipino-seafarers-for-long-service/"
+            },
+            "notify": true
+        },
+        {
             "seq": 31,
             "id": "bohol-governor-urges-public-cooperation-as-dengue-cases-clim-505553a6",
             "title": "Bohol governor urges public cooperation as dengue cases climb to 6,828",
@@ -390,6 +428,178 @@
             "source": {
                 "name": "Bohol Island News",
                 "url": "https://boholislandnews.com/2026/11/30/bohol-governor-urges-public-cooperation-as-dengue-cases-climb-to-6828/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 65,
+            "id": "local-news-e4bb221d",
+            "title": "LOCAL NEWS",
+            "date": "2026-11-29",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Ubay"
+            ],
+            "summary": "Ubay police seize P3.72M of suspected shabu Ubay police scored a huge drug haul after they seized more than half... The post LOCAL NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/local-news-113/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 64,
+            "id": "sss-introduces-loan-lite-program-for-members-needing-quick-f-529ae0c7",
+            "title": "SSS introduces Loan Lite program for members needing quick financial help",
+            "date": "2026-11-29",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Social Security System (SSS) has introduced the Loan Lite program to help members who need to fill up financial... The post SSS introduces Loan Lite program for members needing quick financial help appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/sss-introduces-loan-lite-program-for-members-needing-quick-financial-help/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 63,
+            "id": "bohol-s-independent-gas-stations-bear-brunt-of-high-depot-pr-495a54d0",
+            "title": "Bohol’s independent gas stations bear brunt of high depot prices and alleged weak DOE monitoring",
+            "date": "2026-11-29",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Independent petroleum dealers in Bohol are frustrated over the high price of gasoline at oil depots and the alleged lack... The post Bohol’s independent gas stations bear brunt of high depot prices and alleged weak DOE monitoring appeared…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/bohols-independent-gas-stations-bear-brunt-of-high-depot-prices-and-alleged-weak-doe-monitoring/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 62,
+            "id": "manila-architecture-students-propose-center-for-bohol-ubi-d8967176",
+            "title": "Manila architecture students propose center for Bohol Ubi",
+            "date": "2026-11-29",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Two architecture students from Manila have spent months studying a question that farmers in Bohol have long asked in their... The post Manila architecture students propose center for Bohol Ubi appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/manila-architecture-students-propose-center-for-bohol-ubi-2/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 61,
+            "id": "city-wins-two-subay-bayani-awards-ab8a7373",
+            "title": "City wins two Subay BAYANI awards",
+            "date": "2026-11-29",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "BY GLORIA LEODIVICA INES ARANETA Tagbilaran City just scored a double win on the regional stage. The city received two... The post City wins two Subay BAYANI awards appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/city-wins-two-subay-bayani-awards/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 60,
+            "id": "price-control-to-be-imposed-in-bohol-says-dti-chief-dafaabce",
+            "title": "Price control to be imposed in Bohol, says DTI chief",
+            "date": "2026-11-29",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Provincial Director of the Department of Trade and Industry, Vierna Ligan, revealed that price controls will soon be imposed... The post Price control to be imposed in Bohol, says DTI chief appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/price-control-to-be-imposed-in-bohol-says-dti-chief/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 59,
+            "id": "kew-hotel-opens-panglao-branch-235d948e",
+            "title": "KEW Hotel opens Panglao branch",
+            "date": "2026-11-29",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Panglao",
+                "Tagbilaran City"
+            ],
+            "summary": "KEW Hotel, a hospitality operator based in Tagbilaran City, will open a second property in Panglao with a ribbon-cutting and... The post KEW Hotel opens Panglao branch appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/kew-hotel-opens-panglao-branch/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 58,
+            "id": "gallares-hospital-chief-seeks-ways-to-ease-overcrowding-cf0e0a37",
+            "title": "Gallares Hospital chief seeks ways to ease overcrowding",
+            "date": "2026-11-29",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Two government hospitals are looking for ways to ease overcrowding, as the main facility in Tagbilaran City treats more patients... The post Gallares Hospital chief seeks ways to ease overcrowding appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/11/29/gallares-hospital-chief-seeks-ways-to-ease-overcrowding/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 49,
+            "id": "bohol-bishops-urge-voters-to-reject-political-dynasties-upho-afed9069",
+            "title": "Bohol bishops urge voters to reject political dynasties, uphold public trust",
+            "date": "2026-11-29",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Catholic bishops of Bohol have called on Filipinos, particularly the youth, to reflect on political dynasties, responsible citizenship and the need to protect democratic institutions, saying public office should be treated as a sacred…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/29/bohol-bishops-urge-voters-to-reject-political-dynasties-uphold-public-trust/"
             },
             "notify": true
         },
@@ -427,6 +637,158 @@
             "source": {
                 "name": "The Bohol Tribune",
                 "url": "https://theboholtribune.com/2026/11/29/peoples-tribune-8/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 52,
+            "id": "two-butchered-green-sea-turtles-found-in-bohol-town-f13b9ddd",
+            "title": "Two butchered green sea turtles found in Bohol town",
+            "date": "2026-11-26",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Lila"
+            ],
+            "summary": "Authorities are investigating the discovery of two butchered green sea turtles in Barangay Tiguis, Lila, with police identifying a person of interest in connection with the incident.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/26/two-butchered-green-sea-turtles-found-in-bohol-town/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 51,
+            "id": "asemme10-concludes-in-panglao-highlights-stronger-asia-europ-59bb9ffd",
+            "title": "ASEMME10 concludes in Panglao, highlights stronger Asia-Europe education cooperation",
+            "date": "2026-11-26",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Panglao"
+            ],
+            "summary": "The 10th Asia-Europe Meeting of Ministers for Education (ASEMME10) concluded on Thursday in Panglao, Bohol, with participating countries reaffirming their commitment to strengthen cooperation in higher education, research and academic…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/26/asemme10-concludes-in-panglao-highlights-stronger-asia-europe-education-cooperation/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 50,
+            "id": "3-72-million-worth-of-shabu-seized-in-ubay-buy-bust-2-arrest-c53ef7f6",
+            "title": "₱3.72 million worth of shabu seized in Ubay buy-bust; 2 arrested",
+            "date": "2026-11-26",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Ubay"
+            ],
+            "summary": "Police arrested two men and seized an estimated 547.48 grams of suspected shabu worth ₱3.72 million in a buy-bust operation in Barangay Tapon, Ubay, Bohol, on Tuesday night, Nov. 25.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/26/%e2%82%b13-72-million-worth-of-shabu-seized-in-ubay-buy-bust-2-arrested/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 55,
+            "id": "asean-launches-expanded-digital-platform-for-research-collab-ba60e98f",
+            "title": "ASEAN launches expanded digital platform for research collaboration, academic mobility",
+            "date": "2026-11-25",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Philippines is pushing for stronger research collaboration and academic exchanges across Southeast Asia through a new regional digital platform that will connect universities, researchers, governments and industry partners.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/25/asean-launches-expanded-digital-platform-for-research-collaboration-academic-mobility/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 54,
+            "id": "ombudsman-upholds-graft-charges-dismissal-of-ex-bohol-mayor--da44b9a4",
+            "title": "Ombudsman upholds graft charges, dismissal of ex-Bohol mayor, 5 officials over Christmas tree project",
+            "date": "2026-11-25",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Guindulman"
+            ],
+            "summary": "The Office of the Ombudsman has upheld its decision to file graft charges against former Guindulman, Bohol Mayor Albino M. Balo, five other municipal officials and a private contractor over alleged irregularities involving the conversion…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/25/ombudsman-upholds-graft-charges-dismissal-of-ex-bohol-mayor-5-officials-over-christmas-tree-project/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 53,
+            "id": "ched-ai-must-enhance-not-replace-learning-in-universities-bb340a19",
+            "title": "CHED: AI must enhance, not replace, learning in universities",
+            "date": "2026-11-25",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Commission on Higher Education (CHED) is pushing for stronger teaching methods and policies to ensure that artificial intelligence (AI) enhances university instruction without replacing students’ ability to learn, think critically and…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/25/ched-ai-must-enhance-not-replace-learning-in-universities/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 57,
+            "id": "visayas-power-grid-remains-vulnerable-despite-return-of-338--9faed64f",
+            "title": "Visayas power grid remains vulnerable despite return of 338-MW Cebu plant capacity",
+            "date": "2026-11-24",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The return of major power-generating units has improved electricity supply in the Visayas, but recurring grid alerts have highlighted the region’s limited reserves and continued dependence on imported power, particularly as demand in Cebu…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/24/visayas-power-grid-remains-vulnerable-despite-return-of-338-mw-cebu-plant-capacity/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 56,
+            "id": "oceanjet-326-passengers-safely-evacuated-after-engine-room-f-20cc7aac",
+            "title": "OceanJet: 326 passengers safely evacuated after engine room fire off Cebu",
+            "date": "2026-11-24",
+            "category": "weather",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "All 326 passengers aboard an OceanJet fast craft were safely evacuated after a fire broke out in its engine room while sailing from Cebu to Ormoc on Nov. 22, 2026, OceanJet Management said.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/11/24/oceanjet-326-passengers-safely-evacuated-after-engine-room-fire-off-cebu/"
             },
             "notify": true
         },
@@ -525,6 +887,25 @@
                 "url": "https://theboholtribune.com/2026/11/22/town-news-cortes-43/"
             },
             "notify": true
+        },
+        {
+            "seq": 76,
+            "id": "bohol-under-calamity-state-due-to-el-ni-o-1246a057",
+            "title": "Bohol under calamity state due to El Niño",
+            "date": "2026-11-19",
+            "category": "weather",
+            "trust": "news",
+            "alert": "watch",
+            "scope": "province",
+            "municipalities": [],
+            "summary": "TAGBILARAN CITY, Bohol, Philippines — Bohol province has been placed under a state of calamity after extensive damage to agriculture amounting to over P360 million caused by the El Niño phenomenon. The Sangguniang Panlalawigan, led by Vice…",
+            "facts": [],
+            "source": {
+                "name": "Philippine Daily Inquirer",
+                "url": "https://newsinfo.inquirer.net/2343542/bohol-under-calamity-state-due-to-el-nino"
+            },
+            "notify": true,
+            "alertNote": "From a news report. Officials have not confirmed this here."
         },
         {
             "seq": 23,
@@ -926,6 +1307,188 @@
             },
             "notify": false,
             "alertNote": "Ran 10 to 28 August 2026."
+        },
+        {
+            "seq": 66,
+            "id": "dot-7-visits-capitol-to-discuss-tourism-development-initiati-b1e06ce2",
+            "title": "DOT-7 visits Capitol to discuss tourism development initiatives",
+            "date": "2026-07-20",
+            "category": "tourism",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post DOT-7 visits Capitol to discuss tourism development initiatives appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/07/20/dot-7-visits-capitol-to-discuss-tourism-development-initiatives/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 67,
+            "id": "capitol-brings-veterinary-services-techno-updating-to-sagbay-63bf2915",
+            "title": "Capitol Brings Veterinary Services, Techno Updating to Sagbayan Farmers",
+            "date": "2026-07-04",
+            "category": "government",
+            "trust": "official",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Sagbayan"
+            ],
+            "summary": "The post Capitol Brings Veterinary Services, Techno Updating to Sagbayan Farmers appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/07/04/capitol-brings-veterinary-services-techno-updating-to-sagbayan-farmers/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 68,
+            "id": "bohol-activates-comprehensive-el-ni-o-action-plan-to-strengt-ce26bb6d",
+            "title": "BOHOL ACTIVATES COMPREHENSIVE EL NIÑO ACTION PLAN TO STRENGTHEN CLIMATE RESILIENCE",
+            "date": "2026-06-11",
+            "category": "weather",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post BOHOL ACTIVATES COMPREHENSIVE EL NIÑO ACTION PLAN TO STRENGTHEN CLIMATE RESILIENCE appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/11/bohol-activates-comprehensive-el-nino-action-plan-to-strengthen-climate-resilience/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 70,
+            "id": "aumentado-joins-national-executive-session-on-climate-and-di-56965dd4",
+            "title": "AUMENTADO JOINS NATIONAL EXECUTIVE SESSION ON CLIMATE AND DISASTER RESILIENCE",
+            "date": "2026-06-08",
+            "category": "weather",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post AUMENTADO JOINS NATIONAL EXECUTIVE SESSION ON CLIMATE AND DISASTER RESILIENCE appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/08/aumentado-joins-national-executive-session-on-climate-and-disaster-resilience/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 69,
+            "id": "panaw-sa-alampat-2026-brings-arts-and-cultural-learning-to-b-a9a907ca",
+            "title": "PANAW SA ALAMPAT 2026 BRINGS ARTS AND CULTURAL LEARNING TO BUENAVISTA",
+            "date": "2026-06-08",
+            "category": "government",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post PANAW SA ALAMPAT 2026 BRINGS ARTS AND CULTURAL LEARNING TO BUENAVISTA appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/08/panaw-sa-alampat-2026-brings-arts-and-cultural-learning-to-buenavista/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 75,
+            "id": "bohol-registers-historic-palarong-pambansa-performance-0ed84bf4",
+            "title": "BOHOL REGISTERS HISTORIC PALARONG PAMBANSA PERFORMANCE",
+            "date": "2026-06-05",
+            "category": "sports",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post BOHOL REGISTERS HISTORIC PALARONG PAMBANSA PERFORMANCE appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/05/bohol-registers-historic-palarong-pambansa-performance/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 74,
+            "id": "bai-eases-ai-testing-rules-for-bohol-poultry-shipments-until-0c56b27f",
+            "title": "BAI EASES AI TESTING RULES FOR BOHOL POULTRY SHIPMENTS UNTIL 2026",
+            "date": "2026-06-05",
+            "category": "agriculture",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post BAI EASES AI TESTING RULES FOR BOHOL POULTRY SHIPMENTS UNTIL 2026 appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/05/bai-eases-ai-testing-rules-for-bohol-poultry-shipments-until-2026/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 73,
+            "id": "bepo-peso-earns-multiple-prestigious-awards-at-central-visay-e90f2c1d",
+            "title": "BEPO-PESO EARNS MULTIPLE PRESTIGIOUS AWARDS AT CENTRAL VISAYAS REGIONAL PESO CONGRESS",
+            "date": "2026-06-05",
+            "category": "politics",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post BEPO-PESO EARNS MULTIPLE PRESTIGIOUS AWARDS AT CENTRAL VISAYAS REGIONAL PESO CONGRESS appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/05/bepo-peso-earns-multiple-prestigious-awards-at-central-visayas-regional-peso-congress/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 72,
+            "id": "mtos-align-tourism-plans-with-geopark-goals-biodiversity-con-97f2f88f",
+            "title": "MTOS ALIGN TOURISM PLANS WITH GEOPARK GOALS, BIODIVERSITY CONSERVATION",
+            "date": "2026-06-05",
+            "category": "tourism",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post MTOS ALIGN TOURISM PLANS WITH GEOPARK GOALS, BIODIVERSITY CONSERVATION appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/05/mtos-align-tourism-plans-with-geopark-goals-biodiversity-conservation/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 71,
+            "id": "sp-refers-local-measures-approves-key-committee-recommendati-732a373d",
+            "title": "SP REFERS LOCAL MEASURES, APPROVES KEY COMMITTEE RECOMMENDATIONS",
+            "date": "2026-06-05",
+            "category": "government",
+            "trust": "official",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post SP REFERS LOCAL MEASURES, APPROVES KEY COMMITTEE RECOMMENDATIONS appeared first on Provincial Government of Bohol.",
+            "facts": [],
+            "source": {
+                "name": "Provincial Government of Bohol",
+                "url": "https://bohol.gov.ph/2026/06/05/sp-refers-local-measures-approves-key-committee-recommendations/"
+            },
+            "notify": true
         },
         {
             "seq": 10,
