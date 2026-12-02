@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 9,
+                "posts_checked": 10,
                 "results": {
+                    "new": 1,
                     "unchanged": 9
                 }
             }
         ]
     },
-    "max_seq": 45,
+    "max_seq": 46,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,27 @@
         }
     },
     "items": [
+        {
+            "seq": 46,
+            "id": "bm-binlod-miduso-og-imbestigasyon-ramasola-hatagan-og-higayo-3260aa43",
+            "title": "BM Binlod Miduso og Imbestigasyon; Ramasola Hatagan og Higayon nga Mopamatuod sa ₱17-M nga Akusasyon",
+            "date": "2026-12-02",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BM Binlod Miduso og Imbestigasyon; Ramasola Hatagan og Higayon nga Mopamatuod sa ₱17-M nga Akusasyon\n\nGiduso si Third District Board Member Nathaniel Binlod nga ipasusi sa Committee of the Whole sa Sangguniang Panlalawigan ang alegasyon ni Emmanuel “Willy” Ramasola nga migahin og ₱17 milyon ang kagamhanang probinsyal alang sa troll farm, media propaganda ug pagpakaylap og peke nga balita sa Provincial Capitol.\n\nAtol sa iyang privilege speech sa sesyon kagahapon, Martes, Disyembre 1, gihangyo ni Binlod nga hatagan si Ramasola og higayon nga mopresentar sa mga ebidensya nga mosuporta sa iyang alegasyon.\n\nTumong sa gisugyot nga imbestigasyon nga masuta ang basihanan sa akusasyon ug kon aduna ba gyuy mga dokumento sa badyet ug pinansyal nga nagpamatuod sa giingong ₱17 milyong alokasyon.\n\n“Kon anaa gyud kining mga dokumentoha, ipresentar kini sa publiko,” matod ni Binlod.\n\nGipasabot niya nga andam ang mga opisyal sa gobyerno nga atubangon ang pagsaway ug pagsusi sa publiko, apan kinahanglan nga suportado sa kasaligang ebidensya ang mga seryosong akusasyon.\n\nDili kini pagpahilom kang bisan kinsa, kondili pagpangita sa kamatuoran, matod pa niya.\n\nGipasiugda usab ni Binlod nga ang pagpanubag dili lamang alang sa mga opisyal sa gobyerno, kondili apil usab sa mga tawo nga nagpagawas og mga akusasyon ug kinahanglan andam nga mopresentar sa ilang ebidensya.\n\nGipangulohan ni Vice Gov. Pacifico Nicanor Besas Jr. ang maong sesyon. \n/ Dave Responte",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122117977875537045"
+            },
+            "notify": true,
+            "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938007837_1713795857427501_609394397011310240_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFNnlSHcuOG2ztZtOwUZuBJEk-8TdWaztAST7xN1ZrO0KM0Iju2i8WexDjAquomdQahOf0JBAOlehuR3pKaowo6&_nc_ohc=b57JV3bh3YAQ7kNvwHvfIRS&_nc_oc=AdpXX6EN0-6tHAJvU2Fr_v8pQ3L9i15BwHsvf6Cmk07vtYMcNKnpxUTD-5s9pf8PUtc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=8DTD0CeIyUIelrtXNuCN-w&_nc_tpa=Q5bMBQIgoNh97hq7114NQE0xl6iABp34Lt5fRdSD3AAs2RF4v7OvwsO3f8ZRB_Gl0nbE2CsjqBQ9M4eRSQ&oh=00_AQX6W6OuBCB5ioquerFYqErgHkDeq1eB5NT3xpgCLy9d2g&oe=6B15C18C",
+            "time": "2026-12-02T17:46:58+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 45,
             "id": "bohol-dili-number-1-sa-dengue-sa-nasud-wala-gani-sa-top-3-do-765aa456",
