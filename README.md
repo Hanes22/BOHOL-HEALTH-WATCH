@@ -1,6 +1,10 @@
-# Bohol Health Watch
+# BOHOL news
 
-A phone-first health news and alerts app for Bohol.
+A phone-first local news app for Bohol: posts shared by the BOHOL news Facebook Page plus stories from Bohol news sites, sorted into topics (health, crime, agriculture, politics, education, business, tourism, weather and disasters, environment, sports, government and services). Health and disaster stories can become alerts. The app was first built as Bohol Health Watch, so the repo and package name keep that name.
+
+- **Topics:** `backend/lib/classify.php` gives each story the topic with the most keyword matches (English, Cebuano and Tagalog words). Stories with no topic words go to Others.
+- **Copyright:** news sites' stories show only the headline, a short excerpt and a link; their photos are not shown (`show_site_images` in `backend/config.github.php`). Page posts are labeled "Shared by BOHOL news", and a post that shares a news link or another Page's post shows "Original source" with a link. The label credits the source; it isn't permission. Only share content on the Page that you have the right to share.
+- **Google Play:** see `store/PLAY-STORE-LISTING.md`.
 
 ```
 web/app.jsx       The app screens in React, shared by the web and Android versions

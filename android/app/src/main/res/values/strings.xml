@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Bohol Health Watch</string>
-    <string name="channel_alerts">Health alerts</string>
+    <string name="app_name">BOHOL news</string>
+    <string name="channel_alerts">News and alerts</string>
 </resources>

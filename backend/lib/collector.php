@@ -131,7 +131,7 @@ function bhw_slug(string $title, string $hash): string
     return substr($s, 0, 60) . '-' . substr($hash, 0, 8);
 }
 
-/** Stores one feed entry. Returns stored_published, stored_pending, duplicate, not_health or invalid. */
+/** Stores one feed entry. Returns stored_published, stored_pending, duplicate, not_bohol or invalid. */
 function bhw_ingest(PDO $db, array $it, string $sourceName, array $feed = []): string
 {
     $title = html_entity_decode($it['title'], ENT_QUOTES | ENT_HTML5, 'UTF-8');
@@ -144,10 +144,7 @@ function bhw_ingest(PDO $db, array $it, string $sourceName, array $feed = []): s
     if (!empty($feed['require_bohol']) && !preg_match('/\b(Bohol|Boholano|Tagbilaran|Panglao)\b/iu', $text)) {
         return 'not_bohol';
     }
-    $category = bhw_category($text) ?? (!empty($feed['all_health']) ? 'services' : null);
-    if ($category === null) {
-        return 'not_health';
-    }
+    $category = bhw_category($text);
     $hash = hash('sha256', strtolower(rtrim($it['url'], '/')));
     // Also match by address, because a seed report may carry its own wording of the same article.
     $bare = rtrim($it['url'], '/');
@@ -170,14 +167,19 @@ function bhw_ingest(PDO $db, array $it, string $sourceName, array $feed = []): s
     $hold = $serious && !$auto;
     $state = $hold ? 'pending' : 'published';
     $scope = bhw_scope($text, $towns);
+    // Bohol's own papers cover Bohol even when a story doesn't say the word.
+    if ($scope === 'national' && empty($feed['require_bohol'])) {
+        $scope = 'province';
+    }
     $trust = ($feed['trust'] ?? '') === 'official' ? 'official' : 'news';
     $notify = $auto && $scope !== 'national' ? 1 : 0;
     $alert = $auto ? bhw_alert_level($text, $trust, $scope) : null;
-    $alertNote = $alert === null ? null : ($trust === 'official' ? 'Reported by an official source.' : 'From a news report. Health officials have not confirmed this here.');
+    $alertNote = $alert === null ? null : ($trust === 'official' ? 'Reported by an official source.' : 'From a news report. Officials have not confirmed this here.');
     $tone = bhw_tone($text);
-    // No pictures on stories about deaths or outbreaks, which could be graphic or show victims.
+    // News sites' photos belong to them, so they are only stored when show_site_images is on.
+    // Never on stories about deaths or outbreaks, which could be graphic or show victims.
     $image = null;
-    if (!$serious) {
+    if (!$serious && !empty(bhw_config()['show_site_images'])) {
         $image = bhw_clean_image($it['image'] ?? null);
         if ($image === null && !empty(bhw_config()['fetch_images'])) {
             $image = bhw_page_image($it['url']);

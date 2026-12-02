@@ -3,13 +3,14 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- A hill line, like the Chocolate Hills, under a health cross. -->
-    <path
-        android:pathData="M29.25,70.5C37.5,56.06 43.69,49.88 54,49.88S70.5,56.06 78.75,70.5"
-        android:strokeColor="#59FFFFFF"
-        android:strokeWidth="4.1"
-        android:strokeLineCap="round" />
+    <!-- The B of BOHOL news over a hill line, like the Chocolate Hills. -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M49.88,35.44h8.25v8.25h8.25v8.25h-8.25v8.25h-8.25v-8.25h-8.25v-8.25h8.25z" />
+        android:pathData="M67.56 54.75Q67.56 59.01 64.58 61.51Q61.6 64 56.28 64H40.44V30H55.74Q60.93 30 63.86 32.37Q66.79 34.75 66.79 38.81Q66.79 41.82 65.21 43.8Q63.64 45.79 61.02 46.56Q63.98 47.19 65.77 49.49Q67.56 51.79 67.56 54.75ZM48.72 43.75H54.15Q56.18 43.75 57.27 42.86Q58.36 41.96 58.36 40.22Q58.36 38.48 57.27 37.56Q56.18 36.64 54.15 36.64H48.72ZM59.18 53.64Q59.18 51.84 58 50.83Q56.81 49.81 54.73 49.81H48.72V57.32H54.82Q56.91 57.32 58.04 56.37Q59.18 55.43 59.18 53.64Z" />
+    <path
+        android:pathData="M33,79c4.67,-8 9.33,-8 14,0c4.67,-10.5 9.33,-10.5 14,0c4.67,-8 9.33,-8 14,0"
+        android:strokeColor="#FFFF8A75"
+        android:strokeWidth="4.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
 </vector>

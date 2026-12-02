@@ -47,6 +47,16 @@ foreach ($seed['items'] as $i) {
     $db->prepare("DELETE FROM reports WHERE origin = 'feed' AND (source_url = ? OR source_url = ?)")->execute([$bare, $bare . '/']);
 }
 
+// Stories collected before the app covered all Bohol news carry old health-only labels.
+// Re-sort every collected story with the current topics, so the app's filters stay consistent.
+$topics = array_merge(array_keys(BHW_TOPICS), ['other']);
+foreach ($db->query("SELECT seq, title, summary, category FROM reports WHERE origin <> 'seed'")->fetchAll() as $r) {
+    $topic = bhw_category($r['title'] . ' ' . $r['summary']);
+    if ($topic !== $r['category'] && (!in_array($r['category'], $topics, true) || $r['category'] === 'other')) {
+        $db->prepare('UPDATE reports SET category = ? WHERE seq = ?')->execute([$topic, $r['seq']]);
+    }
+}
+
 $ok = 0;
 $anySourceOk = false;
 // BHW_ONLY=facebook checks the Facebook Page alone. The workflow does this between full rounds,

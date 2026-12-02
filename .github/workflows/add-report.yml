@@ -18,14 +18,14 @@ on:
         required: true
         default: "DOH Central Visayas"
       official:
-        description: "Posted by a government health body or LGU"
+        description: "Posted by a government body or LGU"
         type: boolean
         default: true
       category:
         description: "Topic"
         type: choice
-        default: services
-        options: [dengue, respiratory, leptospirosis, vaccination, bites, air, products, services, hiv, other]
+        default: health
+        options: [health, crime, agriculture, politics, education, business, tourism, weather, environment, sports, government, other]
       alert:
         description: "Alert status"
         type: choice

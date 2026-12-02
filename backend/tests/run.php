@@ -27,9 +27,9 @@ check('Danao City ignored', bhw_municipalities('Danao City hospital'), []);
 check('Carmen, Bohol found', bhw_municipalities('Meeting in Carmen, Bohol'), ['Carmen']);
 check('lowercase words ignored', bhw_municipalities('the anda loon lila ubay'), []);
 check('two towns', bhw_municipalities('Ubay and Talibon cases'), ['Talibon', 'Ubay']);
-check('crash at hospital is not health news', bhw_category('Rider rushed to hospital after crash in Candijay'), null);
-check('AIDS uppercase only', bhw_category('First aids given by teachers'), null);
-check('dengue category', bhw_category('Dengue cases rise'), 'dengue');
+check('crime topic', bhw_category('Police arrest 3 drug suspects in Tagbilaran buy-bust'), 'crime');
+check('no topic words', bhw_category('test 3'), 'other');
+check('health topic', bhw_category('Dengue cases rise'), 'health');
 check('outbreak is serious', bhw_is_serious('Measles outbreak in town'), true);
 check('routine is not serious', bhw_is_serious('Vaccination opens on Monday'), false);
 check('excerpt strips tags', bhw_excerpt('<p>Hello <b>there</b> &amp; you</p>'), 'Hello there & you');
@@ -44,7 +44,8 @@ check('free checkups are good news', bhw_tone('Free medical mission for seniors 
 check('falling cases are good news', bhw_tone('Dengue cases drop in Bohol'), 'good');
 check('recovery with deaths is not good', bhw_tone('Two dead, three recovered after food poisoning'), null);
 check('zero deaths is good', bhw_tone('Zero deaths recorded as outbreak ends'), 'good');
-check('new hospital is health news', bhw_category('New hospital opens in Ubay'), 'services');
+check('agriculture topic', bhw_category('Farmers in Ubay get new irrigation pumps from NIA'), 'agriculture');
+check('only health and disasters become alerts', bhw_alert_level('Police declare crime outbreak in town', 'news', 'province'), null);
 check('logo image rejected', bhw_clean_image('https://x.com/logo.png'), null);
 check('http image rejected', bhw_clean_image('http://x.com/a.jpg'), null);
 check('https image kept', bhw_clean_image('https://x.com/a.jpg'), 'https://x.com/a.jpg');
@@ -57,7 +58,7 @@ check('rss items parsed', count($items), 9);
 check('entity not expanded', strpos(json_encode($items), 'root:') === false, true);
 $res = array_map(fn ($i) => bhw_ingest($db, $i, 'Fixture'), $items);
 check('ingest outcomes', $res, [
-    'stored_pending', 'not_health', 'not_health', 'stored_published', 'duplicate', 'duplicate', 'stored_published', 'invalid', 'stored_published',
+    'stored_pending', 'stored_published', 'stored_published', 'stored_published', 'duplicate', 'duplicate', 'stored_published', 'invalid', 'stored_published',
 ]);
 $atom = bhw_parse_feed((string) file_get_contents(__DIR__ . '/fixtures/atom.xml'));
 check('atom parsed', $atom[0]['url'] ?? '', 'https://example.com/atom1');
@@ -73,7 +74,8 @@ check('feed never self-marks official', (int) $db->query("SELECT COUNT(*) FROM r
 check('feed never sets alerts', (int) $db->query('SELECT COUNT(*) FROM reports WHERE alert IS NOT NULL')->fetchColumn(), 0);
 check('feed never notifies by itself', (int) $db->query('SELECT COUNT(*) FROM reports WHERE notify <> 0')->fetchColumn(), 0);
 $cebu = $db->query("SELECT scope, municipalities FROM reports WHERE source_url='https://example.com/f'")->fetch();
-check('Cebu story not tagged Bohol', [$cebu['scope'], $cebu['municipalities']], ['national', '[]']);
+// A Bohol paper's story counts as Bohol news, but Cebu's towns are not tagged as Bohol towns.
+check('Cebu story not tagged Bohol', [$cebu['scope'], $cebu['municipalities']], ['province', '[]']);
 $g = $db->query("SELECT scope, summary FROM reports WHERE source_url='https://example.com/g'")->fetch();
 check('province scope', $g['scope'], 'province');
 

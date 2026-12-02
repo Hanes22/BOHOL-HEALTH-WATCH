@@ -76,7 +76,7 @@ public class AlertWorker extends Worker {
         try {
             post(context, new JSONObject()
                     .put("id", "test")
-                    .put("title", "Bohol Health Watch test")
+                    .put("title", "BOHOL news test")
                     .put("summary", "Notifications are working."));
         } catch (JSONException ignored) {
             // These fixed values can't fail.
@@ -112,30 +112,37 @@ public class AlertWorker extends Worker {
         }
     }
 
-    /** Mirrors the Profile tab: town, province-wide and topic choices. Only reports flagged notify are sent. */
+    /** Mirrors the Profile tab: Page posts, alerts, town and topic choices. Only stories flagged notify are sent. */
     static boolean shouldNotify(JSONObject item, JSONObject user) {
         if (!item.optBoolean("notify", false)) {
             return false;
         }
-        boolean good = "good".equals(item.optString("tone"));
-        if (good && !user.optBoolean("good", true)) {
-            return false;
+        // Everything the BOHOL news Page shares, unless the reader turned Page posts off.
+        if ("facebook".equals(item.optString("via"))) {
+            return user.optBoolean("page", true);
         }
-        JSONArray cats = user.optJSONArray("cats");
-        if (cats != null && !contains(cats, item.optString("category"))) {
+        String alert = item.optString("alert");
+        boolean isAlert = "active".equals(alert) || "watch".equals(alert);
+        boolean good = "good".equals(item.optString("tone"));
+        if (good && !isAlert && !user.optBoolean("good", true)) {
             return false;
         }
         String town = user.optString("town", "");
         boolean named = !town.isEmpty() && contains(item.optJSONArray("municipalities"), town);
+        // Stories naming the reader's town, and health or disaster alerts, come through whatever the topic.
         if (named && user.optBoolean("local", true)) {
             return true;
+        }
+        JSONArray cats = user.optJSONArray("cats");
+        if (!isAlert && cats != null && !contains(cats, item.optString("category"))) {
+            return false;
         }
         String scope = item.optString("scope");
         boolean wide = "province".equals(scope) || "region".equals(scope) || "national".equals(scope);
         if (wide) {
             return user.optBoolean("province", true);
         }
-        // With no town chosen the reader follows all of Bohol, so local reports count as province-wide news.
+        // With no town chosen the reader follows all of Bohol, so local stories count as province-wide news.
         return town.isEmpty() && user.optBoolean("province", true);
     }
 
@@ -183,7 +190,7 @@ public class AlertWorker extends Worker {
 
         String slug = item.optString("id");
         String alert = item.optString("alert");
-        String prefix = "active".equals(alert) ? "Health alert: " : "watch".equals(alert) ? "Health watch: " : "good".equals(item.optString("tone")) ? "Good news: " : "";
+        String prefix = "active".equals(alert) ? "Alert: " : "watch".equals(alert) ? "Watch: " : "good".equals(item.optString("tone")) ? "Good news: " : "";
         Intent open = new Intent(context, MainActivity.class).putExtra(MainActivity.EXTRA_REPORT, slug);
         PendingIntent tap = PendingIntent.getActivity(context, slug.hashCode(), open,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);

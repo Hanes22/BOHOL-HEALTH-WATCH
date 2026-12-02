@@ -8,7 +8,7 @@ require_once __DIR__ . '/collector.php';
 define('BHW_FB_GRAPH', getenv('BHW_FB_GRAPH') ?: 'https://graph.facebook.com/v26.0/');
 const BHW_FB_LIMIT = 25;
 const BHW_FB_FIELDS = 'message,created_time,permalink_url,full_picture,'
-    . 'attachments{type,media_type,media,title,description,subattachments.limit(20){media,type}}';
+    . 'attachments{type,media_type,media,title,description,url,unshimmed_url,target{url},subattachments.limit(20){media,type}}';
 
 /** Facebook photo links are long signed URLs, so they get their own check instead of bhw_clean_image(). */
 function bhw_fb_clean_image(string $url): ?string
@@ -99,6 +99,40 @@ function bhw_fb_same_images(array $old, array $new): bool
     return true;
 }
 
+/**
+ * Where a shared post came from: a news site's link, or another Facebook post.
+ * Returns ['name' => ..., 'url' => ...] or null for the Page's own posts and photos.
+ */
+function bhw_fb_credit(array $post, array $page): ?array
+{
+    foreach ($post['attachments']['data'] ?? [] as $att) {
+        $url = (string) ($att['unshimmed_url'] ?? $att['url'] ?? $att['target']['url'] ?? '');
+        // Facebook wraps outside links as l.facebook.com/l.php?u=...
+        if (preg_match('#^https?://l[m]?\.facebook\.com/l\.php#i', $url)) {
+            parse_str((string) parse_url($url, PHP_URL_QUERY), $q);
+            $url = (string) ($q['u'] ?? '');
+        }
+        if (!bhw_is_http_url($url)) {
+            continue;
+        }
+        $host = strtolower(preg_replace('/^(www|m|web)\./', '', (string) parse_url($url, PHP_URL_HOST)) ?? '');
+        $type = (string) ($att['type'] ?? '');
+        if (in_array($host, ['facebook.com', 'fb.watch', 'fb.com'], true)) {
+            // The Page's own photos and videos link back to the Page; only a share of someone else's post counts.
+            $own = false;
+            foreach (array_merge([(string) $page['id']], $page['other_ids'] ?? []) as $id) {
+                $own = $own || str_contains($url, (string) $id);
+            }
+            if (!$own && in_array($type, ['share', 'native_templates', 'profile_media'], true) || (!$own && preg_match('#/(posts|permalink|videos|reel)/#', $url))) {
+                return ['name' => 'the original Facebook post', 'url' => $url];
+            }
+            continue;
+        }
+        return ['name' => $host, 'url' => $url];
+    }
+    return null;
+}
+
 /** Stores or updates one post. Returns new, updated, unchanged, empty or invalid. */
 function bhw_fb_store(PDO $db, array $post, array $page): string
 {
@@ -121,12 +155,14 @@ function bhw_fb_store(PDO $db, array $post, array $page): string
     // The Page reports on Bohol, so a post that names no town is about all of Bohol.
     $scope = $towns ? 'municipal' : 'province';
     $trust = ($page['trust'] ?? 'news') === 'official' ? 'official' : 'news';
-    $category = bhw_category($plain) ?? 'other';
+    $category = bhw_category($plain);
     $alert = bhw_alert_level($plain, $trust, $scope);
-    $alertNote = $alert === null ? null : ($trust === 'official' ? 'Reported by an official source.' : 'From a news report. Health officials have not confirmed this here.');
+    $alertNote = $alert === null ? null : ($trust === 'official' ? 'Reported by an official source.' : 'From a news report. Officials have not confirmed this here.');
     $ts = strtotime((string) ($post['created_time'] ?? '')) ?: time();
     $hash = hash('sha256', strtolower(rtrim($url, '/')));
     $bare = rtrim($url, '/');
+    $credit = bhw_fb_credit($post, $page);
+    $creditJson = $credit ? json_encode($credit, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) : null;
     $fields = [
         'title' => mb_substr($title, 0, 400, 'UTF-8'), 'title_norm' => mb_substr(bhw_norm_title($title), 0, 400, 'UTF-8'),
         'summary' => $summary, 'category' => $category, 'alert' => $alert, 'alert_note' => $alertNote, 'scope' => $scope,
@@ -141,7 +177,7 @@ function bhw_fb_store(PDO $db, array $post, array $page): string
         $oldImages = json_decode((string) ($old['images'] ?? ''), true) ?: (!empty($old['image_url']) ? [$old['image_url']] : []);
         $edited = $old['title'] !== $fields['title'] || $old['summary'] !== $fields['summary'];
         $imagesChanged = !bhw_fb_same_images($oldImages, $images);
-        $set = ['origin' => 'facebook', 'pub_time' => $fields['pub_time']];
+        $set = ['origin' => 'facebook', 'pub_time' => $fields['pub_time'], 'credit' => $creditJson];
         if ($edited) {
             $set = $fields + $set;
         }
@@ -160,12 +196,12 @@ function bhw_fb_store(PDO $db, array $post, array $page): string
     }
 
     $db->prepare('INSERT INTO reports (slug, title, title_norm, summary, facts, pub_date, pub_time, category, trust, alert, alert_note, scope,
-        municipalities, source_name, source_url, url_hash, state, pub_seq, image_url, images, tone, serious, notify, origin, created_at)
-        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)')->execute([
+        municipalities, source_name, source_url, url_hash, state, pub_seq, image_url, images, tone, serious, notify, origin, created_at, credit)
+        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)')->execute([
         bhw_slug($title, $hash), $fields['title'], $fields['title_norm'], $summary, '[]', $fields['pub_date'], $fields['pub_time'],
         $category, $trust, $alert, $alertNote, $scope, $fields['municipalities'], $page['name'], $url, $hash, 'published',
         bhw_next_pub_seq($db), $images[0] ?? null, $images ? json_encode($images, JSON_UNESCAPED_SLASHES) : null,
-        $fields['tone'], $fields['serious'], 1, 'facebook', date('c'),
+        $fields['tone'], $fields['serious'], 1, 'facebook', date('c'), $creditJson,
     ]);
     return 'new';
 }

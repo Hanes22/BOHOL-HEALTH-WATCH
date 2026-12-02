@@ -61,7 +61,7 @@ function bhw_install(PDO $db): void
         created_at VARCHAR(25) NOT NULL
     )$tail");
     // Databases created by an earlier version gain the newer columns here.
-    foreach (['image_url' => 'VARCHAR(700) NULL', 'tone' => 'VARCHAR(10) NULL', 'images' => 'TEXT NULL', 'pub_time' => 'VARCHAR(30) NULL'] as $col => $type) {
+    foreach (['image_url' => 'VARCHAR(700) NULL', 'tone' => 'VARCHAR(10) NULL', 'images' => 'TEXT NULL', 'pub_time' => 'VARCHAR(30) NULL', 'credit' => 'TEXT NULL'] as $col => $type) {
         try {
             $db->query("SELECT $col FROM reports LIMIT 1");
         } catch (PDOException $e) {
@@ -128,10 +128,12 @@ function bhw_row_to_item(array $r): array
         'source' => ['name' => $r['source_name'], 'url' => $r['source_url']],
         'notify' => (bool) $r['notify'],
     ];
-    if (!empty($r['image_url'])) {
+    // Photos from news sites are theirs, so only the Page's own and hand-checked ones are shown by default.
+    $siteImage = ($r['origin'] ?? '') === 'feed' && empty(bhw_config()['show_site_images']);
+    if (!empty($r['image_url']) && !$siteImage) {
         $item['image'] = $r['image_url'];
     }
-    $images = json_decode((string) ($r['images'] ?? ''), true);
+    $images = $siteImage ? null : json_decode((string) ($r['images'] ?? ''), true);
     if (is_array($images) && count($images) > 1) {
         $item['images'] = $images;
     }
@@ -140,6 +142,10 @@ function bhw_row_to_item(array $r): array
     }
     if (($r['origin'] ?? '') === 'facebook') {
         $item['via'] = 'facebook';
+        $credit = json_decode((string) ($r['credit'] ?? ''), true);
+        if (is_array($credit) && !empty($credit['url'])) {
+            $item['credit'] = $credit;
+        }
     }
     if (!empty($r['tone'])) {
         $item['tone'] = $r['tone'];

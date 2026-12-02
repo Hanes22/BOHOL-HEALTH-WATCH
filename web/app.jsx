@@ -7,8 +7,13 @@ const TOWNS = {"Alburquerque":[9.61,123.96],"Alicia":[9.90,124.44],"Anda":[9.75,
 const COAST = [[9.66,123.85],[9.74,123.825],[9.80,123.78],[9.86,123.81],[9.90,123.87],[9.955,123.95],[9.98,124.03],[10.05,124.06],[10.09,124.10],[10.17,124.16],[10.18,124.32],[10.14,124.39],[10.09,124.44],[10.06,124.50],[9.95,124.57],[9.86,124.56],[9.76,124.60],[9.72,124.50],[9.70,124.42],[9.64,124.37],[9.60,124.27],[9.585,124.15],[9.575,124.08],[9.585,124.00],[9.60,123.93],[9.63,123.885]];
 const PANGLAO = [[9.645,123.84],[9.625,123.875],[9.60,123.855],[9.56,123.77],[9.545,123.73],[9.575,123.72],[9.61,123.78]];
 const CPG = [[10.145,124.51],[10.14,124.55],[10.10,124.555],[10.095,124.515]];
-const CATS = {dengue:"Dengue",respiratory:"Flu and respiratory",leptospirosis:"Leptospirosis",vaccination:"Vaccination",bites:"Bites",air:"Air quality",products:"Product safety",services:"Health services",hiv:"HIV",other:"Other health",good:"Good news"};
+// News topics, in the order the filter chips show them. The collector sorts every story into one.
+const CATS = {health:"Health",crime:"Crime",agriculture:"Agriculture",politics:"Politics",education:"Education",
+  business:"Business",tourism:"Tourism",weather:"Weather and disasters",environment:"Environment",sports:"Sports",
+  government:"Government and services",other:"Others",good:"Good news"};
 const TOPICS = Object.keys(CATS).filter((c) => c !== "good");
+// Notification topics a new reader starts with. Every story would be too many notifications.
+const DEFAULT_NOTIFY = ["health", "weather", "crime"];
 const SCOPE = {province:"All Bohol",region:"Central Visayas",national:"Nationwide"};
 const ALERT = {active:"Active alert",watch:"Watch",unknown:"Check status",ended:"Ended"};
 const TABS = [["home","Home"],["alerts","Alerts"],["map","Map"],["tips","Tips"],["profile","Profile"]];
@@ -67,6 +72,12 @@ function when(item) {
   if (date === manilaToday(1)) return "Yesterday";
   return formatDate(item.date);
 }
+/** when() for the middle of a sentence: "today", "2 hours ago", "on 11 Nov 2026". */
+function whenInline(item) {
+  const w = when(item);
+  if (/^\d/.test(w) && !/ago$/.test(w)) return "on " + w;
+  return w.charAt(0).toLowerCase() + w.slice(1);
+}
 function clock(ms) {
   if (!ms) return "earlier";
   const d = new Date(ms);
@@ -95,7 +106,7 @@ function num(n) { return Number(n).toLocaleString("en-US"); }
 function maxSeq(items) { return items.reduce((m, i) => Math.max(m, Number(i.seq) || 0), 0); }
 
 function initialPrefs() {
-  const prefs = {town:"", local:true, province:true, good:true, cats:[...TOPICS]};
+  const prefs = {town:"", local:true, province:true, good:true, page:true, cats:[...DEFAULT_NOTIFY]};
   try {
     const saved = JSON.parse(store("bhw.prefs") || "null");
     if (saved && typeof saved === "object") {
@@ -105,7 +116,8 @@ function initialPrefs() {
     console.warn("Saved preferences could not be read.", error);
   }
   if (prefs.town && !TOWNS[prefs.town]) prefs.town = "";
-  if (!Array.isArray(prefs.cats)) prefs.cats = [...TOPICS];
+  // Choices saved before the app covered all Bohol news used health-only topics; start those readers fresh.
+  if (!Array.isArray(prefs.cats) || prefs.cats.some((c) => !CATS[c])) prefs.cats = [...DEFAULT_NOTIFY];
   return prefs;
 }
 
@@ -171,9 +183,9 @@ function Hills() {
 
 function Logo() {
   return <svg className="logo" viewBox="0 0 32 32" aria-hidden="true">
-    <rect width="32" height="32" rx="10" fill="#0b7c80"/>
-    <path d="M4 24c4-7 7-10 12-10s8 3 12 10" fill="none" stroke="#fff" strokeOpacity=".35" strokeWidth="2"/>
-    <path d="M14 7h4v4h4v4h-4v4h-4v-4h-4v-4h4z" fill="#fff"/>
+    <rect width="32" height="32" rx="9" fill="#0b7c80"/>
+    <path d="M21.98 17.12Q21.98 19 20.67 20.1Q19.35 21.2 17 21.2H10.02V6.2H16.77Q19.06 6.2 20.35 7.25Q21.64 8.29 21.64 10.09Q21.64 11.41 20.95 12.29Q20.25 13.17 19.1 13.51Q20.4 13.79 21.19 14.8Q21.98 15.82 21.98 17.12ZM13.67 12.27H16.06Q16.96 12.27 17.44 11.87Q17.92 11.48 17.92 10.71Q17.92 9.94 17.44 9.53Q16.96 9.13 16.06 9.13H13.67ZM18.29 16.63Q18.29 15.84 17.76 15.39Q17.24 14.94 16.32 14.94H13.67V18.25H16.36Q17.28 18.25 17.78 17.83Q18.29 17.42 18.29 16.63Z" fill="#fff"/>
+    <path d="M7 26.2c2-3.4 4-3.4 6 0c2-4.4 4-4.4 6 0c2-3.4 4-3.4 6 0" fill="none" stroke="#ff8a75" strokeWidth="2" strokeLinecap="round"/>
   </svg>;
 }
 
@@ -183,13 +195,13 @@ function Img({src, className, alt}) {
   return <img className={className} src={src} alt={alt || ""} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)}/>;
 }
 
-function Tags({item, isNew, showCategory}) {
+function Tags({item, isNew}) {
   return <div className="tags">
     {isNew && <span className="tag t-new">New</span>}
     {item.alert && <span className={"tag t-" + item.alert}>{ALERT[item.alert] || item.alert}</span>}
     {item.tone === "good" && <span className="tag t-good">Good news</span>}
-    {!isPagePost(item) && <span className={"tag t-" + (item.trust === "official" ? "official" : "news")}>{item.trust === "official" ? "Official" : "News report"}</span>}
-    {showCategory && CATS[item.category] && <span className="tag t-cat">{CATS[item.category]}</span>}
+    {CATS[item.category] && <span className={"tag topic tp-" + item.category}>{CATS[item.category]}</span>}
+    {!isPagePost(item) && item.trust === "official" && <span className="tag t-official">Official</span>}
   </div>;
 }
 
@@ -206,13 +218,13 @@ function Photos({images}) {
 
 function PostCard({item, isNew, onOpen}) {
   const images = imageList(item);
-  const tagged = isNew || item.alert || item.tone === "good";
   return <li><button className="post" onClick={() => onOpen(item.id)}>
     <div className="post-head"><Avatar/>
-      <div className="who"><b>{item.source.name}<FbMark/></b><span>{when(item)}</span></div>
+      <div className="who"><b>{item.source.name}<FbMark/></b><span>Shared by {item.source.name}, {whenInline(item)}</span></div>
     </div>
     <p className="post-text">{postText(item)}</p>
-    {tagged && <Tags item={item} isNew={isNew}/>}
+    {item.credit && <p className="credit">Original source: {item.credit.name}</p>}
+    <Tags item={item} isNew={isNew}/>
     <Photos images={images}/>
   </button></li>;
 }
@@ -227,7 +239,7 @@ function ReportRow({item, town, isNew, onOpen, summary}) {
       <div className="src"><span>{item.source.name}</span><span>{when(item)}</span>{scopeText(item) && <span>{scopeText(item)}</span>}</div>
       {named(item, town) && <div className="here">Names {town}</div>}
     </div>
-    {image && <Img className="thumb" src={image}/>}
+    {image ? <Img className="thumb" src={image}/> : <span className={"topic-tile tp-" + item.category} aria-hidden="true">{(CATS[item.category] || "News").charAt(0)}</span>}
   </button></li>;
 }
 
@@ -247,12 +259,12 @@ function Header({town, top, counts, feed, onTown, onRefresh, onOpen}) {
     </button>;
   } else {
     status = <div className="status"><span className="lbl"><i/>No alert for {town || "Bohol"} right now</span>
-      <p>Based on the current posts and reports. Prevention still matters, so see Tips.</p></div>;
+      <p>No health or disaster alert in the current news. Stay safe, and see Tips for prevention.</p></div>;
   }
   return <header className="hero pad">
     <Hills/>
     <div className="wrap">
-      <div className="topbar"><Logo/><span className="brand">Bohol Health Watch</span><span className="spacer"/>
+      <div className="topbar"><Logo/><span className="brand">BOHOL news</span><span className="spacer"/>
       </div>
       <button className="town-btn" onClick={onTown} aria-label={"Town: " + (town || "All Bohol") + ". Change town"}>
         <b>{town || "All Bohol"}</b><Icon name="chevron" size={26}/>
@@ -311,13 +323,14 @@ function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notify
         <span className="t"><b>Have a fever?</b><small>See the dengue warning signs</small></span></button></section>
       <section className="sec" id="latest">
         <div className="sec-head"><h2>{cat === "all" ? "Latest" : filters.find(([id]) => id === cat)[1]}</h2>
-          <span className="sub">{shown.length} {shown.length === 1 ? "post" : "posts"}</span></div>
+          <span className="sub">{shown.length} {shown.length === 1 ? "story" : "stories"}</span></div>
         <label className="search"><Icon name="search" size={20}/>
-          <input type="search" placeholder="Search all posts and reports" value={ui.query} aria-label="Search all posts and reports"
+          <input type="search" placeholder="Search Bohol news" value={ui.query} aria-label="Search Bohol news"
             onChange={(e) => setUi({query:e.target.value})}/></label>
         <div className="chips" role="group" aria-label="Filter">
-          {filters.map(([id, label]) => <button key={id} className="chip" aria-pressed={cat === id} onClick={() => setUi({cat:id, showAll:false})}>
-            {id === "page" && <FbMark/>}{label}</button>)}
+          {filters.map(([id, label]) => <button key={id} className={"chip" + (TOPICS.includes(id) ? " topic-chip tp-" + id : "")}
+            aria-pressed={cat === id} onClick={() => setUi({cat:id, showAll:false})}>
+            {id === "page" && <FbMark/>}{TOPICS.includes(id) && <i aria-hidden="true"/>}{label}</button>)}
         </div>
         <ul className="feed">{visible.map((item) => <FeedItem key={item.id} item={item} town={town}
           isNew={seen > 0 && Number(item.seq) > seen} onOpen={onOpen}/>)}</ul>
@@ -339,7 +352,7 @@ function AlertsPage({data, items, town, seen, onOpen}) {
   const list = (rows) => <ul className="feed">{rows.map((item) => <ReportRow key={item.id} item={item} town={town}
     isNew={seen > 0 && Number(item.seq) > seen} onOpen={onOpen} summary={item.alertNote || item.summary}/>)}</ul>;
   return <div className="pad"><div className="wrap">
-    <div className="page-head"><h1>Alerts</h1><p>For {town || "all of Bohol"}, including province-wide and regional alerts.</p></div>
+    <div className="page-head"><h1>Alerts</h1><p>Health and disaster alerts for {town || "all of Bohol"}, including province-wide ones.</p></div>
     <section className="sec"><div className="sec-head"><h2>Current</h2><span className="sub">{current.length}</span></div>
       {current.length ? list(current) : <p className="empty">No current alerts for {town || "Bohol"}.</p>}</section>
     {ended.length > 0 && <section className="sec"><div className="sec-head"><h2>Ended</h2><span className="sub">{ended.length}</span></div>{list(ended)}</section>}
@@ -369,13 +382,13 @@ function MapPage({items, town, mapTown, setMapTown, seen, onOpen}) {
   const wide = items.filter((i) => i.alert === "active" && i.scope === "province");
   const labels = [...Object.keys(counts).filter((t) => TOWNS[t]), ...(selected && !counts[selected] ? [selected] : [])];
   return <div className="pad"><div className="wrap">
-    <div className="page-head"><h1>Reports by town</h1><p>Teal dots are towns named in a report. This counts reports, not cases.</p></div>
+    <div className="page-head"><h1>News by town</h1><p>Teal dots are towns named in a story. Tap one to see its news.</p></div>
     <div className="map-wrap" style={{marginTop:14}}><svg viewBox="0 0 400 275" role="group" aria-label="Schematic map of Bohol">
       {LAND.map((d, i) => <path key={i} className="land" d={d}/>)}
       {Object.keys(TOWNS).map((name) => {
         const [x, y] = project(TOWNS[name]);
         const pick = () => setMapTown(name);
-        return <g key={name} role="button" tabIndex="0" aria-label={name + ", " + (counts[name] || 0) + " reports"} onClick={pick}
+        return <g key={name} role="button" tabIndex="0" aria-label={name + ", " + (counts[name] || 0) + " stories"} onClick={pick}
           onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } }}>
           <circle cx={x} cy={y} r="13" fill="transparent"/>
           <circle className={"town" + (counts[name] ? " has" : "") + (name === selected ? " sel" : "")} cx={x} cy={y}
@@ -397,7 +410,7 @@ function MapPage({items, town, mapTown, setMapTown, seen, onOpen}) {
     {selected && <section className="sec"><div className="sec-head"><h2>Naming {selected}</h2><span className="sub">{local.length}</span></div>
       {local.length ? <ul className="feed">{local.map((item) => <FeedItem key={item.id} item={item} town={town}
         isNew={seen > 0 && Number(item.seq) > seen} onOpen={onOpen}/>)}</ul> :
-        <p className="empty">No current report names {selected}. That does not mean there are no cases there.</p>}</section>}
+        <p className="empty">No current story names {selected}.</p>}</section>}
     {wide.length > 0 && <section className="sec"><div className="sec-head"><h2>Province-wide alerts</h2></div>
       <ul className="feed">{wide.map((item) => <ReportRow key={item.id} item={item} town={town} onOpen={onOpen}/>)}</ul></section>}
   </div></div>;
@@ -455,18 +468,21 @@ function ProfilePage({data, prefs, setPrefs, notifyOn}) {
     <div className="group">
       <label className="toggle"><span>My town<small>Posts that name {prefs.town || "your town"}</small></span>
         <Switch checked={prefs.local} label="My town" onChange={(v) => update("local", v)}/></label>
-      <label className="toggle"><span>All of Bohol<small>Page posts and province-wide alerts</small></span>
+      <label className="toggle"><span>{PAGE_NAME} posts<small>Everything shared on the Facebook Page</small></span>
+        <Switch checked={prefs.page !== false} label={PAGE_NAME + " posts"} onChange={(v) => update("page", v)}/></label>
+      <label className="toggle"><span>All of Bohol<small>Province-wide stories in the topics below</small></span>
         <Switch checked={prefs.province} label="All of Bohol" onChange={(v) => update("province", v)}/></label>
-      <label className="toggle"><span>Good news<small>Free services, recoveries and falling cases</small></span>
+      <label className="toggle"><span>Good news<small>Free services, awards and other good news</small></span>
         <Switch checked={prefs.good !== false} label="Good news" onChange={(v) => update("good", v)}/></label>
     </div>
-    <h2 className="group-title">Topics</h2>
+    <h2 className="group-title">Notify me about</h2>
     <div className="group">{TOPICS.map((c) => <label className="toggle" key={c}><span>{CATS[c]}</span>
       <Switch checked={prefs.cats.includes(c)} label={CATS[c]} onChange={(v) => toggleTopic(c, v)}/></label>)}</div>
-    <h2 className="group-title">About these reports</h2>
+    <h2 className="group-title">About {PAGE_NAME}</h2>
     <div className="group" style={{padding:"4px 18px"}}>
-      <p><b>Official</b> means a government health body or LGU made the statement. <b>News report</b> means a news outlet reported it and we have not confirmed it with an official source. Posts marked with the Facebook logo come from the {PAGE_NAME} Page.</p>
-      <p>This app is not run by the DOH or the Provincial Government of Bohol. It does not replace medical advice.</p>
+      <p>{PAGE_NAME} gathers news from across Bohol in one place. Posts with the Facebook logo are shared by the {PAGE_NAME} Facebook Page. Other stories come from local news sites: we show the headline and a short excerpt, and the full story stays on the publisher's site.</p>
+      <p><b>Official</b> means a government office or LGU made the statement. Other stories are as reported by the news outlet named on each one.</p>
+      <p>This app is not run by the Provincial Government of Bohol or any government office. Health tips are general information, not medical advice.</p>
       <p className="version">{version ? "Android app, build " + version : "Web version with live posts."}</p>
     </div>
     <Contact contact={data.contact}/>
@@ -504,15 +520,16 @@ function Detail({item, seen, onBack}) {
     <article className="pad"><div className="wrap">
       {page ? <>
         <div className="post-head" style={{marginTop:4}}><Avatar/>
-          <div className="who"><b>{item.source.name}<FbMark/></b><span>{when(item)}{scopeText(item) ? ", " + scopeText(item) : ""}</span></div></div>
-        <Tags item={item} isNew={isNew} showCategory/>
+          <div className="who"><b>{item.source.name}<FbMark/></b><span>Shared by {item.source.name} on Facebook, {whenInline(item)}</span></div></div>
+        <Tags item={item} isNew={isNew}/>
         {item.alertNote && <div className={"status-note " + noteClass}>{item.alertNote}</div>}
         <p className="body">{postText(item)}</p>
         <Gallery images={images} source={item.source.name}/>
+        {item.credit && <a className="source-btn ghost" href={safeUrl(item.credit.url)} target="_blank" rel="noopener">Read the original at {item.credit.name}</a>}
         <a className="source-btn fb" href={safeUrl(item.source.url)} target="_blank" rel="noopener"><FbMark/>Open this post on Facebook</a>
-        <p className="disclaimer">Posted on the {item.source.name} Facebook Page. Likes and comments stay on Facebook.</p>
+        <p className="disclaimer">Shared by {item.source.name} on its Facebook Page. Likes and comments stay on Facebook.</p>
       </> : <>
-        <Tags item={item} isNew={isNew} showCategory/>
+        <Tags item={item} isNew={isNew}/>
         <h1>{item.title}</h1>
         <div className="meta"><span>Published {formatDate(item.date)}</span>{scopeText(item) && <span>{scopeText(item)}</span>}</div>
         <Gallery images={images} source={item.source.name}/>
@@ -520,8 +537,8 @@ function Detail({item, seen, onBack}) {
         <p className="lede">{item.summary}</p>
         {item.facts && item.facts.length > 0 && <ul className="facts">{item.facts.map((f) => <li key={f}>{f}</li>)}</ul>}
         <a className="source-btn" href={safeUrl(item.source.url)} target="_blank" rel="noopener">Read the original at {item.source.name}</a>
-        <p className="disclaimer">{item.trust === "official" ? "This reports a statement from a government health body or LGU." :
-          "This is a news report. We have not confirmed it with an official source."}</p>
+        <p className="disclaimer">{item.trust === "official" ? "This reports a statement from a government office or LGU." :
+          "Headline and excerpt from " + item.source.name + ". The full story and its photos belong to the publisher."}</p>
       </>}
     </div></article>
   </div>;
@@ -602,7 +619,7 @@ function feedSummary(data, status) {
   else if (status.failed) { ok = false; text = "Offline. Showing posts saved " + clock(status.fetchedAt) + "."; }
   else if (status.live) text = "Live. Checked " + clock(status.fetchedAt) + ".";
   else { ok = false; text = "Showing saved posts from " + formatDate(data.generated) + "."; }
-  if (status.live && age > 3) { ok = false; text = "The newest news report is " + age + " days old."; }
+  if (status.live && age > 3) { ok = false; text = "The newest story is " + age + " days old."; }
   return {text, ok, refreshing:status.refreshing, error:status.error, http:status.http};
 }
 

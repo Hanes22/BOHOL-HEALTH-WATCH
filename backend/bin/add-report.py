@@ -39,7 +39,7 @@ item = {
     "id": "manual-" + hashlib.sha256(url.encode()).hexdigest()[:16],
     "title": title,
     "date": datetime.datetime.now(MANILA).strftime("%Y-%m-%d"),
-    "category": env("CATEGORY") or "services",
+    "category": env("CATEGORY") or "other",
     "trust": "official" if env("OFFICIAL") == "true" else "news",
     "alert": alert,
     "scope": "municipal" if named else "province",

@@ -16,6 +16,12 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
+import android.view.View;
+import android.view.WindowInsets;
+import android.view.WindowInsetsController;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
 
 import androidx.core.app.NotificationManagerCompat;
 
@@ -24,6 +30,8 @@ public class MainActivity extends Activity {
     private static final String KEY_ASKED = "asked_notifications";
     private static final String HOME = "file:///android_asset/www/index.html";
     private WebView web;
+    private OnBackInvokedCallback backCallback;
+    private boolean backRegistered;
 
     @SuppressLint({"SetJavaScriptEnabled", "AddJavascriptInterface"})
     @Override
@@ -32,7 +40,33 @@ public class MainActivity extends Activity {
         web = new WebView(this);
         // Same sea blue as the logo screen, so the page never flashes white while it loads.
         web.setBackgroundColor(0xFF06374A);
-        setContentView(web);
+        // Android 15+ draws apps behind the status and navigation bars. The sea-blue frame fills those bars,
+        // and its padding keeps the page clear of them and of the keyboard.
+        FrameLayout root = new FrameLayout(this);
+        root.setBackgroundColor(0xFF06374A);
+        root.addView(web, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        root.setOnApplyWindowInsetsListener((v, insets) -> {
+            int top, bottom, left, right;
+            if (Build.VERSION.SDK_INT >= 30) {
+                android.graphics.Insets bars = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+                android.graphics.Insets ime = insets.getInsets(WindowInsets.Type.ime());
+                top = bars.top; left = bars.left; right = bars.right; bottom = Math.max(bars.bottom, ime.bottom);
+            } else {
+                top = insets.getSystemWindowInsetTop(); left = insets.getSystemWindowInsetLeft();
+                right = insets.getSystemWindowInsetRight(); bottom = insets.getSystemWindowInsetBottom();
+            }
+            v.setPadding(left, top, right, bottom);
+            return insets;
+        });
+        setContentView(root);
+        if (Build.VERSION.SDK_INT >= 30) {
+            // Light icons on the dark sea-blue bars.
+            WindowInsetsController bars = getWindow().getInsetsController();
+            if (bars != null) {
+                bars.setSystemBarsAppearance(0, WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
+                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);
+            }
+        }
 
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -42,6 +76,11 @@ public class MainActivity extends Activity {
 
         // Only the bundled page stays in the WebView, so the bridge is never exposed to a website.
         web.setWebViewClient(new WebViewClient() {
+            @Override
+            public void doUpdateVisitedHistory(WebView view, String url, boolean isReload) {
+                updateBack();
+            }
+
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
@@ -125,6 +164,31 @@ public class MainActivity extends Activity {
     protected void onSaveInstanceState(Bundle outState) {
         super.onSaveInstanceState(outState);
         web.saveState(outState);
+    }
+
+    /**
+     * Back closes an open story or returns to the previous tab. On Android 13+ this uses the new back
+     * callback, which apps targeting Android 16 must use; it is only registered while the page can go back,
+     * so otherwise the system's own back-to-home animation runs.
+     */
+    private void updateBack() {
+        if (Build.VERSION.SDK_INT < 33) {
+            return;
+        }
+        if (backCallback == null) {
+            backCallback = () -> {
+                if (web.canGoBack()) {
+                    web.goBack();
+                }
+            };
+        }
+        boolean want = web.canGoBack();
+        if (want && !backRegistered) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, backCallback);
+        } else if (!want && backRegistered) {
+            getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(backCallback);
+        }
+        backRegistered = want;
     }
 
     @SuppressWarnings("deprecation")
