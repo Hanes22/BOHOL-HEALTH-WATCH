@@ -29,4 +29,4 @@ The app is a general news app. It is not designed for children and collects no d
 If this policy changes, the new version will be posted at this address with a new date.
 
 ## Contact
-Message the BOHOL news Facebook Page, or open an issue at github.com/Hanes22/BOHOL-HEALTH-WATCH/issues.
+Email honeyhaneshinay@gmail.com, message the BOHOL news Facebook Page, or open an issue at github.com/Hanes22/BOHOL-HEALTH-WATCH/issues.
