@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 77,
+    "max_seq": 78,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,27 @@
         }
     },
     "items": [
+        {
+            "seq": 78,
+            "id": "sandiganbayan-junks-case-vs-ex-bohol-mayor-over-p76-2-m-proj-7ebb5a38",
+            "title": "Sandiganbayan junks case vs. ex-Bohol mayor over P76.2-M project",
+            "date": "2026-12-03",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Duero"
+            ],
+            "summary": "The Sandiganbayan has dismissed the criminal case against former Duero, Bohol Mayor Al Cadorniga Taculad over a P76.2-million infrastructure project awarded to a construction firm allegedly owned by him, ruling that the anti-graft court…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/03/sandiganbayan-junks-case-vs-ex-bohol-mayor-over-p76-2-m-project/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
         {
             "seq": 77,
             "id": "chiz-files-bill-protecting-married-women-s-right-to-retain-m-c61f0bcf",
