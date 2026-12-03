@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 80,
+    "max_seq": 81,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 81,
+            "id": "bohol-light-reminds-tagbilaran-consumers-to-observe-electric-d4d87bd6",
+            "title": "Bohol Light reminds Tagbilaran consumers to observe electrical safety during holidays",
+            "date": "2026-12-03",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "As homes and establishments across Tagbilaran City put up festive decorations for the Christmas season, Bohol Light is reminding all electric consumers to prioritize electrical safety to prevent fire incidents and ensure a worry-free…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/03/bohol-light-reminds-tagbilaran-consumers-to-observe-electrical-safety-during-holidays/"
+            },
+            "notify": true
+        },
         {
             "seq": 80,
             "id": "7-anyos-nga-bata-patay-sa-dengue-sa-tubigon-upat-pa-ka-bag-o-0174342a",
