@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 10,
+                "posts_checked": 12,
                 "results": {
+                    "new": 2,
                     "unchanged": 10
                 }
             }
         ]
     },
-    "max_seq": 78,
+    "max_seq": 80,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,75 @@
         }
     },
     "items": [
+        {
+            "seq": 80,
+            "id": "7-anyos-nga-bata-patay-sa-dengue-sa-tubigon-upat-pa-ka-bag-o-0174342a",
+            "title": "7-ANYOS NGA BATA PATAY SA DENGUE SA TUBIGON; UPAT PA KA BAG-ONG KASO NATALA",
+            "date": "2026-12-03",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Corella",
+                "Cortes",
+                "Tubigon",
+                "Valencia"
+            ],
+            "summary": "7-ANYOS NGA BATA PATAY SA DENGUE SA TUBIGON; UPAT PA KA BAG-ONG KASO NATALA\n\nUsa ka 7-anyos nga batang lalaki ang nakalas samtang upat pa ka bag-ong kaso sa dengue ang nadugang karong adlawa sa managlahing dapit.\n\nAng namatay nga biktima usa ka residente sa Barangay Tinangnan, lungsod sa Tubigon. Sumala sa saysay sa iyang lola, na-admit sa tambalanan ang bata niadtong Biyernes human kini makasinati og mga sintomas sa maong sakit. Bisan tuod og namatikdan sa iyang mga tagtungod nga niaksyon na og ka-askil ang pasyente ug mokaon na unta kini, kalit lang gihapon kining nabugtoan sa iyang kinabuhi pasado alas 8:00 kagabii.\n\nSa laing bahin, nasayran sa Tinuod nga Radyo nga ang upat ka bag-ong nataptan sa dengue naglakip sa usa ka 5-anyos nga bata gikan sa Purok 1, Barangay Loreto, Cortes; ang managsuon nga nag-edad og 19 ug 15 anyos nga taga-Purok 3, Barangay Sambog, Corella; ug laing 5-anyos nga residente sa Barangay Magsaysay, Valencia.\n\nNasuta nga nakasinati ang maong mga biktima og pagpanakit sa tiyan, pagkaluya, ug pagbalik-balik sa hilanat sulod sa pipila ka adlaw. Kini ang nahimong hinungdan nga nakahukom ang ilang mga ginikanan nga dad-on sila sa ospital alang sa check-up, diin gikompirmar sa mga doktor nga nagpositibo sila sa sakit nga dengue.\n\nSa pagkakaron, padayon pang giatiman sa mga mananambal ang upat ka mga pasyente. \n\n/ Joshua Fullido, DYTR News",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122118354777537045"
+            },
+            "notify": true,
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934715375_1714841243989629_6909651005697830890_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHfWanOunoOPumGIyYTYBNStwXguB7bqrG3BeC4HtuqsVQnBQBR02lBtySOLTmpFKk79XeAtGrd5FfO5L76OgWX&_nc_ohc=T-cKdyq-72sQ7kNvwFiL3lm&_nc_oc=AdruHSzjWK0f2uwGjKYLEV7m6XwyhqTpU2UXjRu3HWsdXdxQZbd8lzpWbZsIscMzdhM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1tTDErwAv4uHzzLXlG22ng&_nc_tpa=Q5bMBQK2ViWrv7gNfNobJ94CM4mHPRbXHsfWaFxKIKAIvIy5CMTjl86ABKgYfFni8MnX-LD6JL9_IUqrIw&oh=00_AQU_3tT8tZY_o-5TEBlM3IFbnQpliFeEi8NJ6MAxgx9GlA&oe=6B170A0A",
+            "time": "2026-12-03T16:18:41+08:00",
+            "via": "facebook"
+        },
+        {
+            "seq": 79,
+            "id": "bohol-nakarekord-og-100-nga-kalampusan-sa-cloud-seeding-21-k-b0cdc952",
+            "title": "Bohol Nakarekord og 100% nga Kalampusan sa Cloud Seeding; 21 ka Lungsod Naulanan",
+            "date": "2026-12-03",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Alicia",
+                "Balilihan",
+                "Batuan",
+                "Bien Unido",
+                "Bilar",
+                "Carmen",
+                "Catigbian",
+                "Dagohoy",
+                "Danao",
+                "Guindulman",
+                "Inabanga",
+                "Mabini",
+                "Pilar",
+                "Sagbayan",
+                "San Isidro",
+                "San Miguel",
+                "Sierra Bullones",
+                "Talibon",
+                "Trinidad",
+                "Ubay",
+                "Valencia"
+            ],
+            "summary": "Bohol Nakarekord og 100% nga Kalampusan sa Cloud Seeding; 21 ka Lungsod Naulanan\n\nNakarekord ang kagamhanang probinsyal og 100 porsiyentong kalampusan sa unang mga operasyon sa cloud seeding karong 2026 human nakapahinabo og ulan ang tanang 24 ka flight nga nahimo na aron makatabang sa mga mag-uuma nga naapektuhan sa pagkauga sa panahon tungod sa El Niño.\n\nMatod ni Assistant Provincial Agriculturist Larry Pamugas, sumala sa operational report sa Office of the Provincial Agriculturist (OPA) hangtod Nobyembre 24, nahuman na ang 24 sa 90 ka gikatakdang flight sukad gisugdan ang operasyon niadtong Oktubre 9.\n\nMikabat sa 336 ka sako sa mga materyales nga gigamit sa cloud seeding ang gisabwag atol sa maong mga flight ibabaw sa mga watershed ug mga lugar nga pang-agrikultura.\n\nNakatala og ulan sa 21 ka lungsod sa probinsya, nga mao ang Alicia, Balilihan, Batuan, Bien Unido, Bilar, Catigbian, Carmen, Dagohoy, Danao, Guindulman, Inabanga, Mabini, Pilar, Sagbayan, San Isidro, Sierra Bullones, San Miguel, Talibon, Trinidad, Ubay ug Valencia.\n\nGipondohan sa kagamhanang probinsyal ang unang hugna sa operasyon aron makatabang sa pagpakunhod sa kadaot sa mga pananom tungod sa El Niño. \n\nMosunod ang laing hugna sa cloud seeding gamit ang pondo gikan sa Department of Agriculture (DA) pinaagi sa Bureau of Soils and Water Management (BSWM).\n\nMokabat sa P14.2-M ang kantidad sa mga hugna sa cloud seeding dinhe sa Bohol isip usa sa mga interbention sa padayong nasinati nga El Nin̈o.\n\nAng 100 porsiyentong kalampusan nagtumong lamang sa 24 ka flight nga nahimo na ug nakapahinabo og ulan. Aduna pay 66 ka flight nga nahibiling ipahigayon aron makompleto ang tibuok 90 ka gikatakdang operasyon.\n\n/ Dave Responte",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122118354693537045"
+            },
+            "notify": true,
+            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938411566_1715031153970638_8560891055063556442_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEJe91-sWv3rtZ6ODt6pq3lrnuGFnu1f8uue4YWe7V_y2uG93wWH9ot1dTDJI-DaHTlaSHhAWO86XZFujjh1qdT&_nc_ohc=V_zTkJxmRBMQ7kNvwFsvUha&_nc_oc=AdqGEBROYO0Pxuy204wkH3Nimk4x7Llf0DLMQtgBcHcKGV41_FD3I57H8gL-FGxD-YE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=1tTDErwAv4uHzzLXlG22ng&_nc_tpa=Q5bMBQKyMPZ0VGgKpyCFjfjFmlUJg3lAyNQ31btFdJlqmdSXLOYRr9sUtdKwp1ZA0BryluNZdoZFnNZsGQ&oh=00_AQWET5KktKAa1GWtLH2xId12lHOBZD-ZzZw5D1-vf8PWqA&oe=6B16FF4D",
+            "time": "2026-12-03T16:18:25+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 78,
             "id": "sandiganbayan-junks-case-vs-ex-bohol-mayor-over-p76-2-m-proj-7ebb5a38",
