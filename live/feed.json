@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 86,
+    "max_seq": 87,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 87,
+            "id": "house-brings-legishear-to-bohol-brings-congress-closer-to-th-b31b8e5d",
+            "title": "House brings LegisHear to Bohol, brings Congress closer to the people",
+            "date": "2026-12-04",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The House of Representatives brought its nationwide legislative consultation and public service initiative to Bohol on Friday, marking the first LegisHear in Central Visayas and providing residents an opportunity to participate directly in…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/04/house-brings-legishear-to-bohol-brings-congress-closer-to-the-people/"
+            },
+            "notify": true
+        },
         {
             "seq": 86,
             "id": "cebu-pacific-launches-direct-nagoya-and-shanghai-services-fr-c47c2b39",
