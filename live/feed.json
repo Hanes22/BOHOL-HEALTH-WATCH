@@ -7,7 +7,7 @@
                 "status": "ok",
                 "posts_checked": 12,
                 "results": {
-                    "updated": 12
+                    "unchanged": 12
                 }
             }
         ]
@@ -1331,7 +1331,7 @@
             "date": "2026-11-05",
             "category": "health",
             "trust": "official",
-            "alert": "watch",
+            "alert": "ended",
             "scope": "region",
             "municipalities": [],
             "summary": "DOH counted 15,042 influenza-like illness cases nationwide from 1 to 14 October, up from 11,517 in the previous two weeks.",
@@ -1345,7 +1345,7 @@
                 "url": "https://tribune.net.ph/2026/11/04/doh-logs-31-flu-like-illnesses-surge"
             },
             "notify": false,
-            "alertNote": "Regional figure. The report does not mention Bohol."
+            "alertNote": "No update for 30 days."
         },
         {
             "seq": 1,
