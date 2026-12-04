@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 84,
+    "max_seq": 85,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 85,
+            "id": "world-bank-reviews-bohol-rural-development-projects-fdb5bf64",
+            "title": "World Bank reviews Bohol rural development projects",
+            "date": "2026-12-04",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "A World Bank delegation visited Bohol to assess the progress and impact of rural development projects funded under the Department of Agriculture–Philippine Rural Development Project (DA-PRDP) Scale-Up.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/04/world-bank-reviews-bohol-rural-development-projects/"
+            },
+            "notify": true
+        },
         {
             "seq": 84,
             "id": "sec-and-gcash-renew-partnership-to-intensify-campaign-agains-56580788",
