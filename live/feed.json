@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 85,
+    "max_seq": 86,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,25 @@
         }
     },
     "items": [
+        {
+            "seq": 86,
+            "id": "cebu-pacific-launches-direct-nagoya-and-shanghai-services-fr-c47c2b39",
+            "title": "Cebu Pacific launches direct Nagoya and Shanghai services from Mactan-Cebu International Airport",
+            "date": "2026-12-04",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Mactan-Cebu International Airport (MCIA) welcomed the inaugural flights of Cebu Pacific Air's new direct services to Nagoya, Japan and Shanghai, China, last December 1, 2026, marking a milestone for Cebu's growing international network.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/04/cebu-pacific-launches-direct-nagoya-and-shanghai-services-from-mactan-cebu-international-airport/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
         {
             "seq": 85,
             "id": "world-bank-reviews-bohol-rural-development-projects-fdb5bf64",
