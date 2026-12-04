@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 83,
+    "max_seq": 84,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 84,
+            "id": "sec-and-gcash-renew-partnership-to-intensify-campaign-agains-56580788",
+            "title": "SEC and GCash renew partnership to intensify campaign against financial cybercrime",
+            "date": "2026-12-04",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Securities and Exchange Commission (SEC) and finance superapp GCash have renewed a Memorandum of Agreement (MOA) to strengthen efforts against financial cybercrime and other illicit financial activities.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/04/sec-and-gcash-renew-partnership-to-intensify-campaign-against-financial-cybercrime-2/"
+            },
+            "notify": true
+        },
         {
             "seq": 83,
             "id": "bohol-farmers-cash-in-on-global-ube-craze-ad848ba0",
