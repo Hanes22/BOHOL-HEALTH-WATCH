@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 121,
+    "max_seq": 123,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,43 @@
         }
     },
     "items": [
+        {
+            "seq": 123,
+            "id": "a-new-era-in-skin-rejuvenation-xerf-debuts-at-skin-consultan-19df4c8c",
+            "title": "A New Era in Skin Rejuvenation:XERF Debuts at Skin Consultant Clinic",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Skin Consultant Clinic officially launched XERF on November 30, 2026, marking another milestone in its commitment to bringing innovative... The post A New Era in Skin Rejuvenation:XERF Debuts at Skin Consultant Clinic appeared first on…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/a-new-era-in-skin-rejuvenationxerf-debuts-at-skin-consultant-clinic/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 122,
+            "id": "cultural-heritage-1202a33f",
+            "title": "CULTURAL HERITAGE",
+            "date": "2026-12-06",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "On the first Sunday of Advent On the first day of Advent, we were at the Holy Spirit Chapel in... The post CULTURAL HERITAGE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/cultural-heritage-325/"
+            },
+            "notify": true
+        },
         {
             "seq": 121,
             "id": "ub-news-9a24bbed",
