@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 88,
+    "max_seq": 97,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,189 @@
         }
     },
     "items": [
+        {
+            "seq": 97,
+            "id": "town-news-sikatuna-5118399e",
+            "title": "TOWN NEWS-SIKATUNA",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Sikatuna"
+            ],
+            "summary": "LGU Sikatuna received the PERLAS SA KALANTIP AWARD from the Department of the Interior and Local Government (DILG) at the... The post TOWN NEWS-SIKATUNA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-sikatuna-196/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 96,
+            "id": "town-news-san-miguel-906385f8",
+            "title": "TOWN NEWS-SAN MIGUEL",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "San Miguel"
+            ],
+            "summary": "San Miguel Mayor Ian Gil Mendez (center), Dec. 3, 2026, congratulated LGU San Miguel, Bohol for another upcoming project in... The post TOWN NEWS-SAN MIGUEL appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-san-miguel-200/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 95,
+            "id": "town-news-maribojoc-d2fb227f",
+            "title": "TOWN NEWS-MARIBOJOC",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Maribojoc"
+            ],
+            "summary": "Maribojoc Mayor Jonathan Rojas (inset, lower left corner), on Dec. 2, 2026, thanked MLGOO Jose Ruben Racho (3rd from left)... The post TOWN NEWS-MARIBOJOC appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-maribojoc-148/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 94,
+            "id": "town-news-loon-00f70b83",
+            "title": "TOWN NEWS-LOON",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Loon"
+            ],
+            "summary": "Loon Mayor Cesar Tomas M. Lopez (inset, upper left corner) said Barangay Cansuaguit, Loon, Bohol held a House to House... The post TOWN NEWS-LOON appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-loon-236/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 93,
+            "id": "town-news-cortes-88b4c1a0",
+            "title": "TOWN NEWS-CORTES",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Cortes"
+            ],
+            "summary": "Cortes Mayor Rodrigo Dennis Uy (2nd from left) said LGU-Cortes received the PERLAS sa KALANTIP Award from the Department of... The post TOWN NEWS-CORTES appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-cortes-45/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 92,
+            "id": "town-news-catigbian-550714e0",
+            "title": "TOWN NEWS-CATIGBIAN",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Catigbian"
+            ],
+            "summary": "Catigbian Mayor Benjie Oliva (2nd from left) received the Perlas sa Kalantip Award on Dec. 2, 2026, from DILG 7... The post TOWN NEWS-CATIGBIAN appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-catigbian-103/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 91,
+            "id": "town-news-calape-31b911e6",
+            "title": "TOWN NEWS-CALAPE",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Calape"
+            ],
+            "summary": "LGU Calape, led by Hon. Sulpicio N. Yu Jr. (inset, lower right corner) and Engr. Meriam N. Villamor, was honored... The post TOWN NEWS-CALAPE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-calape-71/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 90,
+            "id": "town-news-buenavista-1be9a75c",
+            "title": "TOWN NEWS-BUENAVISTA",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Buenavista"
+            ],
+            "summary": "Buenavista Mayor Dave Duallo (backrow, 3rd from right) announced on Dec. 3, 2026, the validation and assessment of the proposed... The post TOWN NEWS-BUENAVISTA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-buenavista-279/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 89,
+            "id": "town-news-bilar-157be2dc",
+            "title": "TOWN NEWS-BILAR",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Bilar"
+            ],
+            "summary": "Bilar Mayor Norman Palacio (inset, upper left corner) announced the PARENT-TEEN TALK | Building Bridges Through Communication held Nov. 25,... The post TOWN NEWS-BILAR appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-bilar-67/"
+            },
+            "notify": true
+        },
         {
             "seq": 88,
             "id": "foundation-university-students-showcase-talents-in-gabii-sa--5c1cd435",
