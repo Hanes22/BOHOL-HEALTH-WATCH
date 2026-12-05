@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 103,
+    "max_seq": 109,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,116 @@
         }
     },
     "items": [
+        {
+            "seq": 109,
+            "id": "city-news-159629c7",
+            "title": "CITY NEWS",
+            "date": "2026-12-06",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Tagbilaran launches TrabahoBukas PH for students and jobseekers Tagbilaran City became the first locality in Bohol to launch TrabahoBukas PH.... The post CITY NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/city-news-293/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 108,
+            "id": "medical-insider-dr-ria-p-maslog-06a47d05",
+            "title": "Medical Insider – Dr. Ria P. Maslog",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Cystic Disease of the Kidneys Polycystic disease of the kidneys is almost always involving the two kidneys. It has 2... The post Medical Insider – Dr. Ria P. Maslog appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/medical-insider-dr-ria-p-maslog-331/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 107,
+            "id": "medical-insider-dr-rhodora-t-entero-de433cc9",
+            "title": "Medical Insider – Dr. Rhodora T. Entero",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "How to Make Your Dental Implants Last: Daily Care and Preventing Peri-Implantitis (Part 10) Frequently Asked Questions Brush twice a... The post Medical Insider – Dr. Rhodora T. Entero appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/medical-insider-dr-rhodora-t-entero-327/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 106,
+            "id": "medical-insider-dr-cora-e-lim-75eb43d9",
+            "title": "Medical Insider – Dr. Cora E. Lim",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Antinuclear Antibodies (ANA) Antinuclear antibodies (ANA) are possible signs of autoimmune diseases, Sjögren’s disease, juvenile arthritis, and dermatomyositis. White blood... The post Medical Insider – Dr. Cora E. Lim appeared first on…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/medical-insider-dr-cora-e-lim-330/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 105,
+            "id": "medical-insider-dr-florence-cepedoza-md-327885c5",
+            "title": "Medical Insider – Dr. Florence Cepedoza MD.",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Finding Light in December Coping with Cancer-Related Tiredness During the Holidays December is supposed to be the most wonderful time... The post Medical Insider – Dr. Florence Cepedoza MD. appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/medical-insider-dr-florence-cepedoza-md-17/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 104,
+            "id": "medical-insider-dr-zandro-plateros-d426cbdf",
+            "title": "Medical Insider – DR. Zandro Plateros",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Regenerative Medicine Both activated PRP (Platelet-Rich Plasma) and activated PRF (Platelet-Rich Fibrin) are core examples of Regenerative Medicine. Regenerative medicine... The post Medical Insider – DR. Zandro Plateros appeared first on…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/medical-insider-dr-zandro-plateros-65/"
+            },
+            "notify": true
+        },
         {
             "seq": 103,
             "id": "bisaya-news-90341dd6",
