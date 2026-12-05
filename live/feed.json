@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 112,
+    "max_seq": 115,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,60 @@
         }
     },
     "items": [
+        {
+            "seq": 115,
+            "id": "stare-decisis-92ad137e",
+            "title": "STARE DECISIS",
+            "date": "2026-12-06",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY ATTY. JULIUS GREGORY B. DELGADO When Doing One’s Job Becomes a Crime Justice Caguioa’s dissent in Moraleta v. Office... The post STARE DECISIS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/stare-decisis-327/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 114,
+            "id": "pagtukib-5275e24c",
+            "title": "PAGTUKIB",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Ni: Jes B. Tirol Panglot Nga Dakô 6, 2026 “Surapô” Dili “Pásko”: “Pista Sa Pagtúlì” Dili “Bag-ong Tuig” Ang Angayan... The post PAGTUKIB appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/pagtukib-331/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 113,
+            "id": "kfc-kabataan-for-change-a-generation-impact-f079c6ca",
+            "title": "KFC (Kabataan for Change): A Generation Impact  ",
+            "date": "2026-12-06",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "FILIPINOS PAY THE PRICE By IVY BETALMOS Every time the dollar rises, ordinary Filipinos feel the weight of an economy... The post KFC (Kabataan for Change): A Generation Impact appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/kfc-kabataan-for-change-a-generation-impact-67/"
+            },
+            "notify": true
+        },
         {
             "seq": 112,
             "id": "ang-tawag-2b511f28",
