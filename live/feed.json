@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 87,
+    "max_seq": 88,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 88,
+            "id": "foundation-university-students-showcase-talents-in-gabii-sa--5c1cd435",
+            "title": "Foundation University students showcase talents in Gabii sa Pasundayag",
+            "date": "2026-12-05",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Students from 11 colleges and departments of Foundation University showcased their artistic talents, creativity and stage performances during the Gabii sa Pasundayag 2026, a highlight of the university’s annual Kasadyaan celebration, on…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/05/foundation-university-students-showcase-talents-in-gabii-sa-pasundayag/"
+            },
+            "notify": true
+        },
         {
             "seq": 87,
             "id": "house-brings-legishear-to-bohol-brings-congress-closer-to-th-b31b8e5d",
