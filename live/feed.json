@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 109,
+    "max_seq": 112,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,60 @@
         }
     },
     "items": [
+        {
+            "seq": 112,
+            "id": "ang-tawag-2b511f28",
+            "title": "ANG TAWAG",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Ni Padre Jose “joesum” Sumampong, Jr. ————————————————————— ANG SAYSAY SA KAAGI SA SANTOS KARONG ADLAWA DISYEMBRE 6, 2026 Blessed Adolph... The post ANG TAWAG appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/ang-tawag-286/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 111,
+            "id": "the-young-mind-0340de6a",
+            "title": "THE YOUNG MIND",
+            "date": "2026-12-06",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The road home begins with the heart By Fr. Roy Cimagala Chaplain Center for Industrial Technology and Enterprise (CITE) Talamban,... The post THE YOUNG MIND appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/the-young-mind-334/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 110,
+            "id": "amicus-curiae-2b958df8",
+            "title": "AMICUS CURIAE",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Kuwentong Peyups Atty. Dennis Gorecho Homage to Katipunan’s Andres Bonifacio and Gregoria de Jesus Often identified as Andres Bonifacio ,... The post AMICUS CURIAE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/amicus-curiae-268/"
+            },
+            "notify": true
+        },
         {
             "seq": 109,
             "id": "city-news-159629c7",
