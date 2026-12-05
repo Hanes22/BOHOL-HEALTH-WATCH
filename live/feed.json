@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 119,
+    "max_seq": 121,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,42 @@
         }
     },
     "items": [
+        {
+            "seq": 121,
+            "id": "ub-news-9a24bbed",
+            "title": "UB NEWS",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "UB OSAS Dean Joins Philippine Delegation at the 20th APSSA International Conference in Hong Kong UB GOES INTERNATIONAL – Dr.... The post UB NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/ub-news-30/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 120,
+            "id": "let-our-light-bring-joy-as-be-grand-resort-bohol-lights-up-c-ecc1adc1",
+            "title": "Let Our Light Bring Joy as BE Grand Resort Bohol lights up Christmas with BE the Spark",
+            "date": "2026-12-06",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By Jodelle Tesalona BE Grand Resort Bohol ushered in the holiday season on November 12, 2026, with its annual Christmas... The post Let Our Light Bring Joy as BE Grand Resort Bohol lights up Christmas with BE the Spark appeared first on…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/let-our-light-bring-joy-as-be-grand-resort-bohol-lights-up-christmas-with-be-the-spark/"
+            },
+            "notify": true
+        },
         {
             "seq": 119,
             "id": "rule-of-law-5a8e128a",
