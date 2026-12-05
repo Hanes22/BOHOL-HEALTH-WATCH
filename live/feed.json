@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 115,
+    "max_seq": 116,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 116,
+            "id": "kasikas-sa-bohol-a3cf489c",
+            "title": "KASIKAS SA BOHOL",
+            "date": "2026-12-06",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "NI ELEAZAR ACAMPADO Dili Lang ang Ubi ang Angay Ampingan GRADE SCHOOL pa ko niadto. Sa tingpamanglin, kanunay kong makauban... The post KASIKAS SA BOHOL appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/kasikas-sa-bohol-108/"
+            },
+            "notify": true
+        },
         {
             "seq": 115,
             "id": "stare-decisis-92ad137e",
