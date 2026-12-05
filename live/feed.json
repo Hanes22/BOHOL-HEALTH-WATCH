@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 97,
+    "max_seq": 102,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,108 @@
         }
     },
     "items": [
+        {
+            "seq": 102,
+            "id": "town-news-batuan-c0a7ad33",
+            "title": "TOWN NEWS-BATUAN",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Batuan"
+            ],
+            "summary": "Batuan, Bohol – During its regular session last December 1, the Sangguniang Bayan of Batuan led by Vice Mayor Dodo... The post TOWN NEWS-BATUAN appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-batuan-153/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 101,
+            "id": "town-news-balilihan-dbf90de7",
+            "title": "TOWN NEWS-BALILIHAN",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Balilihan"
+            ],
+            "summary": "Balilihan was recognized by the DILG with the PERLA SA KALANTIP AWARD, Balilihan Mayor Trisha Chatto (center) announced on Dec.... The post TOWN NEWS-BALILIHAN appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-balilihan-277/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 100,
+            "id": "town-news-baclayon-b7af93d4",
+            "title": "TOWN NEWS-BACLAYON",
+            "date": "2026-12-06",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Baclayon"
+            ],
+            "summary": "Baclayon Mayor Alvin Uy (5th from left) joined the DepEd Baclayon District PASIDUNGOG on Nov. 27, 2026, which thanked and... The post TOWN NEWS-BACLAYON appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-baclayon-226/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 99,
+            "id": "town-news-antequera-322663fb",
+            "title": "TOWN NEWS-ANTEQUERA",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Antequera"
+            ],
+            "summary": "LGU Antequera, led by Municipal Mayor Jose Mario J. Pahang (2nd from left), received the HIGHEST Award category “DIAMANTE SA... The post TOWN NEWS-ANTEQUERA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-antequera-181/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 98,
+            "id": "town-news-alburquerque-18b32277",
+            "title": "TOWN NEWS-ALBURQUERQUE",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Alburquerque"
+            ],
+            "summary": "Alburquerque Mayor Don Ritchie P. Buates (inset, upper left corner) congratulated Alburquerque for being named a DILG BANSIWAG Perlas sa... The post TOWN NEWS-ALBURQUERQUE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/town-news-alburquerque-41/"
+            },
+            "notify": true
+        },
         {
             "seq": 97,
             "id": "town-news-sikatuna-5118399e",
