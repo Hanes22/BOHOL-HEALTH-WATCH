@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 116,
+    "max_seq": 119,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,60 @@
         }
     },
     "items": [
+        {
+            "seq": 119,
+            "id": "rule-of-law-5a8e128a",
+            "title": "RULE OF LAW",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By: Atty. Gregorio B. Austral, CPA Wealth without receipts Unexplained wealth exists when a public officer acquires, during incumbency, property... The post RULE OF LAW appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/rule-of-law-341/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 118,
+            "id": "editorial-7eb94010",
+            "title": "EDITORIAL",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "CARTOON BY: AARON PAUL C. CARIL EDITORIAL Public office and the crisis of accountability “I broke no law” is among... The post EDITORIAL appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/editorial-337/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 117,
+            "id": "vox-populi-6fecad77",
+            "title": "VOX POPULI",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By: Ardy Araneta Batoy This edition of VOX POPULI is featuring the netizens’ reactions, responses and comments to a question posted... The post VOX POPULI appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/vox-populi-338/"
+            },
+            "notify": true
+        },
         {
             "seq": 116,
             "id": "kasikas-sa-bohol-a3cf489c",
