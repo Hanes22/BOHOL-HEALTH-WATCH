@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 130,
+    "max_seq": 131,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 131,
+            "id": "tricycles-remain-dominant-on-roads-city-solon-29002d74",
+            "title": "Tricycles remain dominant on roads – city solon",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Tricycles remain the main mode of transportation outside Metro Manila despite rules barring them from national roads, and local governments... The post Tricycles remain dominant on roads – city solon appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/tricycles-remain-dominant-on-roads-city-solon/"
+            },
+            "notify": true
+        },
         {
             "seq": 130,
             "id": "doj-brings-free-legal-aid-caravan-to-balilihan-7aaf7891",
