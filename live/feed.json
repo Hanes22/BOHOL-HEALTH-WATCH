@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 126,
+    "max_seq": 127,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 127,
+            "id": "three-brothers-three-crafts-present-one-legacyas-they-arebou-73dd1e51",
+            "title": "Three Brothers, Three Crafts Present One Legacyas They AreBound by Blood and Defined  by Skill(Three Parts)",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Editor’s Note: Every family has a story, but few have one told in three different crafts. We are starting in... The post Three Brothers, Three Crafts Present One Legacyas They AreBound by Blood and Defined by Skill(Three Parts) appeared…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/three-brothers-three-crafts-present-one-legacyas-they-arebound-by-blood-and-defined-by-skillthree-parts/"
+            },
+            "notify": true
+        },
         {
             "seq": 126,
             "id": "immigration-385dfcf2",
