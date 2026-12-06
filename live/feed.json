@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 131,
+    "max_seq": 132,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 132,
+            "id": "ub-president-joins-national-private-education-bodies-86681778",
+            "title": "UB President joins national private education bodies",
+            "date": "2026-12-06",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "University of Bohol President Victoriano B. Tirol III has joined the Private Education Assistance Committee and the board of trustees... The post UB President joins national private education bodies appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/ub-president-joins-national-private-education-bodies/"
+            },
+            "notify": true
+        },
         {
             "seq": 131,
             "id": "tricycles-remain-dominant-on-roads-city-solon-29002d74",
