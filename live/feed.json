@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 133,
+    "max_seq": 134,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 134,
+            "id": "bohol-dengue-cases-top-7-000-b68cd48d",
+            "title": "Bohol dengue cases top 7,000",
+            "date": "2026-12-06",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY DAVE SUAN ALBARADO Bohol has recorded 7,361 dengue cases and 54 deaths as of Dec. 2, 2026, Provincial Health... The post Bohol dengue cases top 7,000 appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/bohol-dengue-cases-top-7000/"
+            },
+            "notify": true
+        },
         {
             "seq": 133,
             "id": "kew-hotel-panglao-opens-with-117-rooms-rooftop-pool-bb195e4d",
