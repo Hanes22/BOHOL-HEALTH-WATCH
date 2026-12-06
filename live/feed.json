@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 123,
+    "max_seq": 125,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,44 @@
         }
     },
     "items": [
+        {
+            "seq": 125,
+            "id": "stories-that-matter-d5ecd0ee",
+            "title": "Stories That Matter",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By Lino Sumaylo Roblox, Youth Violence and the Limits of Local Bans Reports of Filipino minors allegedly drawn into threats... The post Stories That Matter appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/stories-that-matter-3/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 124,
+            "id": "the-17th-anniversary-of-gehc-in-photos-9fd09fde",
+            "title": "The 17th Anniversary of GEHC in Photos",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "On October 25, 2026, Glory Evangelical Holiness Church (GEHC) in Tagbilaran City celebrated its 17th Anniversary with the theme, “Great... The post The 17th Anniversary of GEHC in Photos appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/the-17th-anniversary-of-gehc-in-photos/"
+            },
+            "notify": true
+        },
         {
             "seq": 123,
             "id": "a-new-era-in-skin-rejuvenation-xerf-debuts-at-skin-consultan-19df4c8c",
