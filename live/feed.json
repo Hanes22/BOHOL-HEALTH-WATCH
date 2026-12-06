@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 134,
+    "max_seq": 135,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 135,
+            "id": "foundation-university-pushes-inclusive-education-through-com-57f55531",
+            "title": "Foundation University pushes inclusive education through community-based programs",
+            "date": "2026-12-06",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Making quality education accessible to all, regardless of economic status, remains a key commitment of Foundation University, its president said.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/06/foundation-university-pushes-inclusive-education-through-community-based-programs/"
+            },
+            "notify": true
+        },
         {
             "seq": 134,
             "id": "bohol-dengue-cases-top-7-000-b68cd48d",
