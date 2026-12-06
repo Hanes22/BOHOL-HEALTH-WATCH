@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 125,
+    "max_seq": 126,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 126,
+            "id": "immigration-385dfcf2",
+            "title": "IMMIGRATION",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "by – Glen Palaca Hubahib, Esq. There is a growing notion that the world power structure is shifting away from... The post IMMIGRATION appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/immigration-28/"
+            },
+            "notify": true
+        },
         {
             "seq": 125,
             "id": "stories-that-matter-d5ecd0ee",
