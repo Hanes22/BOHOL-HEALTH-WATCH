@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 132,
+    "max_seq": 133,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 133,
+            "id": "kew-hotel-panglao-opens-with-117-rooms-rooftop-pool-bb195e4d",
+            "title": "KEW Hotel Panglao opens with 117 rooms, rooftop pool",
+            "date": "2026-12-06",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Panglao"
+            ],
+            "summary": "KEW Hotel Panglao, the newest business unit of the KEW Group of Companies, will hold its ribbon cutting and blessing... The post KEW Hotel Panglao opens with 117 rooms, rooftop pool appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/kew-hotel-panglao-opens-with-117-rooms-rooftop-pool/"
+            },
+            "notify": true
+        },
         {
             "seq": 132,
             "id": "ub-president-joins-national-private-education-bodies-86681778",
