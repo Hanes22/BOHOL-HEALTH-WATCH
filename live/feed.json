@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 12,
+                "posts_checked": 13,
                 "results": {
+                    "new": 1,
                     "unchanged": 12
                 }
             }
         ]
     },
-    "max_seq": 135,
+    "max_seq": 136,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,26 @@
         }
     },
     "items": [
+        {
+            "seq": 136,
+            "id": "when-this-happens-it-s-usually-because-the-owner-only-shared-9fc106b4",
+            "title": "When this happens, it's usually because the owner only shared it with a small group of people, changed who…",
+            "date": "2026-12-06",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122119376823537045"
+            },
+            "notify": true,
+            "time": "2026-12-06T19:35:23+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 135,
             "id": "foundation-university-pushes-inclusive-education-through-com-57f55531",
