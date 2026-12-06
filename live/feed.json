@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 127,
+    "max_seq": 129,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,46 @@
         }
     },
     "items": [
+        {
+            "seq": 129,
+            "id": "sikatuna-marks-109th-foundation-day-with-awards-farm-fair-ri-61664e89",
+            "title": "Sikatuna marks 109th Foundation Day with awards, farm fair, rice distribution",
+            "date": "2026-12-06",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Sikatuna"
+            ],
+            "summary": "The town of Sikatuna celebrated its 109th Foundation Day on Saturday with a program honoring local achievers, an agricultural fair... The post Sikatuna marks 109th Foundation Day with awards, farm fair, rice distribution appeared first on…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/sikatuna-marks-109th-foundation-day-with-awards-farm-fair-rice-distribution/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 128,
+            "id": "tagbilaran-lights-up-for-pasko-with-bazaar-and-digital-payme-27a6e6a8",
+            "title": "Tagbilaran lights up for Pasko with bazaar and digital payments",
+            "date": "2026-12-06",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "BY GLORIA LEODIVICA INES ARANETA The City Government of Tagbilaran officially opened its Christmas celebration, Pasko sa Tagbilaran 2026, on... The post Tagbilaran lights up for Pasko with bazaar and digital payments appeared first on…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/06/tagbilaran-lights-up-for-pasko-with-bazaar-and-digital-payments/"
+            },
+            "notify": true
+        },
         {
             "seq": 127,
             "id": "three-brothers-three-crafts-present-one-legacyas-they-arebou-73dd1e51",
