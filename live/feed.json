@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 136,
+    "max_seq": 137,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 137,
+            "id": "gcash-reminds-filipinos-to-protect-their-pamasko-through-saf-dd0ea39f",
+            "title": "GCash reminds Filipinos to protect their pamasko through safe digital transfers",
+            "date": "2026-12-08",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "As Filipinos send pamasko, share Noche Buena expenses, and settle year-end bills, GCash urges customers to take a “3-Second Check” before every transfer under its #ProtectYourPamasko campaign to prevent costly holiday wrong-send mistakes.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/08/gcash-reminds-filipinos-to-protect-their-pamasko-through-safe-digital-transfers/"
+            },
+            "notify": true
+        },
         {
             "seq": 136,
             "id": "when-this-happens-it-s-usually-because-the-owner-only-shared-9fc106b4",
