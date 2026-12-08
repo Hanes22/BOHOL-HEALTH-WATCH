@@ -1,12 +1,10 @@
 # Contact: BOHOL news
 
-BOHOL news is a local news app for the province of Bohol, Philippines.
+Website: https://hanes.beer/boholnews/ (contact page: https://hanes.beer/boholnews/contact.html)
 
-- Publisher: BOHOL news, run by Honey Hanes L. Hinay (developer account HHHdev)
-- Email: honeyhaneshinay@gmail.com
-- Facebook Page: BOHOL news
-- Issues and feedback: https://github.com/Hanes22/BOHOL-HEALTH-WATCH/issues
+- Publisher: BOHOL news, run by Honey Hanes L. Hinay (developer HHHdev), Bohol, Philippines
+- Email: devhanes22@gmail.com
+- Call or text: 0905 077 4383 (+639050774383)
+- Facebook Page: https://www.facebook.com/1448497761679246
 
-The app shares posts from the BOHOL news Facebook Page and headlines with short excerpts from Bohol news sites. Each story names its source, and the full story stays on the publisher's site. To ask for a correction or for a story to be removed, email the address above.
-
-Privacy policy: https://github.com/Hanes22/BOHOL-HEALTH-WATCH/blob/main/PRIVACY.md
+To ask for a correction or for a story to be removed, email or text us with the story's title. We reply within 7 days.

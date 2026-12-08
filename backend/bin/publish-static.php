@@ -131,7 +131,11 @@ function bhw_expire_alert(array $r): array
     return $r;
 }
 
-$rows = $db->query("SELECT * FROM reports WHERE state = 'published' ORDER BY pub_date DESC, pub_seq DESC LIMIT 200")->fetchAll();
+// Google Play's News policy wants content less than three months old, so the feed keeps 90 days.
+$since = date('Y-m-d', strtotime('-90 days'));
+$stmt = $db->prepare("SELECT * FROM reports WHERE state = 'published' AND pub_date >= ? ORDER BY pub_date DESC, pub_seq DESC LIMIT 200");
+$stmt->execute([$since]);
+$rows = $stmt->fetchAll();
 $max = (int) $db->query("SELECT COALESCE(MAX(pub_seq), 0) FROM reports WHERE state = 'published'")->fetchColumn();
 $json = json_encode([
     'generated' => bhw_meta_get($db, 'last_collect') ?? $seed['generated'],

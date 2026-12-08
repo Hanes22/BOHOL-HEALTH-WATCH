@@ -88,11 +88,20 @@ public class MainActivity extends Activity {
                     return false;
                 }
                 String scheme = uri.getScheme();
+                Intent open = null;
                 if ("https".equals(scheme) || "http".equals(scheme)) {
+                    open = new Intent(Intent.ACTION_VIEW, uri);
+                } else if ("mailto".equals(scheme)) {
+                    open = new Intent(Intent.ACTION_SENDTO, uri);
+                } else if ("tel".equals(scheme)) {
+                    // Opens the dialer with the number filled in; the reader presses call themselves.
+                    open = new Intent(Intent.ACTION_DIAL, uri);
+                }
+                if (open != null) {
                     try {
-                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                        startActivity(open);
                     } catch (ActivityNotFoundException ignored) {
-                        // No browser is installed, so the tap does nothing.
+                        // No app can open this link, so the tap does nothing.
                     }
                 }
                 return true;

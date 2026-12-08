@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
+import LEGAL from "./legal.json";
 
 /* ---------- Fixed data ---------- */
 
@@ -20,10 +21,10 @@ const TABS = [["home","Home"],["alerts","Alerts"],["map","Map"],["tips","Tips"],
 
 const REPO = "Hanes22/BOHOL-HEALTH-WATCH";
 const PAGE_NAME = "BOHOL news";
-const PRIVACY_URL = "https://github.com/Hanes22/BOHOL-HEALTH-WATCH/blob/main/PRIVACY.md";
+const CONTACT = LEGAL.contact;
 const PAGE_URL = "https://www.facebook.com/1448497761679246";
-const RELEASE_API = "https://api.github.com/repos/" + REPO + "/releases/latest";
-const APK_URL = "https://github.com/" + REPO + "/releases/latest/download/BoholHealthWatch.apk";
+// Google Play wants news less than three months old, so older stories are not shown.
+const MAX_AGE_DAYS = 90;
 const RAIL_SIZE = 8;
 const LIST_SIZE = 8;
 
@@ -97,6 +98,7 @@ function isPagePost(item) {
 function postText(item) {
   return item.text || item.summary || item.title || "";
 }
+function isRecent(item) { return String(item.date || "").slice(0, 10) >= manilaToday(MAX_AGE_DAYS); }
 function sortItems(list) {
   return [...list].sort((a, b) => String(b.date).localeCompare(String(a.date)) || (Number(b.seq) || 0) - (Number(a.seq) || 0));
 }
@@ -156,7 +158,12 @@ function Icon({name, size}) {
     thermo:<path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0zM12 9v7"/>,
     bell:<path d="M12 3.5a6 6 0 0 0-6 6c0 5.5-2.2 7-2.2 7h16.4s-2.2-1.5-2.2-7a6 6 0 0 0-6-6zM10 20a2 2 0 0 0 4 0M3 3l18 18"/>,
     back:<path d="M15 5l-7 7 7 7"/>,
-    up:<path d="M12 19V5M6 11l6-6 6 6"/>
+    up:<path d="M12 19V5M6 11l6-6 6 6"/>,
+    mail:<><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></>,
+    phone:<path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 6.5 6.5l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/>,
+    globe:<><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></>,
+    doc:<><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></>,
+    next:<path d="M9 5l7 7-7 7"/>
   };
   return <svg width={size || 24} height={size || 24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"
     strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
@@ -298,7 +305,7 @@ function PageRail({posts, seen, onOpen}) {
   </section>;
 }
 
-function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notifyOn, newVersion, onOpen, onTown, onRefresh, onMapTown, pull, pullUp}) {
+function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notifyOn, onOpen, onTown, onRefresh, onMapTown, pull, pullUp}) {
   const pagePosts = items.filter(isPagePost).slice(0, RAIL_SIZE);
   const local = items.filter((item) => appliesTo(item, town));
   const query = ui.query.trim().toLowerCase();
@@ -316,7 +323,6 @@ function HomePage({data, items, town, seen, feed, ui, setUi, counts, top, notify
     <Header town={town} top={top} counts={counts} feed={feed} onTown={onTown} onRefresh={onRefresh} onOpen={onOpen}/>
     <div className="sheet pad"><div className="wrap">
       <div className="pull" style={{height:pull}} aria-hidden={!pull}>{pull > 60 ? "Release to check for new posts" : "Pull to check for new posts"}</div>
-      {newVersion && <a className="banner" href={APK_URL} target="_blank" rel="noopener">A new app version is ready. Tap to download it.</a>}
       {bridge && !notifyOn && <button className="care notify" onClick={() => callNative("requestNotifications")}>
         <Icon name="bell"/><span className="t"><b>Notifications are off</b><small>Turn them on to get new posts and alerts</small></span></button>}
       <PageRail posts={pagePosts} seen={seen} onOpen={onOpen}/>
@@ -484,11 +490,88 @@ function ProfilePage({data, prefs, setPrefs, notifyOn}) {
       <p>{PAGE_NAME} gathers news from across Bohol in one place. Posts with the Facebook logo are shared by the {PAGE_NAME} Facebook Page. Other stories come from local news sites: we show the headline and a short excerpt, and the full story stays on the publisher's site.</p>
       <p><b>Official</b> means a government office or LGU made the statement. Other stories are as reported by the news outlet named on each one.</p>
       <p>This app is not run by the Provincial Government of Bohol or any government office. Health tips are general information, not medical advice.</p>
-      <p>{PAGE_NAME} collects no personal data. <a href={PRIVACY_URL} target="_blank" rel="noopener">Privacy policy</a></p>
-      <p className="version">{version ? "Android app, build " + version : "Web version with live posts."}</p>
+      <p>{PAGE_NAME} collects no personal data.</p>
     </div>
-    <Contact contact={data.contact}/>
+    <h2 className="group-title">Contact us</h2>
+    <div className="group"><ContactRows/>
+      <button className="link-row" onClick={() => { location.hash = "contact"; }}><Icon name="profile"/><span>All contact details</span><Icon name="next" size={18}/></button></div>
+    <h2 className="group-title">Terms and privacy</h2>
+    <div className="group"><LegalLinks/></div>
+    <p className="version">{version ? "Android app, build " + version : "Web version with live posts."}</p>
   </div></div>;
+}
+
+/* ---------- Contact and legal ---------- */
+
+function ContactRows() {
+  return <>
+    <a className="link-row" href={"mailto:" + CONTACT.email}><Icon name="mail"/><span><small>Email</small>{CONTACT.email}</span></a>
+    <a className="link-row" href={"tel:" + CONTACT.phoneIntl}><Icon name="phone"/><span><small>Call or text</small>{CONTACT.phone}</span></a>
+    <a className="link-row" href={CONTACT.website} target="_blank" rel="noopener"><Icon name="globe"/><span><small>Website</small>{CONTACT.website.replace(/^https:\/\//, "")}</span></a>
+  </>;
+}
+
+function LegalLinks({onOpen}) {
+  const open = (id) => (onOpen ? onOpen(id) : (location.hash = id));
+  return <>
+    <button className="link-row" onClick={() => open("terms")}><Icon name="doc"/><span>Terms of Use</span><Icon name="next" size={18}/></button>
+    <button className="link-row" onClick={() => open("privacy")}><Icon name="doc"/><span>Privacy Policy</span><Icon name="next" size={18}/></button>
+  </>;
+}
+
+// Contact us, Terms of Use and Privacy Policy open over the current tab, like a story does.
+function InfoPage({id, onBack, top}) {
+  const ref = useRef(null);
+  useEffect(() => {
+    document.body.classList.add("locked");
+    if (ref.current) { ref.current.scrollTop = 0; ref.current.focus({preventScroll:true}); }
+    return () => { if (!top) document.body.classList.remove("locked"); };
+  }, [id]);
+  const title = id === "contact" ? "Contact us" : id === "terms" ? "Terms of Use" : "Privacy Policy";
+  return <div className={"detail" + (top ? " over" : "")} tabIndex="-1" ref={ref} role="dialog" aria-label={title}>
+    <div className="detail-bar pad"><div className="wrap" style={{width:"100%"}}>
+      <button className="back" onClick={onBack}><Icon name="back" size={22}/>Back</button></div></div>
+    <article className="pad"><div className="wrap legal">
+      <h1>{title}</h1>
+      {id === "contact" ? <>
+        <p className="lead">{CONTACT.publisher} is run by {CONTACT.owner}, {CONTACT.place}. Get in touch for questions, corrections or story removal requests.</p>
+        <div className="group"><ContactRows/>
+          <a className="link-row" href={CONTACT.facebook} target="_blank" rel="noopener"><FbMark/><span><small>Facebook Page</small>{PAGE_NAME}</span></a></div>
+        <h2>Corrections and removal requests</h2>
+        <p>If a story is wrong, or you are a publisher and want a story removed, email or text us with the story's title. We reply within 7 days.</p>
+        <div className="group"><LegalLinks/></div>
+      </> : <>
+        <p className="meta">Last updated {LEGAL.updated}</p>
+        {LEGAL[id].map((sec) => <section key={sec.h}><h2>{sec.h}</h2>{sec.p.map((t) => <p key={t}>{t}</p>)}</section>)}
+        <p className="meta">Also online at <a href={id === "terms" ? CONTACT.termsPage : CONTACT.privacyPage} target="_blank" rel="noopener">
+          {(id === "terms" ? CONTACT.termsPage : CONTACT.privacyPage).replace(/^https:\/\//, "")}</a></p>
+      </>}
+    </div></article>
+  </div>;
+}
+
+// Shown on first launch, and again when the terms change, before the news opens.
+function Agreement({onAgree}) {
+  const [checked, setChecked] = useState(false);
+  const [view, setView] = useState(null);
+  useEffect(() => {
+    document.body.classList.add("locked");
+    return () => document.body.classList.remove("locked");
+  }, []);
+  return <><div className="agree" role="dialog" aria-modal="true" aria-labelledby="agreeTitle">
+    <div className="agree-in">
+      <Avatar size={64}/>
+      <h1 id="agreeTitle">Welcome to {PAGE_NAME}</h1>
+      <p>Local news from across Bohol, with every story linked to its original source. No account needed, and the app collects no personal data.</p>
+      <p>Before you start, please read and agree to our Terms of Use and Privacy Policy.</p>
+      <div className="group"><LegalLinks onOpen={setView}/></div>
+      <label className="agree-check"><input type="checkbox" checked={checked} onChange={(e) => setChecked(e.target.checked)}/>
+        <span>I have read and agree to the Terms of Use and Privacy Policy.</span></label>
+      <button className="btn" disabled={!checked} onClick={onAgree}>Agree and continue</button>
+      <p className="agree-contact">Questions? <a href={"mailto:" + CONTACT.email}>{CONTACT.email}</a> or <span className="nowrap">{CONTACT.phone}</span></p>
+    </div>
+  </div>
+  {view && <InfoPage id={view} top onBack={() => setView(null)}/>}</>;
 }
 
 /* ---------- Detail ---------- */
@@ -533,7 +616,7 @@ function Detail({item, seen, onBack}) {
       </> : <>
         <Tags item={item} isNew={isNew}/>
         <h1>{item.title}</h1>
-        <div className="meta"><span>Published {formatDate(item.date)}</span>{scopeText(item) && <span>{scopeText(item)}</span>}</div>
+        <div className="meta"><span>Source: {item.source.name}</span><span>Published {formatDate(item.date)}</span>{scopeText(item) && <span>{scopeText(item)}</span>}</div>
         <Gallery images={images} source={item.source.name}/>
         {item.alertNote && <div className={"status-note " + noteClass}>{item.alertNote}</div>}
         <p className="lede">{item.summary}</p>
@@ -634,7 +717,7 @@ function App() {
   const [mapTown, setMapTown] = useState(null);
   const [dialog, setDialog] = useState(false);
   const [notifyOn, setNotifyOn] = useState(() => callNative("getNotificationStatus") !== "off");
-  const [newVersion, setNewVersion] = useState(false);
+  const [agreed, setAgreed] = useState(() => store("bhw.agreed") === LEGAL.version);
   const [pull, setPull] = useState(0);
   const [pullUp, setPullUp] = useState(0);
   const [seenAlerts, setSeenAlerts] = useState(() => {
@@ -651,8 +734,9 @@ function App() {
     return () => clearTimeout(t);
   }, []);
 
-  const items = useMemo(() => sortItems(data.items), [data.items]);
-  const tab = hash.indexOf("report-") === 0 ? lastTab : tabFrom(hash);
+  const items = useMemo(() => sortItems(data.items.filter(isRecent)), [data.items]);
+  const info = ["contact", "terms", "privacy"].includes(hash) ? hash : null;
+  const tab = hash.indexOf("report-") === 0 || info ? lastTab : tabFrom(hash);
   const detail = hash.indexOf("report-") === 0 ? data.items.find((i) => String(i.id) === hash.slice(7)) : null;
   const feed = feedSummary(data, status);
 
@@ -667,7 +751,7 @@ function App() {
     const onHash = () => {
       const h = currentHash();
       setHash(h);
-      if (h.indexOf("report-") !== 0) {
+      if (h.indexOf("report-") !== 0 && !["contact", "terms", "privacy"].includes(h)) {
         setLastTab(tabFrom(h));
       }
     };
@@ -681,13 +765,6 @@ function App() {
     window.bhwRefresh = refresh;
     window.bhwNotifyChanged = () => setNotifyOn(callNative("getNotificationStatus") !== "off");
     refresh();
-    const mine = Number(callNative("getVersionCode"));
-    if (mine) {
-      fetch(RELEASE_API, {cache:"no-store"}).then((r) => (r.ok ? r.json() : null)).then((j) => {
-        const m = j && /^build-(\d+)$/.exec(j.tag_name || "");
-        if (m && Number(m[1]) > mine) setNewVersion(true);
-      }).catch((e) => console.warn("Could not check for a new app version.", e));
-    }
     const timer = setInterval(() => { if (!document.hidden) refresh(); }, 60000);
     const onVisible = () => { if (!document.hidden) refresh(); };
     document.addEventListener("visibilitychange", onVisible);
@@ -751,7 +828,7 @@ function App() {
   else if (tab === "tips") page = <TipsPage data={data}/>;
   else if (tab === "profile") page = <ProfilePage data={data} prefs={prefs} setPrefs={setPrefs} notifyOn={notifyOn}/>;
   else page = <HomePage data={data} items={items} town={town} seen={seen} feed={feed} ui={ui} setUi={setUi} counts={counts} top={top}
-    notifyOn={notifyOn} newVersion={newVersion} onOpen={openReport} onTown={() => setDialog(true)} onRefresh={manualRefresh}
+    notifyOn={notifyOn} onOpen={openReport} onTown={() => setDialog(true)} onRefresh={manualRefresh}
     onMapTown={(t) => { setMapTown(t); location.hash = "map"; }} pull={pull} pullUp={pullUp}/>;
 
   return <>
@@ -768,6 +845,8 @@ function App() {
       </button>)}
     </div></nav>
     {detail && <Detail item={detail} seen={seen} onBack={back}/>}
+    {info && <InfoPage id={info} onBack={back}/>}
+    {!agreed && <Agreement onAgree={() => { store("bhw.agreed", LEGAL.version); setAgreed(true); }}/>}
     <TownDialog open={dialog} town={town} onClose={() => setDialog(false)}
       onSelect={(t) => { setPrefs((p) => ({...p, town:t})); setDialog(false); }}/>
   </>;

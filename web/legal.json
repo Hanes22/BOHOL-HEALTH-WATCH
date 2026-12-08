@@ -1,0 +1,42 @@
+{
+  "updated": "8 December 2026",
+  "version": "2026-12-08",
+  "contact": {
+    "publisher": "BOHOL news",
+    "owner": "Honey Hanes L. Hinay (developer HHHdev)",
+    "place": "Bohol, Philippines",
+    "email": "devhanes22@gmail.com",
+    "phone": "0905 077 4383",
+    "phoneIntl": "+639050774383",
+    "website": "https://hanes.beer/boholnews/",
+    "contactPage": "https://hanes.beer/boholnews/contact.html",
+    "privacyPage": "https://hanes.beer/boholnews/privacy.html",
+    "termsPage": "https://hanes.beer/boholnews/terms.html",
+    "facebook": "https://www.facebook.com/1448497761679246"
+  },
+  "privacy": [
+    {"h": "Who we are", "p": ["BOHOL news is a free app that gathers local news from across Bohol, Philippines. It is made and run by Honey Hanes L. Hinay (developer account HHHdev), who also runs the BOHOL news Facebook Page. Contact details are at the end of this policy."]},
+    {"h": "What the app collects", "p": ["Nothing. The app has no accounts, no sign-in, no ads and no analytics. It does not collect your name, email, phone number, location, contacts, photos or any other personal information, and it shares nothing with anyone."]},
+    {"h": "What stays on your phone", "p": ["Your chosen town, your notification choices, the stories you have already seen and the date you agreed to these terms are saved only on your phone. Uninstalling the app or clearing its storage deletes them."]},
+    {"h": "What the app downloads", "p": ["The app downloads a public news list from GitHub (raw.githubusercontent.com). Photos in posts shared by the BOHOL news Facebook Page load from Facebook's servers. Like any web page, those servers can see that a phone asked for the file, but the app sends them nothing about you."]},
+    {"h": "Notifications", "p": ["If you allow notifications, the app checks the public news list about every 15 minutes and shows new stories that match your choices. You can turn them off in the app or in your phone's settings."]},
+    {"h": "Links to other sites", "p": ["Tapping a source opens the publisher's website or the Facebook app. Their own privacy policies apply there."]},
+    {"h": "Children", "p": ["BOHOL news is a general news app for adults. It is not designed for children and collects no data from anyone."]},
+    {"h": "Changes to this policy", "p": ["If this policy changes, the new version will be posted at hanes.beer/boholnews/privacy.html and in the app with a new date."]},
+    {"h": "Contact", "p": ["Questions about privacy: email devhanes22@gmail.com or call or text 0905 077 4383."]}
+  ],
+  "terms": [
+    {"h": "Agreement", "p": ["These Terms of Use apply to the BOHOL news app and website. By tapping \"Agree and continue\" or by using the app, you accept these terms and the Privacy Policy. If you do not agree, please do not use the app."]},
+    {"h": "About BOHOL news", "p": ["BOHOL news is a free local news app for Bohol, run by Honey Hanes L. Hinay (developer HHHdev). It is not run by, and does not speak for, the Provincial Government of Bohol or any government office."]},
+    {"h": "Where the news comes from", "p": ["The app shows posts shared by the BOHOL news Facebook Page and headlines with short excerpts from Bohol news websites. Every story names its original source (publisher or author) and links to it. Full stories, photos, names and logos belong to their publishers. Stories older than three months are removed from the app."]},
+    {"h": "Accuracy", "p": ["Stories appear as reported by their sources and may change after they are published. We work to show news correctly but cannot promise that every story is complete or current. In an emergency, follow official advisories from PAGASA, the Bohol PDRRMO and your LGU, and call 911."]},
+    {"h": "Health information", "p": ["Health news and tips in the app are general information, not medical advice. Ask a doctor or health worker about your own situation."]},
+    {"h": "Using the app", "p": ["You may use the app for free for personal, non-commercial reading. Do not copy the app's content for resale, try to break or overload the service, or use the app to harass anyone."]},
+    {"h": "Corrections and removal requests", "p": ["If a story is wrong, or you are a publisher and want a story removed, email devhanes22@gmail.com or call or text 0905 077 4383. We reply within 7 days."]},
+    {"h": "Links to other sites", "p": ["The app links to news websites and Facebook. We are not responsible for their content or their policies."]},
+    {"h": "No warranty", "p": ["The app is provided as it is, without warranties. To the extent Philippine law allows, we are not liable for losses that come from using or relying on the app."]},
+    {"h": "Changes", "p": ["We may update these terms. The new version will be posted at hanes.beer/boholnews/terms.html and in the app with a new date, and the app will ask you to agree again."]},
+    {"h": "Governing law", "p": ["These terms are governed by the laws of the Republic of the Philippines."]},
+    {"h": "Contact", "p": ["Email devhanes22@gmail.com or call or text 0905 077 4383."]}
+  ]
+}

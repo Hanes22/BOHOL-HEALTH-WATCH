@@ -287,6 +287,36 @@ dialog::backdrop{background:rgba(3,25,34,.6)}
 .opt[aria-checked="true"]::after{content:"";width:8px;height:14px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translate(-2px,-2px)}
 @media (min-width:900px){.wrap{max-width:640px}}
 
+/* Contact us, Terms of Use and Privacy Policy */
+.link-row{appearance:none;display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;text-align:left;text-decoration:none}
+.link-row:last-child{border-bottom:0}
+.link-row>svg:first-child{flex:none;color:var(--teal)}
+.link-row>.fb-mark{width:24px;height:24px}
+.link-row span{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600}
+.link-row small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.link-row>svg:last-child:not(:first-child){color:var(--muted)}
+.detail.over{z-index:46}
+.legal h1{font-size:30px;margin-top:6px}
+.legal h2{font-size:19px;font-weight:800;margin:22px 0 4px}
+.legal p{margin:6px 0;line-height:1.55}
+.legal .lead{font-size:17px;margin:10px 0 4px}
+.legal .meta{font-size:14px;color:var(--muted);margin-top:10px}
+.agree{position:fixed;inset:0;z-index:40;overflow-y:auto;background:#06374a;color:#fff;padding:calc(36px + env(safe-area-inset-top,0px)) 22px calc(28px + env(safe-area-inset-bottom,0px))}
+.agree-in{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.agree .av{background:#0b7c80;color:#fff;font-size:30px}
+.agree h1{font:800 30px/1.15 var(--display);letter-spacing:-.02em;margin:8px 0 0}
+.agree p{margin:0;color:#d4e5ea;line-height:1.5}
+.agree .group{background:#fff;color:var(--ink)}
+.agree .link-row{color:#0e2a36;border-color:#dbe4e3}
+.agree .link-row>svg:first-child{color:#0b7c80}
+.agree-check{display:flex;gap:12px;align-items:flex-start;padding:6px 0;font-weight:600;line-height:1.4}
+.agree-check input{flex:none;width:24px;height:24px;margin:0;accent-color:#5fcfca}
+.agree .btn{width:100%;min-height:54px;background:#5fcfca;color:#03262a;font-size:17px}
+.agree .btn:disabled{opacity:.45}
+.agree-contact{font-size:14px;text-align:center}
+.agree-contact a{color:#fff}
+.nowrap{white-space:nowrap}
+
 /* Opening screen: the logo rises out of the hills while the app starts. */
 #splash{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#06374a;color:#fff;transition:opacity .45s ease}
 #splash.done{opacity:0;pointer-events:none}
