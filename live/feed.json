@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 137,
+    "max_seq": 138,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 138,
+            "id": "kasadyaan-festival-2026-highlights-culture-creativity-of-fou-58bf8739",
+            "title": "Kasadyaan Festival 2026 highlights culture, creativity of Foundation University students",
+            "date": "2026-12-08",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Foundation University brought together students, alumni, and the wider Dumaguete community for its annual Kasadyaan Festival, a vibrant celebration of Filipino culture, student creativity, and local heritage.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/08/kasadyaan-festival-2026-highlights-culture-creativity-of-foundation-university-students/"
+            },
+            "notify": true
+        },
         {
             "seq": 137,
             "id": "gcash-reminds-filipinos-to-protect-their-pamasko-through-saf-dd0ea39f",
