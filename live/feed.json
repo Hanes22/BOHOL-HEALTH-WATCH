@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 138,
+    "max_seq": 139,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 139,
+            "id": "48-athletes-delegates-fall-ill-during-bohol-provincial-sport-4531ca54",
+            "title": "48 athletes, delegates fall ill during Bohol provincial sports meet",
+            "date": "2026-12-09",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Candijay"
+            ],
+            "summary": "At least 45 members of the Congressional District 1 (CD1) delegation reported symptoms of suspected foodborne illness during the 2026 Bohol Provincial Athletic Meet in Candijay town on Tuesday, Dec. 8, prompting an immediate medical…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/09/48-athletes-delegates-fall-ill-during-bohol-provincial-sports-meet/"
+            },
+            "notify": true
+        },
         {
             "seq": 138,
             "id": "kasadyaan-festival-2026-highlights-culture-creativity-of-fou-58bf8739",
