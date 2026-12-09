@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 13,
+                "posts_checked": 14,
                 "results": {
+                    "new": 1,
                     "unchanged": 13
                 }
             }
         ]
     },
-    "max_seq": 139,
+    "max_seq": 140,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,29 @@
         }
     },
     "items": [
+        {
+            "seq": 140,
+            "id": "girekomendar-ni-tagbilaran-city-health-officer-dr-jeia-pondo-99bea848",
+            "title": "Girekomendar ni Tagbilaran City Health Officer Dr. Jeia Pondoc ang tambal nga Paracetamol ang bugtong imnon…",
+            "date": "2026-12-09",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Girekomendar ni Tagbilaran City Health Officer Dr. Jeia Pondoc ang tambal nga Paracetamol ang bugtong imnon para sa hilanat ug sakit sa lawas labina kon nagduda og dengue. \n\nSa pakighinabi sa DyRD Inyong Alagad kagahapon, Disyembre 8, si Dr. Pondoc mipasabot nga dili makaapekto sa platelets ang Paracetamol. \n\nTambag ni Pondoc nga kon dunay hilanat, magpakonsulta gyud dayon sa doktor o sa pinakaduol nga health center o ospital aron mahatagan og saktong dosis sa tambal o reseta sa doktor, ang mga adult mahimo ra nga matag 4 ngadto sa 6 ka oras apan kung bata, kinahanglan gyud nga ipatan-aw sa doktor. \n\nAron malikayan usab ang dehydration, inom og daghang tubig. \n\nDugang pa niya, kinahanglan magpakonsulta dayon sa doktor ilabina kon moubos na ang hilanat sulod sa 3 hangtod sa ika 7 ka adlaw kon makasinati og grabeng sakit sa tiyan, sige sige nga pagsuka, pagdugo sa lagos, ilong, ug grabeng kaluya, pagkalipong o pagkarestless. \n\nTambag pa ni Pondoc nga likayan ang pag-tumar og tambal nga Ibuprofen kon dunay hilanat labina kung dili pa sigurado ang hinungdan sa hilanat tungod kay peligro kini sa dengue. \n\nMatod sa city health officer,  ang Ibuprofen makapanipis sa dugo ug makadugang sa risgo sa grabeng pagdugo (bleeding) ug makadaot sa tiyan kung dengue diay ang sakit sa pasyente.\n\nKung ang pasyente nga gihilantan kulang sa tubig (dehydrated), ang pagtumar og Ibuprofen mahimong makadaot sa rinyon (kidney) o makasakit sa tiyan (gastritis o ulcer).\n\nGiklaro hinuon ni Pondoc nga wala idili ang pagbaligya og Ibuprofen sa mga botika. \n\n| Rey Tutas",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122120278827537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933702741_1796720208693447_6870618573990310736_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHUF7UpBA9O70ZCEE97vzI3hukKfoUj_H6G6Qp-hSP8frLKOYUeMhvReRtcrpFRWFyvIMlmLllF5uoPeh7P3Yts&_nc_ohc=14au5nKRZWQQ7kNvwGHJHLF&_nc_oc=AdohrIDiBn1PQG7UsoI8E6lAoDig7u_4J9s61W4PydtR5lAh6tlq8-LWntsPsdUmTtw&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=Hr90NbmOLq_PXak_O3pN6Q&_nc_tpa=Q5bMBQIv0BqnxcotMsIGj4S7ANYbd1UEIhSVXlxyeJSS9yht7e8mt0iwwUC2pL4fsDF1rLjUG-LZK520sA&oh=00_AQUw62yEY23wGqIIdh2vh8RvM6hhn3eqLkEM93ItvL99pw&oe=6B1F119B",
+            "time": "2026-12-09T19:55:36+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 139,
             "id": "48-athletes-delegates-fall-ill-during-bohol-provincial-sport-4531ca54",
