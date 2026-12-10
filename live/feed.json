@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 16,
+                "posts_checked": 17,
                 "results": {
+                    "new": 1,
                     "unchanged": 16
                 }
             }
         ]
     },
-    "max_seq": 142,
+    "max_seq": 143,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,27 @@
         }
     },
     "items": [
+        {
+            "seq": 143,
+            "id": "41-sa-mga-pinoy-misamot-kalisod-ang-kahimtang-sa-kinabuhi-sw-8b1666a4",
+            "title": "41% SA MGA PINOY MISAMOT KALISOD ANG KAHIMTANG SA KINABUHI- SWS Survey",
+            "date": "2026-12-10",
+            "category": "weather",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "41% SA MGA PINOY MISAMOT KALISOD ANG KAHIMTANG SA KINABUHI- SWS Survey\n\nMisaad ang Malacañang niadtong Miyerkules, Disyembre 9, nga palapdan pa ang paghatag og tabang ngadto sa mga Pilipino human gipakita sa labing bag-ong survey sa Social Weather Stations (SWS) nga upat sa matag napulo (41 porsyento) ka mga hamtong nga Pilipino ang miingon nga misamot kalisod ang kalidad sa ilang kinabuhi sulod sa milabay nga 12 ka buwan.\n\nBase sa maong survey nga gipahigayon niadtong Septiyembre 21 hangtod 27 ug gipagawas niadtong Miyerkules, misaka og walo ka puntos ang mga miingon nga nagkalisod ang ilang kahimtang itandi sa 33 porsyento nga natala niadtong Hunyo. \n\nSamtang, 28 porsyento lamang ang miingon nga miarang-arang ang ilang kinabuhi—mas ubos itandi sa 33 porsyento niadtong Hunyo—ug 32 porsyento ang nagpabilin sa samang kahimtang, nga gamay ra og kunhod gikan sa 34 porsyento.\n\nTungod niini, nahagbong sa \"mediocre\" nga -13 ang \"net gainers\" score gikan sa zero niadtong Hunyo, apan mas maayo gihapon kini itandi sa \"low\" nga -26 niadtong Marso. Misulod usab sa negatibo nga lebel ang tanang lugar sa nasod, diin ang Visayas ang nakatala sa labing ubos nga score nga -28 (gikan sa -1), gisundan sa Metro Manila nga -14 (gikan sa -13), nahabiling bahin sa Luzon nga -9 (gikan sa +4), ug Mindanao nga -8 (gikan sa +3).\n\nNasuta usab sa pagtuon nga mikunhod ang kalidad sa panginabuhi sa nagkalain-laing age groups ug lebel sa edukasyon. Ang \"net gainers\" score mao ang gi-round off nga kalainan tali sa porsyento sa mga miarang-arang ang kinabuhi ug niadtong misamot, diin ang score nga -10 hangtod -19 giila sa SWS isip \"mediocre,\" samtang ang +20 pataas mao ang \"excellent\" ug ang -50 paubos gitawag og \"catastrophic.\" Ang maong survey gisalmotan sa 1,500 ka mga respondents ug adunay margin of error nga plus/minus tres porsyento.\n\nBy Jomer Pequit, DYTR News",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122120456709537045"
+            },
+            "notify": true,
+            "image": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/927854959_1723641393109614_303174037158518857_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHWupWvvMRsNZ8mcSrXjCe5QPoDBQvv_ndA-gMFC-_-d2ZvHeTfxGrfPI_JHicsLMD7NsAYPhY44EsbOW-PjUhL&_nc_ohc=_0Doj1jBXvkQ7kNvwGNJZMB&_nc_oc=AdqPXxLJVpgBRxTQoPlEKsSS3eH6_0TPVDANo0YpatEHdPPolKwP8tjNkQaC26ot-yA&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AKIiGfEEAAAA&_nc_gid=vZkPbosznaAxxL43Y-iNPA&_nc_tpa=Q5bMBQJbsdagGJNCBMe3-k5XPF9LujVqOL6mm8jBYXBK-6koGpRe8N5xBbsB8jKtIxVzr6z7RTxFpBCZfw&oh=00_AQWtmENzcSpI9W0C_QijMdvWADicPHTYmjLfn8Y4XJRgDw&oe=6B20298D",
+            "time": "2026-12-10T13:52:53+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 142,
             "id": "tungod-sa-rising-cases-sa-dengue-gi-deploy-ang-tupad-program-f1e16b0d",
