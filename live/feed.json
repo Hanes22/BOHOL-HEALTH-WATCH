@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 15,
+                "posts_checked": 16,
                 "results": {
+                    "new": 1,
                     "unchanged": 15
                 }
             }
         ]
     },
-    "max_seq": 141,
+    "max_seq": 142,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,27 @@
         }
     },
     "items": [
+        {
+            "seq": 142,
+            "id": "tungod-sa-rising-cases-sa-dengue-gi-deploy-ang-tupad-program-f1e16b0d",
+            "title": "Tungod sa rising cases sa dengue, gi deploy ang TUPAD Program BENEFICIARIES aron makatabang sa Search and…",
+            "date": "2026-12-10",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Tungod sa rising cases sa dengue, gi deploy ang TUPAD Program BENEFICIARIES aron makatabang sa Search and Destroy operations sa mga barangay, pinaagi sa pag clean ug pag remove sa mga lugar nga mahimong breeding grounds sa lamok.Kung simbako naay ma hospital tungod sa dengue, pwede moduol sa atong office para matabangan.",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122120438541537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927593886_1763845045096512_1666070552200112584_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHvaeUBzxsUFHRENUJ5oGEe3oavjQ15vY_ehq-NDXm9j4mb7eZMXOXs8DGCCaPz-6ExcpoiDO9wPcxRcgWZs2aV&_nc_ohc=t1eGYRbCpREQ7kNvwEV95Fg&_nc_oc=AdrTY3evdDaTttvCXgPWx-h04wpTEC9M6MoCBREmJowjxXGHKgC3Jmfb_fas34CIE2I&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xmPRiJiuehPJStJMchdmzA&_nc_tpa=Q5bMBQIdg4c_PTmLqwNuYFdqDKsYQXeVeg9rSj_cYuOiOKQgH25QdayDh1cvavcs8sB9342Wtp83sO711Q&oh=00_AQUEid5qf9NuYqaqp8sFqLCijo1_6IT2UMmq0W4z8a6fXA&oe=6B1FF7F4",
+            "time": "2026-12-10T11:31:14+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 141,
             "id": "22-anyos-nga-lalaki-tiklo-sa-buy-bust-sa-alburquerque-25-160-4d517a72",
