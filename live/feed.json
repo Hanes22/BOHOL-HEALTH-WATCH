@@ -5,14 +5,15 @@
             {
                 "page": "BOHOL news",
                 "status": "ok",
-                "posts_checked": 14,
+                "posts_checked": 15,
                 "results": {
+                    "new": 1,
                     "unchanged": 14
                 }
             }
         ]
     },
-    "max_seq": 140,
+    "max_seq": 141,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +59,29 @@
         }
     },
     "items": [
+        {
+            "seq": 141,
+            "id": "22-anyos-nga-lalaki-tiklo-sa-buy-bust-sa-alburquerque-25-160-4d517a72",
+            "title": "22-ANYOS NGA LALAKI TIKLO SA BUY-BUST SA ALBURQUERQUE; ₱25,160 NGA SHABU NASAKMIT",
+            "date": "2026-12-10",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Alburquerque"
+            ],
+            "summary": "22-ANYOS NGA LALAKI TIKLO SA BUY-BUST SA ALBURQUERQUE; ₱25,160 NGA SHABU NASAKMIT\n\nALBURQUERQUE, BOHOL — Nagtingkagol na sa prisohan ang usa ka 22-anyos nga lalaki human masikop sa gipahigayon nga drug buy-bust operation sa kapulisan diin nasakmit ang gituohang shabu nga nagkantidad og ₱25,160.00 niadtong Miyerkules sa gabii, Disyembre 9, 2026, pasado alas 11:28 sa Purok 5, Barangay Bahi, Alburquerque, Bohol.\nGiila ang dinakpan nga si alyas “Christian,” residente sa Purok 8, East Poblacion sa maong lungsod. \n\nNakuha gikan kaniya atol sa operasyon ang gibana-banang 3.70 gramos sa gituohang methamphetamine hydrochloride o mas nailhan nga “shabu” nga adunay Standard Drug Price (SDP) nga ₱25,160.00, lakip na ang usa ka piraso nga genuine ₱500.00 buy-bust money ug uban pang non-drug items.\n\nGipangunahan ang maong malampusong operasyon sa Municipal Drug Enforcement Team (MDET) sa Alburquerque Municipal Police Station (MPS) ubos sa direktang pagdumala ni Chief of Police PLT Junrel A. Boniel, inubanan sa koordinasyon sa Philippine Drug Enforcement Agency (PDEA).\n\nSubay sa lagda sa operasyon, migamit ang kapulisan og duha (2) ka Alternative Recording Devices (ARD) samtang ang imbentaryo sa mga nakumpiskar nga ebidensya gisaksihan sa mga Barangay Kagawad sa maong lugar ug usa ka representante sa media. \n\nHuman gipahibalo sa iyang mga katungod ubos sa Konstitusyon (Miranda Rights) ug gipailalom sa medical examination, kasamtangang gitanggong ang suspek sa custodial facility sa Alburquerque MPS alang sa tukmang disposasyon ug pagpasaka og kaso.\n\nSubay sa Data Privacy Act, wala gibutyag sa kapulisan ang pagkatawo sa suspek. \n\n/ By Jomer Pequit, DYTR News",
+            "facts": [],
+            "source": {
+                "name": "BOHOL news",
+                "url": "https://www.facebook.com/122108275887537045/posts/122120435685537045"
+            },
+            "notify": true,
+            "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/934126224_1723472926459794_725083139196215251_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG2PMMK-1gCELKCUmJMNGCFmqjOw9E1YoGaqM7D0TVigei0qrg9VWJv47bPh6iY_yvmN80IaVFVw7auQgwRUVz1&_nc_ohc=QtuLR0LfR-8Q7kNvwEw4NzF&_nc_oc=Ado7VnsTLNNPvQwwLZUwXvXFbRJR33cgEeSlEJTz7jajjR6B4lVoCbqVJyDA0AgQHJk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=hAarRGqYwaCZJked59u2PQ&_nc_tpa=Q5bMBQIHJTM4eknSmC-EGpgV7LtyDedTfu3GOr3-zPJ8is5AgMXhAlWft16S7d-bwm5Y0pDnelQnUnifIg&oh=00_AQUma_kP1nNhp_nZq4oOum3J4v4JqIBeoOKXAAkJmIFE3w&oe=6B1FDA15",
+            "time": "2026-12-10T11:18:35+08:00",
+            "via": "facebook"
+        },
         {
             "seq": 140,
             "id": "girekomendar-ni-tagbilaran-city-health-officer-dr-jeia-pondo-99bea848",
