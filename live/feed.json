@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 146,
+    "max_seq": 147,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 147,
+            "id": "digital-push-seen-to-boost-bohol-commerce-8dd7414c",
+            "title": "Digital push seen to boost Bohol commerce",
+            "date": "2026-12-11",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Digital push seen to boost Bohol commerce",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/cebu/digital-push-seen-to-boost-bohol-commerce"
+            },
+            "notify": true
+        },
         {
             "seq": 146,
             "id": "bohol-moves-to-finalize-rabies-prevention-eradication-guidel-4d3a1155",
