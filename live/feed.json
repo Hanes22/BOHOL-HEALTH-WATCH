@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 145,
+    "max_seq": 146,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 146,
+            "id": "bohol-moves-to-finalize-rabies-prevention-eradication-guidel-4d3a1155",
+            "title": "BOHOL MOVES TO FINALIZE RABIES PREVENTION, ERADICATION GUIDELINES",
+            "date": "2026-12-11",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The provincial government of Bohol is working to finalize the implementing rules and regulations (IRR) of its enhanced rabies prevention and eradication program before the end of the year.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/11/bohol-moves-to-finalize-rabies-prevention-eradication-guidelines/"
+            },
+            "notify": true
+        },
         {
             "seq": 145,
             "id": "boholano-students-win-third-place-in-world-robot-olympiad-24cb193c",
