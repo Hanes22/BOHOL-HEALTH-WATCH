@@ -7,7 +7,8 @@
                 "status": "ok",
                 "posts_checked": 17,
                 "results": {
-                    "unchanged": 17
+                    "unchanged": 11,
+                    "updated": 6
                 }
             }
         ]
@@ -192,7 +193,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122120435685537045"
             },
             "notify": true,
-            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/934126224_1723472926459794_725083139196215251_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG2PMMK-1gCELKCUmJMNGCFmqjOw9E1YoGaqM7D0TVigei0qrg9VWJv47bPh6iY_yvmN80IaVFVw7auQgwRUVz1&_nc_ohc=QpSHmGh3QMcQ7kNvwGovakE&_nc_oc=Adpq25zkMHumrXCmqBo2AkzaGOtNHVVMf5FKiJ0tZSYlDFbNbGds3SegAbflFgeumaM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xwKiqNcn2YueXWtfMZo0EA&_nc_tpa=Q5bMBQLW7xR5ZHvgbsh0wPN1f_TtKONGMvZbgYbMD73zhhNuDr-bsj45Mm_tg1wG14D5KXPIcij-UfDUsg&oh=00_AQX5h5xsA6FPEeTjn3U74vRNqcDHwk1LOWc1wTIAOE3TIw&oe=6B220C95",
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934126224_1723472926459794_725083139196215251_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG2PMMK-1gCELKCUmJMNGCFmqjOw9E1YoGaqM7D0TVigei0qrg9VWJv47bPh6iY_yvmN80IaVFVw7auQgwRUVz1&_nc_ohc=QpSHmGh3QMcQ7kNvwGovakE&_nc_oc=Adpq25zkMHumrXCmqBo2AkzaGOtNHVVMf5FKiJ0tZSYlDFbNbGds3SegAbflFgeumaM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=b7uVGhdfe3D66DkTOnCZsA&_nc_tpa=Q5bMBQIhagUy7m0tpuV-lymLLKS7MBGi8h3II1mdUPysdfi_DbQvo2l8zIblAw5f3jY80Mw4H0SUiocPnA&oh=00_AQXlir2lnfXlvdI6IVMvUjnwfg0vBkKbJG7NTmyYwgoQ_g&oe=6B2244D5",
             "time": "2026-12-10T11:18:35+08:00",
             "via": "facebook"
         },
@@ -1399,7 +1400,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122118354693537045"
             },
             "notify": true,
-            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938411566_1715031153970638_8560891055063556442_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEJe91-sWv3rtZ6ODt6pq3lrnuGFnu1f8uue4YWe7V_y2uG93wWH9ot1dTDJI-DaHTlaSHhAWO86XZFujjh1qdT&_nc_ohc=0yvcTywODxEQ7kNvwHDSeJj&_nc_oc=Ado9nWZhTwcMzzOWxe388yc3mvRV536pUibUVMOG45ATwLa944Netwq_KPlYA8uQcoQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xwKiqNcn2YueXWtfMZo0EA&_nc_tpa=Q5bMBQLbt1zl-28MM0qxjezh5kGkyT0mLqVfU7q2deSdfjABMbKgJ4QAAaI6x8QCE36eduiR2Nwo1T1Ivg&oh=00_AQUm2e1GNe1j0EsL6zv0-PHcx73br_opx_7Cyw_o_ps8ig&oe=6B22340D",
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938411566_1715031153970638_8560891055063556442_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEJe91-sWv3rtZ6ODt6pq3lrnuGFnu1f8uue4YWe7V_y2uG93wWH9ot1dTDJI-DaHTlaSHhAWO86XZFujjh1qdT&_nc_ohc=0yvcTywODxEQ7kNvwHDSeJj&_nc_oc=Ado9nWZhTwcMzzOWxe388yc3mvRV536pUibUVMOG45ATwLa944Netwq_KPlYA8uQcoQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=b7uVGhdfe3D66DkTOnCZsA&_nc_tpa=Q5bMBQIMqIMtsofoSsKv1fJ02zHWnZgj34c3AK7N4MFGPAw7xWtw2-XcCcENiAYwcNXOJAbCJJXmA0r3tA&oh=00_AQW82cmscY2EGPEcGWYMnAOZpgWLzt0U1NX3zxZpMgTzIg&oe=6B22340D",
             "time": "2026-12-03T16:18:25+08:00",
             "via": "facebook"
         },
@@ -1543,7 +1544,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117609769537045"
             },
             "notify": true,
-            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=XJupsr5O_vEQ7kNvwG5MOJk&_nc_oc=Adp3XbXGMWtTCUxnM9gE8xiaj380BmKKk2wzuv1Si3whczGrhpq2S4FCutQ6SXVWKFo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xwKiqNcn2YueXWtfMZo0EA&_nc_tpa=Q5bMBQKfj03yc3d6jY_HIonzISp08d2ndH5bMmjL9JsPtRwan0FcPTCwm3i8QhwtW0DyAxHbxRc-WJq9dA&oh=00_AQVDRzX9Z8haqWSUVR36saGRjlWGtKqA4_3GQQ9DsMErcA&oe=6B22301E",
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=XJupsr5O_vEQ7kNvwG5MOJk&_nc_oc=Adp3XbXGMWtTCUxnM9gE8xiaj380BmKKk2wzuv1Si3whczGrhpq2S4FCutQ6SXVWKFo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=b7uVGhdfe3D66DkTOnCZsA&_nc_tpa=Q5bMBQL7tKaQVDcwyFgW3XgvqX1uRsDaA4BgbSyfgK9JAOMB0uRhfm6j9ef7RtA7UDwoYEmzf5SZJ0F6BQ&oh=00_AQV9qbnte2se5nwQi7fcRp0e-ygRCTya9WcTgdqGyWW6Ww&oe=6B22301E",
             "time": "2026-12-01T16:56:22+08:00",
             "via": "facebook"
         },
@@ -1645,7 +1646,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117551083537045"
             },
             "notify": true,
-            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/930129302_122117550933537045_1635875444082468171_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEw5W5BST61eltgi4hZkLrA8AJvPSqKxh_wAm89KorGH7u-RiWCBkxCYBtSasFmZz8gbBOxAFJzZAPPVYWZr1Qw&_nc_ohc=Lgrebrz5wCoQ7kNvwGrrZFD&_nc_oc=Adq-fhIdCq1gTvShABbAyW_OhxrIhkHmGbGUauwVvqNUueGF22hOCP-5V58qZ38VO5U&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xwKiqNcn2YueXWtfMZo0EA&_nc_tpa=Q5bMBQJoVx7_Vla3hBJJRTyYoV1NNCMhxtr_MRHS6nqL0RE12c_RLOFVD8snRpVkKmrkKPQM2PkfSQmcRw&oh=00_AQUOvh3joNkKOXHuGxnLH2GUSDHkuN0evH3xVVEDOL10DA&oe=6B2222BE",
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/930129302_122117550933537045_1635875444082468171_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEw5W5BST61eltgi4hZkLrA8AJvPSqKxh_wAm89KorGH7u-RiWCBkxCYBtSasFmZz8gbBOxAFJzZAPPVYWZr1Qw&_nc_ohc=Lgrebrz5wCoQ7kNvwGrrZFD&_nc_oc=Adq-fhIdCq1gTvShABbAyW_OhxrIhkHmGbGUauwVvqNUueGF22hOCP-5V58qZ38VO5U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=b7uVGhdfe3D66DkTOnCZsA&_nc_tpa=Q5bMBQJFQxi1kVFesr3JczcN8Yck2k9lvwM2guRQ34V178w7nHkhVjy3gV9FPjo_dpgVAQuek7uu1Wi0Sg&oh=00_AQU-lxd6-PsRtfS0gy6NYbjw_Kqy4nkRBZ7lhdehegqc2Q&oe=6B2222BE",
             "time": "2026-12-01T11:30:44+08:00",
             "via": "facebook"
         },
@@ -1670,7 +1671,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117534331537045"
             },
             "notify": true,
-            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=tIsztDyEQDoQ7kNvwHouTU-&_nc_oc=AdrLpQEQyk6pgqJnW3WSkpii1kmFocGWRMVrGJ1B_cH-lyWofuKP0CHzXD4JZoYmmcA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xwKiqNcn2YueXWtfMZo0EA&_nc_tpa=Q5bMBQJaoNeN9jKbjPAt8BCNQjpddWi-Dgcn-vlz3ez725ejG3LqfO1eyJ6mS8XnXU_Uo4k8LVOiwewYqQ&oh=00_AQWTX4HA2isJb_42XIhjMuintuuT67UQQXLrgG5g1hTysQ&oe=6B220F1E",
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=tIsztDyEQDoQ7kNvwHouTU-&_nc_oc=AdrLpQEQyk6pgqJnW3WSkpii1kmFocGWRMVrGJ1B_cH-lyWofuKP0CHzXD4JZoYmmcA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=b7uVGhdfe3D66DkTOnCZsA&_nc_tpa=Q5bMBQJbxkucXHCToI_2aXUTzdcmfO92tTQH-GPytTR8aAxcJSyZ2dw1nwChnNIbJS9zmueFJi2nWWGxoQ&oh=00_AQV-GWoBzd9SdYgeSNDbGJiOjL7kkiMmUohNixulP2btCg&oe=6B22475E",
             "time": "2026-12-01T10:40:53+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Officials have not confirmed this here."
@@ -1696,7 +1697,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117533353537045"
             },
             "notify": true,
-            "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=LTzUxk1sW0kQ7kNvwFY-Jcy&_nc_oc=AdqWqaTjk8sKzu9QBN_pyjSQon4aTJIz95RS857zPR6umjTolOQ8Z_GAOueT1j4a5bI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xwKiqNcn2YueXWtfMZo0EA&_nc_tpa=Q5bMBQLYuZz6i_ygIMZHzeM64WyeAVbRj6mMIHmY5kNQOqhoh2LiGIKKTOPamyFlWm8Ftzsx2OVwPrv7eg&oh=00_AQVDMln6b4Jx50uMalLzWwopZ0ZtoVK8jInF73iiiVoCWg&oe=6B220E46",
+            "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=LTzUxk1sW0kQ7kNvwFY-Jcy&_nc_oc=AdqWqaTjk8sKzu9QBN_pyjSQon4aTJIz95RS857zPR6umjTolOQ8Z_GAOueT1j4a5bI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=b7uVGhdfe3D66DkTOnCZsA&_nc_tpa=Q5bMBQITUuJtTpwAOJNooJALavEw4Zgue8fHQ2ZGZzPbXBd4FCjYH2S6Uz04b5xs_UPR-JU-yy4XYmxmJg&oh=00_AQU3b4SgxBml3y5QuIp0-08GjDhC9PPXitfYptJiD4zxvg&oe=6B224686",
             "time": "2026-12-01T10:35:59+08:00",
             "via": "facebook",
             "alertNote": "From a news report. Officials have not confirmed this here."
