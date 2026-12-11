@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 144,
+    "max_seq": 145,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,25 @@
         }
     },
     "items": [
+        {
+            "seq": 145,
+            "id": "boholano-students-win-third-place-in-world-robot-olympiad-24cb193c",
+            "title": "Boholano students win third place in World Robot Olympiad",
+            "date": "2026-12-11",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Three young Boholano innovators brought international recognition to the province after placing third in the Future Innovators Senior Category of the World Robot Olympiad (WRO) International Finals 2026 in Puerto Rico.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/11/boholano-students-win-third-place-in-world-robot-olympiad/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
         {
             "seq": 144,
             "id": "bohol-sends-off-90-athletes-for-batang-pinoy-2026-a30b0e34",
