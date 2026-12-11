@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 143,
+    "max_seq": 144,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 144,
+            "id": "bohol-sends-off-90-athletes-for-batang-pinoy-2026-a30b0e34",
+            "title": "BOHOL SENDS OFF 90 ATHLETES FOR BATANG PINOY 2026",
+            "date": "2026-12-11",
+            "category": "sports",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Ninety young Boholano athletes are ready to carry the province’s pride and showcase their talents in 13 sporting events at the 2026 Philippine National Youth Games, or \"Batang Pinoy,\" in Bacolod City from December 12 to 18.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/11/bohol-sends-off-90-athletes-for-batang-pinoy-2026/"
+            },
+            "notify": true
+        },
         {
             "seq": 143,
             "id": "41-sa-mga-pinoy-misamot-kalisod-ang-kahimtang-sa-kinabuhi-sw-8b1666a4",
