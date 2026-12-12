@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 148,
+    "max_seq": 149,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 149,
+            "id": "tagbilaran-becomes-the-philippines-first-gcash-powered-digit-393eea55",
+            "title": "Tagbilaran becomes the Philippines’ first GCash-powered digital ecosystem",
+            "date": "2026-12-12",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Tagbilaran is emerging as the national blueprint for cashless local economies as the Tagbilaran City Government and GCash deepen their partnership to build a fully integrated digital ecosystem. Serving as the pioneer pilot site for…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/12/tagbilaran-becomes-the-philippines-first-gcash-powered-digital-ecosystem/"
+            },
+            "notify": true
+        },
         {
             "seq": 148,
             "id": "escudero-respects-sc-ruling-on-impeachment-voting-threshold--3f286567",
