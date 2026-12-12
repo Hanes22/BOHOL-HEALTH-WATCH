@@ -2089,7 +2089,7 @@
             "date": "2026-11-29",
             "category": "health",
             "trust": "news",
-            "alert": "watch",
+            "alert": "ended",
             "scope": "province",
             "municipalities": [],
             "summary": "BY DAVE SUAN ALBARADO Concerns are being raised over the Bohol provincial government’s handling of a dengue outbreak that has... The post Boholanos voice alarm over dengue response appeared first on Bohol Tribune.",
@@ -2099,7 +2099,7 @@
                 "url": "https://theboholtribune.com/2026/11/29/boholanos-voice-alarm-over-dengue-response/"
             },
             "notify": true,
-            "alertNote": "From a news report. Officials have not confirmed this here."
+            "alertNote": "No update for 14 days."
         },
         {
             "seq": 29,
