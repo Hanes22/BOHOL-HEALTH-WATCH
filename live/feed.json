@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 153,
+    "max_seq": 154,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 154,
+            "id": "bluewater-panglao-beach-resort-where-christmas-sparkles-and--e8bb7690",
+            "title": "Bluewater Panglao Beach Resort – Where Christmas Sparkles and 2027 Begins in Style",
+            "date": "2026-12-13",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Panglao"
+            ],
+            "summary": "This holiday season, there is one place in Bohol where celebration meets serenity, and luxury meets the warmth of home... The post Bluewater Panglao Beach Resort – Where Christmas Sparkles and 2027 Begins in Style appeared first on Bohol…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/bluewater-panglao-beach-resort-where-christmas-sparkles-and-2027-begins-in-style/"
+            },
+            "notify": true
+        },
         {
             "seq": 153,
             "id": "medical-insider-dr-bryan-cepedoza-b905feb1",
