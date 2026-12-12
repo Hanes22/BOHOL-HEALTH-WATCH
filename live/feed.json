@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 149,
+    "max_seq": 150,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,25 @@
         }
     },
     "items": [
+        {
+            "seq": 150,
+            "id": "police-record-24-rape-of-minors-in-last-5-months-d9e751e2",
+            "title": "Police record 24 rape of  minors in last 5 months ",
+            "date": "2026-12-12",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "While rape cases decreased 11 percent in the last five months compared to the same period last year, 24 of the 33 rape cases this year; or roughly 72 percent were committed against minors, 28 of the 33 rape cases happened after school, or…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/12/police-record-24-rape-of-minors-in-last-5-months/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
         {
             "seq": 149,
             "id": "tagbilaran-becomes-the-philippines-first-gcash-powered-digit-393eea55",
