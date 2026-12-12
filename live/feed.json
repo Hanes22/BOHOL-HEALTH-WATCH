@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 162,
+    "max_seq": 163,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 163,
+            "id": "crackdown-on-asf-entry-here-dad668b0",
+            "title": "Crackdown on ASF entry here",
+            "date": "2026-12-13",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY DAVE SUAN ALBARADO The provincial government of Bohol is strengthening its defenses against African swine fever (ASF) by deploying... The post Crackdown on ASF entry here appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/crackdown-on-asf-entry-here/"
+            },
+            "notify": true
+        },
         {
             "seq": 162,
             "id": "mang-inasal-to-open-first-panglao-branch-dec-19-2d1a33fc",
