@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 154,
+    "max_seq": 155,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 155,
+            "id": "business-feature-fe6cb138",
+            "title": "BUSINESS FEATURE",
+            "date": "2026-12-13",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post BUSINESS FEATURE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/business-feature-57/"
+            },
+            "notify": true
+        },
         {
             "seq": 154,
             "id": "bluewater-panglao-beach-resort-where-christmas-sparkles-and--e8bb7690",
