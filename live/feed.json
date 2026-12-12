@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 155,
+    "max_seq": 156,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 156,
+            "id": "local-news-f64519f0",
+            "title": "LOCAL NEWS",
+            "date": "2026-12-13",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "PGBH, PPA sign pact vs. ASF The Provincial Government of Bohol (PGBH) signed an agreement with the Philippine Ports Authority... The post LOCAL NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/local-news-115/"
+            },
+            "notify": true
+        },
         {
             "seq": 155,
             "id": "business-feature-fe6cb138",
