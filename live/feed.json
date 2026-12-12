@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 156,
+    "max_seq": 160,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,80 @@
         }
     },
     "items": [
+        {
+            "seq": 160,
+            "id": "supplemental-feeding-reaches-9-310-tagbilaran-students-b2c3fd8d",
+            "title": "Supplemental feeding reaches 9,310 Tagbilaran students",
+            "date": "2026-12-13",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "BY GLORIA LEODIVICA INES ARANETA An estimated 9,310 students from public elementary schools across Tagbilaran City benefited from the City... The post Supplemental feeding reaches 9,310 Tagbilaran students appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/supplemental-feeding-reaches-9310-tagbilaran-students/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 159,
+            "id": "archbishop-uy-church-photographers-videographers-must-be-car-d9a2a447",
+            "title": "Archbishop Uy:  Church photographers, videographers must be careful and respectful",
+            "date": "2026-12-13",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Designated photographers and videographers are allowed to take documentation during important Church celebrations, but they must perform their duty carefully... The post Archbishop Uy: Church photographers, videographers must be careful…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/archbishop-uy-church-photographers-videographers-must-be-careful-and-respectful/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 158,
+            "id": "baba-tops-senate-list-of-dpwh-budget-cuts-145b6d5b",
+            "title": "Baba tops Senate list of DPWH budget cuts",
+            "date": "2026-12-13",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The public works district served by Bohol 1st District Rep. John Geesnell “Baba” Yap had the biggest share of its... The post Baba tops Senate list of DPWH budget cuts appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/baba-tops-senate-list-of-dpwh-budget-cuts/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 157,
+            "id": "bohol-police-radio-program-returns-to-connect-officers-publi-d8f49135",
+            "title": "Bohol police radio program returns to connect officers, public",
+            "date": "2026-12-13",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "A radio program meant to bring police closer to the public is back on the air after a hiatus, giving... The post Bohol police radio program returns to connect officers, public appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/bohol-police-radio-program-returns-to-connect-officers-public/"
+            },
+            "notify": true
+        },
         {
             "seq": 156,
             "id": "local-news-f64519f0",
