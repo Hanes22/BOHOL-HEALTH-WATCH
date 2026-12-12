@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 152,
+    "max_seq": 153,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 153,
+            "id": "medical-insider-dr-bryan-cepedoza-b905feb1",
+            "title": "Medical Insider – Dr. Bryan Cepedoza",
+            "date": "2026-12-13",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Top pulmonologist raises concerns regarding dengue In a departure from his usual topics, top pulmonologist Dr. Bryan Cepedoza talked about... The post Medical Insider – Dr. Bryan Cepedoza appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/13/medical-insider-dr-bryan-cepedoza-214/"
+            },
+            "notify": true
+        },
         {
             "seq": 152,
             "id": "421-600-worth-of-suspected-shabu-seized-in-ubay-suspect-arre-b5cd6bf9",
