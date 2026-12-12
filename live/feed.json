@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 147,
+    "max_seq": 148,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 148,
+            "id": "escudero-respects-sc-ruling-on-impeachment-voting-threshold--3f286567",
+            "title": "Escudero respects SC ruling on impeachment voting threshold, maintains 16 votes needed for conviction",
+            "date": "2026-12-12",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Sen. Francis Joseph “Chiz” G. Escudero on Saturday said he respected the Supreme Court's decision dismissing petitions questioning the voting threshold adopted by the Senate Impeachment Court, but maintained his position that 16 votes are…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/12/escudero-respects-sc-ruling-on-impeachment-voting-threshold-maintains-16-votes-needed-for-conviction/"
+            },
+            "notify": true
+        },
         {
             "seq": 147,
             "id": "digital-push-seen-to-boost-bohol-commerce-8dd7414c",
