@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 150,
+    "max_seq": 151,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 151,
+            "id": "pob-2-gets-denr-provisional-authority-over-reclaimed-lot-f235eb68",
+            "title": "Pob 2 gets DENR provisional authority over reclaimed lot",
+            "date": "2026-12-12",
+            "category": "environment",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "For about 35 years, Poblacion II barangay officials have been evading the question of the elephant in the room: what to do with the frontline government service facility that apparently sits on an illegally reclaimed lot.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/12/pob-2-gets-denr-provisional-authority-over-reclaimed-lot/"
+            },
+            "notify": true
+        },
         {
             "seq": 150,
             "id": "police-record-24-rape-of-minors-in-last-5-months-d9e751e2",
