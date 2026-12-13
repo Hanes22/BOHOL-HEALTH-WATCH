@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 163,
+    "max_seq": 164,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 164,
+            "id": "shabu-worth-p421-600-seized-from-parcel-in-bohol-3b2f244f",
+            "title": "Shabu worth P421,600 seized from parcel in Bohol",
+            "date": "2026-12-13",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Shabu worth P421,600 seized from parcel in Bohol",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/cebu/shabu-worth-p421600-seized-from-parcel-in-bohol"
+            },
+            "notify": true
+        },
         {
             "seq": 163,
             "id": "crackdown-on-asf-entry-here-dad668b0",
