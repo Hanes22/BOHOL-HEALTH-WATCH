@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 166,
+    "max_seq": 167,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 167,
+            "id": "mechanic-arrested-in-panglao-buy-bust-p57-120-worth-of-shabu-db4a6e2f",
+            "title": "Mechanic arrested in Panglao buy-bust; P57,120 worth of shabu seized",
+            "date": "2026-12-14",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Panglao"
+            ],
+            "summary": "A 32-year-old motorcycle mechanic was arrested in a buy-bust operation in Panglao, Bohol, on Sunday afternoon, Dec. 13, police said.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/14/mechanic-arrested-in-panglao-buy-bust-p57120-worth-of-shabu-seized/"
+            },
+            "notify": true
+        },
         {
             "seq": 166,
             "id": "panglao-recognizes-tourism-pillars-at-3rd-stakeholders-appre-7608f61d",
