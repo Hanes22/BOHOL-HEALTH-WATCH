@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 164,
+    "max_seq": 165,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 165,
+            "id": "foreign-tourists-can-now-access-gcash-to-pay-like-a-local-vi-cff174bf",
+            "title": "Foreign tourists can now access GCash to pay like a local via GTourist",
+            "date": "2026-12-14",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Available directly inside the GCash app, GTourist unlocks effortless QR payments across provincial towns, island destinations, and local shops where international cards are rarely accepted. Visitors can skip the ATM lines, leave cash…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/14/foreign-tourists-can-now-access-gcash-to-pay-like-a-local-via-gtourist/"
+            },
+            "notify": true
+        },
         {
             "seq": 164,
             "id": "shabu-worth-p421-600-seized-from-parcel-in-bohol-3b2f244f",
