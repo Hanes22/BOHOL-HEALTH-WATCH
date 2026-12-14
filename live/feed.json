@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 165,
+    "max_seq": 166,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,27 @@
         }
     },
     "items": [
+        {
+            "seq": 166,
+            "id": "panglao-recognizes-tourism-pillars-at-3rd-stakeholders-appre-7608f61d",
+            "title": "Panglao recognizes tourism pillars at 3rd Stakeholders’ Appreciation Night",
+            "date": "2026-12-14",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Panglao"
+            ],
+            "summary": "Key individuals, organizations, and institutions were recognized for their vital contributions to local tourism during the 3rd Panglao Tourism Stakeholders’ Appreciation Night held on Saturday, December 12.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/14/panglao-recognizes-tourism-pillars-at-3rd-stakeholders-appreciation-night/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
         {
             "seq": 165,
             "id": "foreign-tourists-can-now-access-gcash-to-pay-like-a-local-vi-cff174bf",
