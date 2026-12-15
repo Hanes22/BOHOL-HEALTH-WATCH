@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 167,
+    "max_seq": 168,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 168,
+            "id": "capitol-bishops-explore-areas-of-convergence-for-bohol-c1a55920",
+            "title": "CAPITOL, BISHOPS EXPLORE AREAS OF CONVERGENCE FOR BOHOL",
+            "date": "2026-12-15",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The provincial government of Bohol (PGBh) and the Catholic Church are seeking closer cooperation in addressing provincial concerns and advancing programs that promote the common good of Boholanos.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/15/capitol-bishops-explore-areas-of-convergence-for-bohol/"
+            },
+            "notify": true
+        },
         {
             "seq": 167,
             "id": "mechanic-arrested-in-panglao-buy-bust-p57-120-worth-of-shabu-db4a6e2f",
