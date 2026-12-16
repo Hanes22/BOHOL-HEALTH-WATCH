@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 168,
+    "max_seq": 169,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 169,
+            "id": "balai-cacao-chocolates-labing-himalitan-sa-otop-bazaar-26-b1b2476f",
+            "title": "Balai Cacao chocolates labing himalitan sa OTOP Bazaar ‘26",
+            "date": "2026-12-16",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Gihakot sa Balai Cacao Enterprises sa Manga District sa Tagbilaran City ang labing dako nga halin sa bag-o lamang nga gitapos nga One-Town One-Product (OTOP) Holiday Bazaarnga gitanyag sa Department of Trade and Industry (DTI) ug Alturas…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/16/balai-cacao-chocolates-labing-himalitan-sa-otop-bazaar-26/"
+            },
+            "notify": true
+        },
         {
             "seq": 168,
             "id": "capitol-bishops-explore-areas-of-convergence-for-bohol-c1a55920",
