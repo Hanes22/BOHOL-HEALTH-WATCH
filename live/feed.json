@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 169,
+    "max_seq": 170,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 170,
+            "id": "bohol-gigahinan-og-24-2m-alang-sa-cloud-seeding-ug-tanom-bat-9e5942f3",
+            "title": "Bohol gigahinan og ₱24.2M alang sa cloud seeding ug tanom batok huwaw",
+            "date": "2026-12-16",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By PIA-Bohol | 10:30 PM December 16, 2026 TAGBILARAN CITY, Bohol —Gi-andam na sa Kagamhanang Probinsyal sa Bohol ang ₱24.2 milyon nga kombinasyon sa kasamtangan ug umaabot nga pondo alang sacloud seeding operations, dungan sa pagpanghatag…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/16/bohol-gigahinan-og-%e2%82%b124-2m-alang-sa-cloud-seeding-ug-tanom-batok-huwaw/"
+            },
+            "notify": true
+        },
         {
             "seq": 169,
             "id": "balai-cacao-chocolates-labing-himalitan-sa-otop-bazaar-26-b1b2476f",
