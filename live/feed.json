@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 171,
+    "max_seq": 172,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 172,
+            "id": "senate-convicts-vp-sara-duterte-in-impeachment-trial-0ad55604",
+            "title": "Senate convicts VP Sara Duterte in impeachment trial",
+            "date": "2026-12-17",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Vice President Sara Duterte was found guilty by at least 14 senator-judges on Thursday, Dec. 17, of violating the Constitution and betraying public trust over allegations of unexplained wealth, reaching the threshold required for…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/17/senate-convicts-vp-sara-duterte-in-impeachment-trial/"
+            },
+            "notify": true
+        },
         {
             "seq": 171,
             "id": "bohol-team-relocates-135-sea-turtle-eggs-in-lila-due-to-high-d9cb11f7",
