@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 170,
+    "max_seq": 171,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 171,
+            "id": "bohol-team-relocates-135-sea-turtle-eggs-in-lila-due-to-high-d9cb11f7",
+            "title": "Bohol team relocates 135 sea turtle eggs in Lila due to high tide risk",
+            "date": "2026-12-17",
+            "category": "weather",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Lila"
+            ],
+            "summary": "Authorities relocated 135 sea turtle eggs from a beach in Barangay Lomanoy, Lila, to a higher nesting site on Wednesday, Dec. 16, to protect them from possible flooding caused by high tides.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/17/bohol-team-relocates-135-sea-turtle-eggs-in-lila-due-to-high-tide-risk/"
+            },
+            "notify": true
+        },
         {
             "seq": 170,
             "id": "bohol-gigahinan-og-24-2m-alang-sa-cloud-seeding-ug-tanom-bat-9e5942f3",
