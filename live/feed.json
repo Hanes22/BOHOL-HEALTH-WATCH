@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 177,
+    "max_seq": 179,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,47 @@
         }
     },
     "items": [
+        {
+            "seq": 179,
+            "id": "gentallan-villacite-magsangka-sa-tagbilaran-city-917dc46e",
+            "title": "Gentallan, Villacite magsangka sa Tagbilaran City",
+            "date": "2026-12-18",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Gentallan, Villacite magsangka sa Tagbilaran City",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/superbalita-cebu/gentallan-villacite-magsangka-sa-tagbilaran-city"
+            },
+            "notify": true
+        },
+        {
+            "seq": 178,
+            "id": "gentallan-seeks-9th-straight-win-in-tagbilaran-008d23cf",
+            "title": "Gentallan seeks 9th straight win in Tagbilaran",
+            "date": "2026-12-18",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Gentallan seeks 9th straight win in Tagbilaran",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/cebu/gentallan-seeks-9th-straight-win-in-tagbilaran"
+            },
+            "notify": true,
+            "tone": "good"
+        },
         {
             "seq": 177,
             "id": "bohol-to-host-central-visayas-first-dairy-nucleus-farm-e722d518",
