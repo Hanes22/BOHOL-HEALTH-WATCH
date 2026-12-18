@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 175,
+    "max_seq": 176,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 176,
+            "id": "bohol-inflation-eases-to-8-5-in-november-0ae34345",
+            "title": "Bohol inflation eases to 8.5% in November",
+            "date": "2026-12-18",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Inflation in Bohol slowed slightly to 8.5 percent in November 2026 from 8.7 percent in October, mainly due to slower increases in transport and food prices, the Philippine Statistics Authority (PSA) reported.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/18/bohol-inflation-eases-to-8-5-in-november/"
+            },
+            "notify": true
+        },
         {
             "seq": 175,
             "id": "bohol-extends-nearly-300-million-in-financial-aid-to-baranga-07c4f3c2",
