@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 176,
+    "max_seq": 177,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 177,
+            "id": "bohol-to-host-central-visayas-first-dairy-nucleus-farm-e722d518",
+            "title": "Bohol to host Central Visayas’ first dairy nucleus farm",
+            "date": "2026-12-18",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Ubay"
+            ],
+            "summary": "Bohol will host the first National Dairy Authority (NDA) nucleus farm in Central Visayas, with the facility set to open in Ubay town in January 2027, in a move to boost local dairy production.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/18/bohol-to-host-central-visayas-first-dairy-nucleus-farm/"
+            },
+            "notify": true
+        },
         {
             "seq": 176,
             "id": "bohol-inflation-eases-to-8-5-in-november-0ae34345",
