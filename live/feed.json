@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 180,
+    "max_seq": 181,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 181,
+            "id": "all-cebu-bohol-towns-now-have-philhealth-yakap-clinics-a21d6393",
+            "title": "All Cebu, Bohol towns now have Philhealth Yakap clinics",
+            "date": "2026-12-19",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "All Cebu, Bohol towns now have Philhealth Yakap clinics",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/cebu/all-cebu-bohol-towns-now-have-philhealth-yakap-clinics"
+            },
+            "notify": true
+        },
         {
             "seq": 180,
             "id": "calape-shoulders-expenses-of-four-athletes-in-batang-pinoy-2-820c8654",
