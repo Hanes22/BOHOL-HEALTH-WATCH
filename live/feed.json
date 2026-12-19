@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 181,
+    "max_seq": 186,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,107 @@
         }
     },
     "items": [
+        {
+            "seq": 186,
+            "id": "town-news-sikatuna-114de39e",
+            "title": "TOWN NEWS-SIKATUNA",
+            "date": "2026-12-20",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Sikatuna"
+            ],
+            "summary": "Sikatuna Mayor Justiniana Ellorimo (inset, upper left corner) led the conduct of the RHU Capacity Building and Mental Health Activity... The post TOWN NEWS-SIKATUNA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-sikatuna-198/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 185,
+            "id": "town-news-san-miguel-8d60481a",
+            "title": "TOWN NEWS-SAN MIGUEL",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "San Miguel"
+            ],
+            "summary": "San Miguel Mayor Ian Gil Mendez (center), Dec. 10, 2026. The Local Government Unit (LGU) of San Miguel, Bohol, received... The post TOWN NEWS-SAN MIGUEL appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-san-miguel-202/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 184,
+            "id": "town-news-maribojoc-282a5d41",
+            "title": "TOWN NEWS-MARIBOJOC",
+            "date": "2026-12-20",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Maribojoc"
+            ],
+            "summary": "Maribojoc Mayor Jonathan Rojas (standing, in front of the audience) led the Continuous Strengthening of Capacities for Barangay Anti-Drug Abuse... The post TOWN NEWS-MARIBOJOC appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-maribojoc-150/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 183,
+            "id": "town-news-loon-41a58a3a",
+            "title": "TOWN NEWS-LOON",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Loon"
+            ],
+            "summary": "On December 9, 2026, the Municipality of Loon, headed by Mayor Cesar Tomas M. Lopez (backrow, center), marked a milestone... The post TOWN NEWS-LOON appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-loon-238/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 182,
+            "id": "town-news-lila-e68efdb1",
+            "title": "TOWN NEWS-LILA",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Lila"
+            ],
+            "summary": "The Local Government Unit (LGU) of Lila headed by Mayor Arturo A. Piollo II (2nd from right), Dec. 15, 2026,... The post TOWN NEWS-LILA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-lila-185/"
+            },
+            "notify": true
+        },
         {
             "seq": 181,
             "id": "all-cebu-bohol-towns-now-have-philhealth-yakap-clinics-a21d6393",
