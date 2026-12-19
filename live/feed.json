@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 179,
+    "max_seq": 180,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 180,
+            "id": "calape-shoulders-expenses-of-four-athletes-in-batang-pinoy-2-820c8654",
+            "title": "Calape shoulders expenses of four athletes in Batang Pinoy 2026",
+            "date": "2026-12-19",
+            "category": "sports",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Calape"
+            ],
+            "summary": "The Municipality of Calape shouldered the expenses of four young athletes who competed in the 2026 Batang Pinoy National Championships after they were not included in the provincial delegation’s budget allocation, according to a social…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/19/calape-shoulders-expenses-of-four-athletes-in-batang-pinoy-2026/"
+            },
+            "notify": true
+        },
         {
             "seq": 179,
             "id": "gentallan-villacite-magsangka-sa-tagbilaran-city-917dc46e",
