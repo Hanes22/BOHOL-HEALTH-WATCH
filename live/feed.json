@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 186,
+    "max_seq": 193,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,144 @@
         }
     },
     "items": [
+        {
+            "seq": 193,
+            "id": "town-news-cortes-e3fe10ab",
+            "title": "TOWN NEWS-CORTES",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Sangguniang Kabataan of Barangay Loreto held the Basic Life Support (BLS) Training and Seminar on December 5–6, 2026, at... The post TOWN NEWS-CORTES appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-cortes-47/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 192,
+            "id": "town-news-catigbian-4a101ae6",
+            "title": "TOWN NEWS-CATIGBIAN",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Catigbian"
+            ],
+            "summary": "Catigbian Mayor Benjie Oliva (standing) presided over the Municipal Development Council (MDC) meeting on Dec. 16, 2026, for the Supplemental... The post TOWN NEWS-CATIGBIAN appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-catigbian-105/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 191,
+            "id": "town-news-calape-53d90c92",
+            "title": "TOWN NEWS-CALAPE",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Calape"
+            ],
+            "summary": "Calape received the BANSIWAG Awards for LGUs – Perlas sa Kalantip on Dec. 2, 2026, conferred by the Department of... The post TOWN NEWS-CALAPE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-calape-73/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 190,
+            "id": "town-news-buenavista-7820ccc8",
+            "title": "TOWN NEWS-BUENAVISTA",
+            "date": "2026-12-20",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Buenavista"
+            ],
+            "summary": "Congratulations to Buenavista Community College (BCC) on its triple victory at the 19th ALCUCOA National Conference: ALCUCOA Good Standing Recognition;... The post TOWN NEWS-BUENAVISTA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-buenavista-281/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 189,
+            "id": "town-news-batuan-69f19ef7",
+            "title": "TOWN NEWS-BATUAN",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Batuan"
+            ],
+            "summary": "Led by Vice Mayor Dodo Jumawid (5th from left), the Sangguniang Bayan of Batuan convened on Monday, Dec. 14, 2026 for... The post TOWN NEWS-BATUAN appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-batuan-155/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 188,
+            "id": "town-news-balilihan-84848b32",
+            "title": "TOWN NEWS-BALILIHAN",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Balilihan"
+            ],
+            "summary": "Balilihan Mayor Trisha Chatto (2nd from left), Dec. 12, 2026, is halfway through the Jesse M. Robredo Foundation Young Leaders... The post TOWN NEWS-BALILIHAN appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-balilihan-279/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 187,
+            "id": "town-news-baclayon-48459abe",
+            "title": "TOWN NEWS-BACLAYON",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Baclayon"
+            ],
+            "summary": "The Baclayon LGU Night 2026 was held last November 29 at the Baluarte Covered Court. The evening honored people and... The post TOWN NEWS-BACLAYON appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-baclayon-228/"
+            },
+            "notify": true
+        },
         {
             "seq": 186,
             "id": "town-news-sikatuna-114de39e",
