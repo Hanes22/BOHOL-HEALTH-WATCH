@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 218,
+    "max_seq": 222,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,85 @@
         }
     },
     "items": [
+        {
+            "seq": 222,
+            "id": "sp-tagbilaran-approves-1-63-billion-budget-for-2027-bfa5643b",
+            "title": "SP Tagbilaran approves ₱1.63-billion budget for 2027",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "BY GLORIA LEODIVICA INES ARANETA The 16th Sangguniang Panlungsod, in a joint session with the Tagbilaran City People’s Council (TCPC),... The post SP Tagbilaran approves ₱1.63-billion budget for 2027 appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/sp-tagbilaran-approves-%e2%82%b11-63-billion-budget-for-2027/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 221,
+            "id": "balilihan-opens-new-super-health-center-8d47c9cc",
+            "title": "Balilihan opens new Super Health Center",
+            "date": "2026-12-20",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Balilihan"
+            ],
+            "summary": "The town of Balilihan inaugurated its Primary Care Facility, also known as a Super Health Center, on Wednesday in a... The post Balilihan opens new Super Health Center appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/balilihan-opens-new-super-health-center/"
+            },
+            "notify": true,
+            "tone": "good"
+        },
+        {
+            "seq": 220,
+            "id": "tirol-stages-comeback-closes-2026-swimming-campaign-on-a-hig-60a91435",
+            "title": "Tirol Stages Comeback, Closes 2026 Swimming Campaign on a High Note",
+            "date": "2026-12-20",
+            "category": "sports",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "In a remarkable display of resilience, determination, and athletic prowess, Ateneo de Manila University’s decorated swimmer Victoriano Martin A. Tirol... The post Tirol Stages Comeback, Closes 2026 Swimming Campaign on a High Note appeared…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/tirol-stages-comeback-closes-2026-swimming-campaign-on-a-high-note/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 219,
+            "id": "mayor-che-seeks-gov-aris-blessing-for-congress-bid-13c3ac8c",
+            "title": "Mayor Che seeks Gov Aris’blessing for Congress bid",
+            "date": "2026-12-20",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Carmen"
+            ],
+            "summary": "Carmen Mayor Conchita “Che” Toribio de los Reyes has sought the political blessing of Gov. Aris Aumentado as she prepares... The post Mayor Che seeks Gov Aris’blessing for Congress bid appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/mayor-che-seeks-gov-arisblessing-for-congress-bid/"
+            },
+            "notify": true
+        },
         {
             "seq": 218,
             "id": "msgr-saco-named-vicar-general-of-tagbilaran-diocese-b6bd4a4c",
@@ -3881,52 +3960,6 @@
                 "url": "https://boholislandnews.com/2026/11/04/ecowaste-coalition-praises-fda-warning-on-mercury-contaminated-skin-lighteners/"
             },
             "notify": false
-        },
-        {
-            "seq": 4,
-            "id": "tanocal-mission",
-            "title": "Free medical mission planned for Tagbilaran in February 2027",
-            "date": "2026-11-01",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Tagbilaran City"
-            ],
-            "summary": "The Tagbilaran Association of Northern California plans a mission with US-based doctors and expects about 1,500 patients.",
-            "facts": [
-                "It will include dental care and free medicine, reading eyeglasses, and canes for seniors.",
-                "The venue is not final. Immaculate Heart of Mary Seminary in Taloto and Gallares Hospital are under consideration."
-            ],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/01/local-news-109/"
-            },
-            "notify": false,
-            "tone": "good"
-        },
-        {
-            "seq": 5,
-            "id": "code-white-kalagkalag",
-            "title": "Code White for health facilities over Kalagkalag has ended",
-            "date": "2026-10-28",
-            "category": "health",
-            "trust": "official",
-            "alert": "ended",
-            "scope": "region",
-            "municipalities": [],
-            "summary": "DOH-7 put Central Visayas health facilities on Code White for All Saints' and All Souls' Day. The Bohol Provincial Health Office said it would deploy personnel to strategic areas.",
-            "facts": [
-                "Government emergency rooms were told to stay ready for a possible patient surge.",
-                "DOH-7 advised avoiding unsafe water and questionable roadside food because of diarrhea risk."
-            ],
-            "source": {
-                "name": "SunStar Cebu",
-                "url": "https://www.sunstar.com.ph/cebu/doh-7-readies-medical-teams"
-            },
-            "notify": false,
-            "alertNote": "Ran 31 October to 3 November 2026."
         }
     ]
 }
