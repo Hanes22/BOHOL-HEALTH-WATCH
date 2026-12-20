@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 202,
+    "max_seq": 205,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,60 @@
         }
     },
     "items": [
+        {
+            "seq": 205,
+            "id": "the-young-mind-c4e9cf3b",
+            "title": "THE YOUNG MIND",
+            "date": "2026-12-20",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The grace of waiting By Fr. Roy Cimagala Chaplain Center for Industrial Technology and Enterprise (CITE) Talamban, Cebu City Email:... The post THE YOUNG MIND appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/the-young-mind-336/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 204,
+            "id": "amicus-curiae-c9eddd50",
+            "title": "AMICUS CURIAE",
+            "date": "2026-12-20",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Kuwentong Peyups Atty, Dennis Gorecho UP as bastion of activist music The University of the Philippines (UP) has long served... The post AMICUS CURIAE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/amicus-curiae-270/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 203,
+            "id": "stare-decisis-a237a282",
+            "title": "STARE DECISIS",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY ATTY. JULIUS GREGORY B. DELGADO Is There Such a Thing as a “Mistrial”? On Thursday, December 17, 2026, the... The post STARE DECISIS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/stare-decisis-329/"
+            },
+            "notify": true
+        },
         {
             "seq": 202,
             "id": "medical-insider-dr-zandro-plateros-f4d06cd1",
