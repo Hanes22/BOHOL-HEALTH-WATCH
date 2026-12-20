@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 210,
+    "max_seq": 211,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 211,
+            "id": "editorial-de1a4cf2",
+            "title": "EDITORIAL",
+            "date": "2026-12-20",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "CARTOON BY: AARON PAUL C. CARIL EDITORIAL No one is untouchable? On December 17, the Senate, sitting as an impeachment... The post EDITORIAL appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/editorial-339/"
+            },
+            "notify": true
+        },
         {
             "seq": 210,
             "id": "people-s-tribune-32fe7674",
