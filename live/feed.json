@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 211,
+    "max_seq": 213,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,42 @@
         }
     },
     "items": [
+        {
+            "seq": 213,
+            "id": "vox-populi-45ac696b",
+            "title": "VOX POPULI ",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By: Ardy Araneta Batoy This edition of VOX POPULI is featuring the netizens’ reactions, responses and comments to a question posted... The post VOX POPULI appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/vox-populi-340/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 212,
+            "id": "vienna-dispatch-39fb6754",
+            "title": "VIENNA DISPATCH",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By: Gilbert Pilayre Elusive Peace The dream of a just society in the Philippines remains a dream. With the CPP-NPA... The post VIENNA DISPATCH appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/vienna-dispatch-39/"
+            },
+            "notify": true
+        },
         {
             "seq": 211,
             "id": "editorial-de1a4cf2",
