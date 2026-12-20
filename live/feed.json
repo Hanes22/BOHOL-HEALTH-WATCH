@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 215,
+    "max_seq": 217,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,42 @@
         }
     },
     "items": [
+        {
+            "seq": 217,
+            "id": "three-brothers-three-crafts-present-one-legacy-bound-by-bloo-8caaac26",
+            "title": "Three Brothers, Three Crafts Present One Legacy Bound by Blood and Defined by Skill (Conclusion of a Three – Part Series) ",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "(Editor’s Note: Every family has a story, but few have one told in three different crafts. We are starting in... The post Three Brothers, Three Crafts Present One Legacy Bound by Blood and Defined by Skill (Conclusion of a Three – Part…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/three-brothers-three-crafts-present-one-legacy-bound-by-blood-and-defined-by-skill-conclusion-of-a-three-part-series/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 216,
+            "id": "ub-news-59bde985",
+            "title": "UB NEWS",
+            "date": "2026-12-20",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "University of Bohol Participates in the 69th PAASCU Annual General Assembly Reaffirming its commitment to academic excellence, inclusive education, and... The post UB NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/ub-news-32/"
+            },
+            "notify": true
+        },
         {
             "seq": 215,
             "id": "cultural-heritage-8df9339a",
