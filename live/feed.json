@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 197,
+    "max_seq": 200,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,60 @@
         }
     },
     "items": [
+        {
+            "seq": 200,
+            "id": "medical-insider-dr-ria-p-maslog-cac9469d",
+            "title": "Medical Insider – Dr. Ria P. Maslog",
+            "date": "2026-12-20",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Dengue Fever For the past 3 months, our dengue cases in Bohol have been rising . And to think that... The post Medical Insider – Dr. Ria P. Maslog appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/medical-insider-dr-ria-p-maslog-333/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 199,
+            "id": "medical-insider-dr-rhodora-t-entero-4b5c68be",
+            "title": "Medical Insider – Dr. Rhodora T. Entero",
+            "date": "2026-12-20",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Flying After Dental Surgery: How Soon Is It Safe to Travel Home? (Part 1) A wedding date on the calendar.... The post Medical Insider – Dr. Rhodora T. Entero appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/medical-insider-dr-rhodora-t-entero-329/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 198,
+            "id": "medical-insider-dr-cora-e-lim-325775e2",
+            "title": "Medical Insider – Dr. Cora E. Lim",
+            "date": "2026-12-20",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Tumor Necrosis Factor Receptor Associated Periodic Syndrome (TRAPS) (Juvenile) Tumor necrosis factor receptor-associated periodic syndrome (TRAPS) is a rare, genetic... The post Medical Insider – Dr. Cora E. Lim appeared first on Bohol…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/medical-insider-dr-cora-e-lim-332/"
+            },
+            "notify": true
+        },
         {
             "seq": 197,
             "id": "town-news-antequera-bdd24b52",
