@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 217,
+    "max_seq": 218,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 218,
+            "id": "msgr-saco-named-vicar-general-of-tagbilaran-diocese-b6bd4a4c",
+            "title": "Msgr. Saco named vicar general of Tagbilaran Diocese",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Msgr. Gerardo “Jingboy” Saco Jr. has been named vicar general of the Roman Catholic Diocese of Tagbilaran, selected by Bishop... The post Msgr. Saco named vicar general of Tagbilaran Diocese appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/msgr-saco-named-vicar-general-of-tagbilaran-diocese/"
+            },
+            "notify": true
+        },
         {
             "seq": 217,
             "id": "three-brothers-three-crafts-present-one-legacy-bound-by-bloo-8caaac26",
