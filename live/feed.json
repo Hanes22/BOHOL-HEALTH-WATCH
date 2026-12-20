@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 208,
+    "max_seq": 210,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,42 @@
         }
     },
     "items": [
+        {
+            "seq": 210,
+            "id": "people-s-tribune-32fe7674",
+            "title": "PEOPLE’S TRIBUNE",
+            "date": "2026-12-20",
+            "category": "agriculture",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY:CONG ART YAP The first 24: solar installers ready for tomorrow Arthur C. Yap — Secretary of Agriculture (2004–2005, 2006–2010)... The post PEOPLE’S TRIBUNE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/peoples-tribune-10/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 209,
+            "id": "rule-of-law-bbd8fced",
+            "title": "RULE OF LAW",
+            "date": "2026-12-20",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By: Atty. Gregorio B. Austral, CPA Free College, Expanded Republic Act No. 12325, approved on September 4, 2026, amends the... The post RULE OF LAW appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/rule-of-law-343/"
+            },
+            "notify": true
+        },
         {
             "seq": 208,
             "id": "pagtukib-241a2863",
