@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 193,
+    "max_seq": 197,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,82 @@
         }
     },
     "items": [
+        {
+            "seq": 197,
+            "id": "town-news-antequera-bdd24b52",
+            "title": "TOWN NEWS-ANTEQUERA",
+            "date": "2026-12-20",
+            "category": "sports",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Antequera"
+            ],
+            "summary": "Slots are still available for the Antequera Exclusive Pickleball Tournament 2026. Interested players may look for Ma’am Diovil at the... The post TOWN NEWS-ANTEQUERA appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-antequera-183/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 196,
+            "id": "town-news-alburquerque-fe4f600a",
+            "title": "TOWN NEWS-ALBURQUERQUE",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "On Dec. 10, 2026, the Local Government Unit of Albuquerque, under Hon. Don Ritchie Plaza Buates (standing, right, infront of... The post TOWN NEWS-ALBURQUERQUE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/town-news-alburquerque-43/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 195,
+            "id": "bisaya-news-eb23eb8c",
+            "title": "BISAYA NEWS",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Bohol Light mipasidungog sa mga Barangay Leaders ug Media Partners Sinulat ni Sheryl B. Paga Nagpadangat ang Bohol Light ug... The post BISAYA NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/bisaya-news-184/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 194,
+            "id": "city-news-5c58676a",
+            "title": "CITY NEWS",
+            "date": "2026-12-20",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "Free wheelchairs bring mobility, relief The City Government of Tagbilaran continues to assist residents with mobility difficulties through its free... The post CITY NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/city-news-295/"
+            },
+            "notify": true
+        },
         {
             "seq": 193,
             "id": "town-news-cortes-e3fe10ab",
