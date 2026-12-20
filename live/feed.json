@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 214,
+    "max_seq": 215,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 215,
+            "id": "cultural-heritage-8df9339a",
+            "title": "CULTURAL HERITAGE",
+            "date": "2026-12-20",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By: Telly Gonzaga-Ocampo Lasting Friendships from the Old St. Joseph College Some friendships do not fade with time. They deepen,... The post CULTURAL HERITAGE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/cultural-heritage-326/"
+            },
+            "notify": true
+        },
         {
             "seq": 214,
             "id": "first-dragon-boat-panglao-circumnavigation-3c6a2df2",
