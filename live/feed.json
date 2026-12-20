@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 205,
+    "max_seq": 208,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,60 @@
         }
     },
     "items": [
+        {
+            "seq": 208,
+            "id": "pagtukib-241a2863",
+            "title": "PAGTUKIB",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Ni: Jes B. Tirol Panglot Nga Dakô 20, 2026 Ang 12 Ka Mga Adlaw sa Surapô (Christmas) Pasiuna Ang pulong... The post PAGTUKIB appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/pagtukib-333/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 207,
+            "id": "kfc-kabataan-for-change-a-generation-impact-b3ac6574",
+            "title": "KFC (Kabataan for Change): A Generation Impact",
+            "date": "2026-12-20",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "SARA DUTERTE CONVICTED BY IVY BETALMOS The Philippine Senate, sitting as an impeachment court, convicted Vice President Sara Duterte on... The post KFC (Kabataan for Change): A Generation Impact appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/kfc-kabataan-for-change-a-generation-impact-69/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 206,
+            "id": "kasikas-sa-bohol-8f0dd627",
+            "title": "KASIKAS SA BOHOL",
+            "date": "2026-12-20",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "NI ELEAZAR ACAMPADO Human sa Pasko, Aduna Pa Bay Mahibilin? “BULAHAN kita, Sano, kay bisan gikusokuso sa daghang problema ang... The post KASIKAS SA BOHOL appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/20/kasikas-sa-bohol-110/"
+            },
+            "notify": true
+        },
         {
             "seq": 205,
             "id": "the-young-mind-c4e9cf3b",
