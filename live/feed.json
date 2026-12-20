@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 223,
+    "max_seq": 224,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 224,
+            "id": "1-dead-3-hurt-as-ambulance-crashes-into-tricycle-in-tagbilar-66362da8",
+            "title": "1 dead, 3 hurt as ambulance crashes into tricycle in Tagbilaran",
+            "date": "2026-12-20",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "One person was killed and three others were critically injured after an ambulance collided with a tricycle at an intersection in Barangay Poblacion 3, Tagbilaran City, on Sunday afternoon, Dec. 20.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/20/1-dead-3-hurt-as-ambulance-crashes-into-tricycle-in-tagbilaran/"
+            },
+            "notify": true
+        },
         {
             "seq": 223,
             "id": "murang-kuryente-tesda-produce-1st-solar-installers-45afbbae",
@@ -3931,30 +3951,6 @@
             },
             "notify": false,
             "alertNote": "No update for 30 days."
-        },
-        {
-            "seq": 1,
-            "id": "snakebite-inabanga",
-            "title": "Child dies after suspected snakebite in Inabanga",
-            "date": "2026-11-05",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Inabanga"
-            ],
-            "summary": "A 7-year-old girl reportedly died after a suspected cobra bite in Barangay Ubojan on the evening of 4 November.",
-            "facts": [
-                "The bite reportedly happened shortly after 6 p.m. near her grandmother's house.",
-                "She was taken to Clarin Community Hospital and declared dead on arrival.",
-                "Details come from initial information. The report does not name an official source."
-            ],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/05/7-year-old-girl-dies-after-suspected-snakebite-in-inabanga/"
-            },
-            "notify": false
         }
     ]
 }
