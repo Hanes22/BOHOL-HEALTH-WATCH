@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 224,
+    "max_seq": 225,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 225,
+            "id": "duha-ka-hvi-sa-dauis-bohol-sikop-sa-buy-bust-5f17a2c5",
+            "title": "Duha ka HVI sa Dauis, Bohol, sikop sa buy-bust",
+            "date": "2026-12-21",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Dauis"
+            ],
+            "summary": "Duha ka HVI sa Dauis, Bohol, sikop sa buy-bust",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/superbalita-cebu/duha-ka-hvi-sa-dauis-bohol-sikop-sa-buy-bust"
+            },
+            "notify": true
+        },
         {
             "seq": 224,
             "id": "1-dead-3-hurt-as-ambulance-crashes-into-tricycle-in-tagbilar-66362da8",
@@ -3928,29 +3948,6 @@
             },
             "notify": true,
             "tone": "good"
-        },
-        {
-            "seq": 2,
-            "id": "flu-surge-oct",
-            "title": "Flu-like illness up 31% nationwide, with Central Visayas among the sharpest rises",
-            "date": "2026-11-05",
-            "category": "health",
-            "trust": "official",
-            "alert": "ended",
-            "scope": "region",
-            "municipalities": [],
-            "summary": "DOH counted 15,042 influenza-like illness cases nationwide from 1 to 14 October, up from 11,517 in the previous two weeks.",
-            "facts": [
-                "Central Visayas is one of three regions with the highest percentage increases.",
-                "Dengue nationwide: 23,842 cases from 1 to 14 October, up 6% from the previous two weeks.",
-                "Leptospirosis nationwide: 554 cases from 1 to 14 October, down 54% from the previous two weeks."
-            ],
-            "source": {
-                "name": "Daily Tribune, citing DOH",
-                "url": "https://tribune.net.ph/2026/11/04/doh-logs-31-flu-like-illnesses-surge"
-            },
-            "notify": false,
-            "alertNote": "No update for 30 days."
         }
     ]
 }
