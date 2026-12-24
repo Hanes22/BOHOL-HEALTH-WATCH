@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 226,
+    "max_seq": 227,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 227,
+            "id": "bohol-partially-resumes-tarsier-117-operations-after-ambulan-ba86945a",
+            "title": "Bohol partially resumes TaRSIER 117 operations after ambulance inspections",
+            "date": "2026-12-24",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Bohol Gov. Erico Aristotle Aumentado has partially lifted the temporary suspension of the provincial government’s emergency response service, TaRSIER 117, after several ambulances passed roadworthiness inspections.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/24/bohol-partially-resumes-tarsier-117-operations-after-ambulance-inspections/"
+            },
+            "notify": true
+        },
         {
             "seq": 226,
             "id": "chinese-national-arrested-in-dauis-for-overstaying-unauthori-ea177588",
@@ -3927,26 +3945,6 @@
             "notify": false,
             "time": "2026-11-09T12:33:43+08:00",
             "via": "facebook"
-        },
-        {
-            "seq": 17,
-            "id": "town-news-maribojoc-559781b3",
-            "title": "TOWN NEWS-MARIBOJOC",
-            "date": "2026-11-08",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Maribojoc"
-            ],
-            "summary": "This Monday morning, November 9, the Maribojoc Animal Bite Treatment Center will open to bring anti-rabies services closer to residents... The post TOWN NEWS-MARIBOJOC appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/08/town-news-maribojoc-144/"
-            },
-            "notify": true
         }
     ]
 }
