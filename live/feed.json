@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 228,
+    "max_seq": 229,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 229,
+            "id": "bohol-releases-58-83m-aid-to-16-lgus-for-community-projects-574d0f49",
+            "title": "Bohol releases ₱58.83M aid to 16 LGUs for community projects",
+            "date": "2026-12-24",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The provincial government of Bohol has extended ₱58.83 million in financial assistance to 16 local government units (LGUs) from early December to December 22, 2026, to support priority infrastructure projects and essential community…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/24/bohol-releases-%e2%82%b158-83m-aid-to-16-lgus-for-community-projects/"
+            },
+            "notify": true
+        },
         {
             "seq": 228,
             "id": "green-groups-share-ten-practical-tips-to-reduce-plastic-wast-1ec31037",
@@ -3922,26 +3940,6 @@
             },
             "notify": false,
             "time": "2026-11-11T13:21:51+08:00",
-            "via": "facebook"
-        },
-        {
-            "seq": 19,
-            "id": "adadcccccccccc-sd-health-369abbed",
-            "title": "adadcccccccccc sd health",
-            "date": "2026-11-11",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "national",
-            "municipalities": [],
-            "summary": "adadcccccccccc sd health",
-            "facts": [],
-            "source": {
-                "name": "BOHOL news",
-                "url": "https://www.facebook.com/122108275887537045/posts/122108284569537045"
-            },
-            "notify": false,
-            "time": "2026-11-11T13:32:13+08:00",
             "via": "facebook"
         }
     ]
