@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 227,
+    "max_seq": 228,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 228,
+            "id": "green-groups-share-ten-practical-tips-to-reduce-plastic-wast-1ec31037",
+            "title": "Green groups share ten practical tips to reduce plastic waste this holiday season",
+            "date": "2026-12-24",
+            "category": "environment",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Amid the holiday frenzy, organizations from the Plastic Free Pilipinas (PFP) project of the EcoWaste Coalition urged the public to reduce their plastic waste during the festive Christmas and New Year celebrations.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/24/green-groups-share-ten-practical-tips-to-reduce-plastic-waste-this-holiday-season/"
+            },
+            "notify": true
+        },
         {
             "seq": 227,
             "id": "bohol-partially-resumes-tarsier-117-operations-after-ambulan-ba86945a",
@@ -3924,26 +3942,6 @@
             },
             "notify": false,
             "time": "2026-11-11T13:32:13+08:00",
-            "via": "facebook"
-        },
-        {
-            "seq": 18,
-            "id": "testing-post-4d5e550d",
-            "title": "testing post",
-            "date": "2026-11-09",
-            "category": "other",
-            "trust": "news",
-            "alert": null,
-            "scope": "national",
-            "municipalities": [],
-            "summary": "testing post",
-            "facts": [],
-            "source": {
-                "name": "BOHOL news",
-                "url": "https://www.facebook.com/122108275887537045/posts/122106063747537045"
-            },
-            "notify": false,
-            "time": "2026-11-09T12:33:43+08:00",
             "via": "facebook"
         }
     ]
