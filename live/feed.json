@@ -7,7 +7,8 @@
                 "status": "ok",
                 "posts_checked": 18,
                 "results": {
-                    "unchanged": 18
+                    "unchanged": 17,
+                    "updated": 1
                 }
             }
         ]
@@ -3136,7 +3137,7 @@
                 "url": "https://www.facebook.com/122108275887537045/posts/122117609769537045"
             },
             "notify": true,
-            "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=F2cPpdZJICAQ7kNvwE0IDfW&_nc_oc=AdrsIyONQAp3ZUWB6a52o3e7HT7e1ghL23rdhMsxwex_e1UnpF3e9UNP_ty0w6h1Ppo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AKIiGfEEAAAA&_nc_gid=k5vocsnZZONvHjI9Cw81-w&_nc_tpa=Q5bMBQKZ16CHYb9wRBJDTBlZsqnWMfN2uvz3o6uIecIK3TRD6LH_9CmOlVN1FFRR3xNMI24GUc2bDh23ig&oh=00_AQW7v40aBMfjBBx8p-sy10nMTqFZIJUQBoGUiSI4GCAFqA&oe=6B34A51E",
+            "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939719822_1712500890890331_2553903490036776493_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGDYzMLutChKBQCwK5McwBE7rOXrei6IRbus5et6LohFq6UlPHKLYz9cu2sifZ6aRijSJ1OV92ITpKuCbwjWt-M&_nc_ohc=F2cPpdZJICAQ7kNvwE0IDfW&_nc_oc=AdrsIyONQAp3ZUWB6a52o3e7HT7e1ghL23rdhMsxwex_e1UnpF3e9UNP_ty0w6h1Ppo&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AKIiGfEEAAAA&_nc_gid=AiBEhGmbdBNszvJt6tV9Bg&_nc_tpa=Q5bMBQKFwvsGE8j1bge50peMCOCjSzL_NIzb5ytA1MQ1OriPk3PctCxmN_I3NA5qe_-m5o06YDSDlX6wZw&oh=00_AQVU74RWkxgt1GUPxGqXSzQPdAFoyywPz1GlOzNql3ERMA&oe=6B34A51E",
             "time": "2026-12-01T16:56:22+08:00",
             "via": "facebook"
         },
