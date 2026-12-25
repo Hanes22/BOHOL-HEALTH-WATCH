@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 230,
+    "max_seq": 231,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,27 @@
         }
     },
     "items": [
+        {
+            "seq": 231,
+            "id": "bohol-residents-left-without-christmas-lechon-in-alleged-foo-bebe34ca",
+            "title": "Bohol residents left without Christmas lechon in alleged food paluwagan scam",
+            "date": "2026-12-25",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Danao",
+                "Panglao"
+            ],
+            "summary": "Several residents were left without their expected Christmas feast after allegedly falling victim to a food paluwagan scheme in Barangay Danao, Panglao town, on Christmas Eve.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/25/bohol-residents-left-without-christmas-lechon-in-alleged-food-paluwagan-scam/"
+            },
+            "notify": true
+        },
         {
             "seq": 230,
             "id": "bohol-man-returns-to-honor-late-governor-who-helped-save-his-b68e95d6",
@@ -3920,26 +3941,6 @@
             },
             "notify": true,
             "time": "2026-11-11T14:56:33+08:00",
-            "via": "facebook"
-        },
-        {
-            "seq": 21,
-            "id": "test-3-75f4862c",
-            "title": "test 3",
-            "date": "2026-11-11",
-            "category": "other",
-            "trust": "news",
-            "alert": null,
-            "scope": "national",
-            "municipalities": [],
-            "summary": "test 3",
-            "facts": [],
-            "source": {
-                "name": "BOHOL news",
-                "url": "https://www.facebook.com/122108275887537045/posts/122108300439537045"
-            },
-            "notify": false,
-            "time": "2026-11-11T13:55:56+08:00",
             "via": "facebook"
         }
     ]
