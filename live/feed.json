@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 232,
+    "max_seq": 233,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 233,
+            "id": "peripatetics-discourse-b96c8668",
+            "title": "Peripatetics’ Discourse",
+            "date": "2026-12-27",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "NIETZSCHE’S PHILOSOPHY IN THE CONTEXT OF MORALITY (PHILIPPINE SETTING) (Erico Joseph T. Cañete) Back in our philosophy years, one of... The post Peripatetics’ Discourse appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/peripatetics-discourse-57/"
+            },
+            "notify": true
+        },
         {
             "seq": 232,
             "id": "medical-insider-dr-florence-cepedoza-md-1d26e40f",
@@ -3920,26 +3938,6 @@
             },
             "notify": true,
             "alertNote": "No update for 14 days."
-        },
-        {
-            "seq": 22,
-            "id": "town-news-lila-595aa43f",
-            "title": "TOWN NEWS-LILA",
-            "date": "2026-11-15",
-            "category": "government",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Lila"
-            ],
-            "summary": "Barangay Cayupo placed Top 5 in Central Visayas for 100% immunization coverage in MR-SIA 2026, while LGU Lila placed Top... The post TOWN NEWS-LILA appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/15/town-news-lila-180/"
-            },
-            "notify": true
         }
     ]
 }
