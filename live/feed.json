@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 235,
+    "max_seq": 236,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 236,
+            "id": "local-news-dabf925f",
+            "title": "LOCAL NEWS",
+            "date": "2026-12-27",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Bohol bishops urge acceptance of impeachment verdict Bishops whose roots are from Bohol have called on Filipinos to respect the... The post LOCAL NEWS appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/local-news-117/"
+            },
+            "notify": true
+        },
         {
             "seq": 235,
             "id": "the-bohol-tribune-marks-its-12th-anniversary-and-reaffirms-c-82ac0ef8",
@@ -3916,26 +3934,6 @@
             },
             "notify": true,
             "tone": "good"
-        },
-        {
-            "seq": 24,
-            "id": "town-news-cortes-d97ca3fb",
-            "title": "TOWN NEWS-CORTES",
-            "date": "2026-11-22",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Cortes"
-            ],
-            "summary": "On Nov. 10, 2026, the Municipal Health Office of Cortes, under Cortes Mayor Rodrigo Dennis Uy (inset, upper left corner),... The post TOWN NEWS-CORTES appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/22/town-news-cortes-43/"
-            },
-            "notify": true
         }
     ]
 }
