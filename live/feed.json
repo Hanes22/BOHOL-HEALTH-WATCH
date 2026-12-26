@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 234,
+    "max_seq": 235,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 235,
+            "id": "the-bohol-tribune-marks-its-12th-anniversary-and-reaffirms-c-82ac0ef8",
+            "title": "The Bohol Tribune marks its 12th anniversary and reaffirms commitment to community journalism",
+            "date": "2026-12-27",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The Bohol Tribune celebrates its 12th anniversary this month, December 2026, marking more than a decade of news coverage in... The post The Bohol Tribune marks its 12th anniversary and reaffirms commitment to community journalism appeared…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/the-bohol-tribune-marks-its-12th-anniversary-and-reaffirms-commitment-to-community-journalism/"
+            },
+            "notify": true
+        },
         {
             "seq": 234,
             "id": "business-feature-0b7bb271",
@@ -3918,25 +3936,6 @@
                 "url": "https://theboholtribune.com/2026/11/22/town-news-cortes-43/"
             },
             "notify": true
-        },
-        {
-            "seq": 76,
-            "id": "bohol-under-calamity-state-due-to-el-ni-o-1246a057",
-            "title": "Bohol under calamity state due to El Niño",
-            "date": "2026-11-19",
-            "category": "weather",
-            "trust": "news",
-            "alert": "ended",
-            "scope": "province",
-            "municipalities": [],
-            "summary": "TAGBILARAN CITY, Bohol, Philippines — Bohol province has been placed under a state of calamity after extensive damage to agriculture amounting to over P360 million caused by the El Niño phenomenon. The Sangguniang Panlalawigan, led by Vice…",
-            "facts": [],
-            "source": {
-                "name": "Philippine Daily Inquirer",
-                "url": "https://newsinfo.inquirer.net/2343542/bohol-under-calamity-state-due-to-el-nino"
-            },
-            "notify": true,
-            "alertNote": "No update for 14 days."
         }
     ]
 }
