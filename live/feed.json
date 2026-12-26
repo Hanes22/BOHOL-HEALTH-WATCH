@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 231,
+    "max_seq": 232,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 232,
+            "id": "medical-insider-dr-florence-cepedoza-md-1d26e40f",
+            "title": "Medical Insider – Dr. Florence Cepedoza MD.",
+            "date": "2026-12-27",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "A New Year of Possibility: Hope, Joy, and the Courage to Keep Going December is... The post Medical Insider – Dr. Florence Cepedoza MD. appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/medical-insider-dr-florence-cepedoza-md-18/"
+            },
+            "notify": true
+        },
         {
             "seq": 231,
             "id": "bohol-residents-left-without-christmas-lechon-in-alleged-foo-bebe34ca",
@@ -3922,26 +3940,6 @@
                 "url": "https://theboholtribune.com/2026/11/15/town-news-lila-180/"
             },
             "notify": true
-        },
-        {
-            "seq": 33,
-            "id": "check-4-82b99b6a",
-            "title": "check 4",
-            "date": "2026-11-11",
-            "category": "other",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "check 4",
-            "facts": [],
-            "source": {
-                "name": "BOHOL news",
-                "url": "https://www.facebook.com/122108275887537045/posts/122108341515537045"
-            },
-            "notify": true,
-            "time": "2026-11-11T14:56:33+08:00",
-            "via": "facebook"
         }
     ]
 }
