@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 233,
+    "max_seq": 234,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 234,
+            "id": "business-feature-0b7bb271",
+            "title": "BUSINESS FEATURE",
+            "date": "2026-12-27",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post BUSINESS FEATURE appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/business-feature-59/"
+            },
+            "notify": true
+        },
         {
             "seq": 233,
             "id": "peripatetics-discourse-b96c8668",
@@ -3916,25 +3934,6 @@
             "source": {
                 "name": "Philippine Daily Inquirer",
                 "url": "https://newsinfo.inquirer.net/2343542/bohol-under-calamity-state-due-to-el-nino"
-            },
-            "notify": true,
-            "alertNote": "No update for 14 days."
-        },
-        {
-            "seq": 23,
-            "id": "dengue-cases-surge-in-eastern-visayas-bohol-fba6e4e1",
-            "title": "Dengue cases surge in Eastern Visayas, Bohol",
-            "date": "2026-11-19",
-            "category": "health",
-            "trust": "news",
-            "alert": "ended",
-            "scope": "province",
-            "municipalities": [],
-            "summary": "TACLOBAN CITY, LEYTE, Philippines — The Department of Health (DOH) in Eastern Visayas is calling for intensified community-wide efforts to eliminate mosquito breeding sites as dengue infections in the region more than doubled compared with…",
-            "facts": [],
-            "source": {
-                "name": "Philippine Daily Inquirer",
-                "url": "https://newsinfo.inquirer.net/2343540/dengue-cases-surge-in-eastern-visayas-bohol"
             },
             "notify": true,
             "alertNote": "No update for 14 days."
