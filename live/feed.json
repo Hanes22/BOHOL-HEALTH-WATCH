@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 238,
+    "max_seq": 242,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,82 @@
         }
     },
     "items": [
+        {
+            "seq": 242,
+            "id": "catigbian-targets-unlicensed-drivers-stray-pets-to-improve-r-e7a84f64",
+            "title": "Catigbian targets unlicensed drivers, stray pets to improve road safety",
+            "date": "2026-12-27",
+            "category": "government",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Catigbian"
+            ],
+            "summary": "Catigbian Mayor Benjie Oliva said the town is cracking down on unlawful drivers and looking for ways to make its... The post Catigbian targets unlicensed drivers, stray pets to improve road safety appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/catigbian-targets-unlicensed-drivers-stray-pets-to-improve-road-safety/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 241,
+            "id": "amper-urges-focus-on-bohol-tourism-as-airfares-remain-too-ex-129d8b56",
+            "title": "Amper urges focus on Bohol tourism as airfares remain too expensive",
+            "date": "2026-12-27",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Anda"
+            ],
+            "summary": "Former Anda Mayor Metodio “Dodong” Amper said in a radio interview that political leaders should focus on issues hindering Bohol’s... The post Amper urges focus on Bohol tourism as airfares remain too expensive appeared first on Bohol…",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/amper-urges-focus-on-bohol-tourism-as-airfares-remain-too-expensive/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 240,
+            "id": "balili-urges-young-people-to-dream-big-stay-grounded-035c6531",
+            "title": "Balili urges young people to dream big, stay grounded",
+            "date": "2026-12-27",
+            "category": "business",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Businessman Angelo Balili says he continues to dream big but keeps his feet firmly on the ground, an approach he... The post Balili urges young people to dream big, stay grounded appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/balili-urges-young-people-to-dream-big-stay-grounded/"
+            },
+            "notify": true
+        },
+        {
+            "seq": 239,
+            "id": "guv-denies-ordering-probe-into-alleged-ace-hospital-deaths-4d70b872",
+            "title": "Guv denies ordering probe into alleged ACE hospital deaths ",
+            "date": "2026-12-27",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "BY DAVE SUAN ALBARADO Bohol Gov. Aris Aumentado has denied a claim that he would order an investigation into ACE... The post Guv denies ordering probe into alleged ACE hospital deaths appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/guv-denies-ordering-probe-into-alleged-ace-hospital-deaths/"
+            },
+            "notify": true
+        },
         {
             "seq": 238,
             "id": "paluwagan-scams-leave-residents-without-lechon-millions-of-p-e25055cb",
@@ -3860,79 +3936,6 @@
                 "url": "https://boholislandnews.com/2026/11/25/ched-ai-must-enhance-not-replace-learning-in-universities/"
             },
             "notify": true
-        },
-        {
-            "seq": 57,
-            "id": "visayas-power-grid-remains-vulnerable-despite-return-of-338--9faed64f",
-            "title": "Visayas power grid remains vulnerable despite return of 338-MW Cebu plant capacity",
-            "date": "2026-11-24",
-            "category": "politics",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "The return of major power-generating units has improved electricity supply in the Visayas, but recurring grid alerts have highlighted the region’s limited reserves and continued dependence on imported power, particularly as demand in Cebu…",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/24/visayas-power-grid-remains-vulnerable-despite-return-of-338-mw-cebu-plant-capacity/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 56,
-            "id": "oceanjet-326-passengers-safely-evacuated-after-engine-room-f-20cc7aac",
-            "title": "OceanJet: 326 passengers safely evacuated after engine room fire off Cebu",
-            "date": "2026-11-24",
-            "category": "weather",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "All 326 passengers aboard an OceanJet fast craft were safely evacuated after a fire broke out in its engine room while sailing from Cebu to Ormoc on Nov. 22, 2026, OceanJet Management said.",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/24/oceanjet-326-passengers-safely-evacuated-after-engine-room-fire-off-cebu/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 28,
-            "id": "doh-undersecretary-domingo-visits-philippine-red-cross-bohol-56263c13",
-            "title": "DOH Undersecretary Domingo Visits Philippine Red Cross Bohol, Strengthens Dialogue on Blood Services and Healthcare Collaboration",
-            "date": "2026-11-22",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "The Philippine Red Cross (PRC) – Bohol welcomed Department of Health (DOH) Undersecretary Dr. Albert Francis E. Domingo, MD, MSc,... The post DOH Undersecretary Domingo Visits Philippine Red Cross Bohol, Strengthens Dialogue on Blood…",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/22/doh-undersecretary-domingo-visits-philippine-red-cross-bohol-strengthens-dialogue-on-blood-services-and-healthcare-collaboration/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 27,
-            "id": "medical-insider-dr-ria-p-maslog-ac5387fb",
-            "title": "Medical Insider – Dr. Ria P. Maslog",
-            "date": "2026-11-22",
-            "category": "health",
-            "trust": "news",
-            "alert": "ended",
-            "scope": "province",
-            "municipalities": [],
-            "summary": "Clinic Visits There are lots of clinic visits this time because of the rise in the cases of respiratory infections,... The post Medical Insider – Dr. Ria P. Maslog appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/22/medical-insider-dr-ria-p-maslog-329/"
-            },
-            "notify": true,
-            "alertNote": "No update for 14 days."
         }
     ]
 }
