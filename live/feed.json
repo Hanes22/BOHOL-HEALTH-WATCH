@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 236,
+    "max_seq": 237,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 237,
+            "id": "tagbilaran-honors-deped-city-hall-workers-668dd491",
+            "title": "Tagbilaran honors DepEd, City Hall workers",
+            "date": "2026-12-27",
+            "category": "education",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Tagbilaran City"
+            ],
+            "summary": "BY GLORIA LEODIVICA INES ARANETA The City Government of Tagbilaran held separate appreciation activities for its public servants in 2026.... The post Tagbilaran honors DepEd, City Hall workers appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/27/tagbilaran-honors-deped-city-hall-workers/"
+            },
+            "notify": true
+        },
         {
             "seq": 236,
             "id": "local-news-dabf925f",
@@ -3913,27 +3933,6 @@
                 "url": "https://theboholtribune.com/2026/11/22/medical-insider-dr-bryan-cepedoza-213/"
             },
             "notify": true
-        },
-        {
-            "seq": 25,
-            "id": "city-news-04e824f7",
-            "title": "CITY NEWS",
-            "date": "2026-11-22",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Tagbilaran City"
-            ],
-            "summary": "TCPCF wins national award for TB notification The Tagbilaran City Primary Care Facility (TCPCF) was recognized for its tuberculosis control... The post CITY NEWS appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/22/city-news-291/"
-            },
-            "notify": true,
-            "tone": "good"
         }
     ]
 }
