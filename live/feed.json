@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 242,
+    "max_seq": 243,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 243,
+            "id": "gov-aris-whale-shark-watching-cannot-resume-without-complian-959eabd0",
+            "title": "Gov Aris: Whale shark watching cannot resume without compliance certificate",
+            "date": "2026-12-27",
+            "category": "environment",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "By I. Inojales | 06:01 PM December 27, 2026 TAGBILARAN CITY — Whale shark watching activities in Bohol remain unauthorized pending the completion and verification […]",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/27/gov-aris-whale-shark-watching-cannot-resume-without-compliance-certificate/"
+            },
+            "notify": true
+        },
         {
             "seq": 242,
             "id": "catigbian-targets-unlicensed-drivers-stray-pets-to-improve-r-e7a84f64",
@@ -3916,24 +3934,6 @@
             "source": {
                 "name": "Bohol Island News",
                 "url": "https://boholislandnews.com/2026/11/25/ombudsman-upholds-graft-charges-dismissal-of-ex-bohol-mayor-5-officials-over-christmas-tree-project/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 53,
-            "id": "ched-ai-must-enhance-not-replace-learning-in-universities-bb340a19",
-            "title": "CHED: AI must enhance, not replace, learning in universities",
-            "date": "2026-11-25",
-            "category": "education",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "The Commission on Higher Education (CHED) is pushing for stronger teaching methods and policies to ensure that artificial intelligence (AI) enhances university instruction without replacing students’ ability to learn, think critically and…",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/25/ched-ai-must-enhance-not-replace-learning-in-universities/"
             },
             "notify": true
         }
