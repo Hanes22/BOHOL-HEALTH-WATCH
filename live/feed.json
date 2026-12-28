@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 244,
+    "max_seq": 245,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,26 @@
         }
     },
     "items": [
+        {
+            "seq": 245,
+            "id": "catigbian-mayor-threatens-arrest-of-sk-chairman-over-alleged-1540df3c",
+            "title": "Catigbian mayor threatens arrest of SK chairman over alleged shabu trade; demands police clearance from LGU workers",
+            "date": "2026-12-28",
+            "category": "crime",
+            "trust": "news",
+            "alert": null,
+            "scope": "municipal",
+            "municipalities": [
+                "Catigbian"
+            ],
+            "summary": "Mayor Benjie Oliva has issued a stern warning to an unnamed Sangguniang Kabataan (SK) chairman allegedly involved in selling shabu, telling the youth official to stop his illegal activities or face arrest.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/28/catigbian-mayor-threatens-arrest-of-sk-chairman-over-alleged-shabu-trade-demands-police-clearance-from-lgu-workers/"
+            },
+            "notify": true
+        },
         {
             "seq": 244,
             "id": "official-public-statement-2c8b4bfb",
@@ -3914,24 +3934,6 @@
             "source": {
                 "name": "Bohol Island News",
                 "url": "https://boholislandnews.com/2026/11/26/%e2%82%b13-72-million-worth-of-shabu-seized-in-ubay-buy-bust-2-arrested/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 55,
-            "id": "asean-launches-expanded-digital-platform-for-research-collab-ba60e98f",
-            "title": "ASEAN launches expanded digital platform for research collaboration, academic mobility",
-            "date": "2026-11-25",
-            "category": "education",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "The Philippines is pushing for stronger research collaboration and academic exchanges across Southeast Asia through a new regional digital platform that will connect universities, researchers, governments and industry partners.",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/25/asean-launches-expanded-digital-platform-for-research-collaboration-academic-mobility/"
             },
             "notify": true
         }
