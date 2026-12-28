@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 243,
+    "max_seq": 244,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 244,
+            "id": "official-public-statement-2c8b4bfb",
+            "title": "OFFICIAL PUBLIC STATEMENT",
+            "date": "2026-12-28",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "The post OFFICIAL PUBLIC STATEMENT appeared first on Bohol Tribune.",
+            "facts": [],
+            "source": {
+                "name": "The Bohol Tribune",
+                "url": "https://theboholtribune.com/2026/12/28/official-public-statement/"
+            },
+            "notify": true
+        },
         {
             "seq": 243,
             "id": "gov-aris-whale-shark-watching-cannot-resume-without-complian-959eabd0",
@@ -3914,26 +3932,6 @@
             "source": {
                 "name": "Bohol Island News",
                 "url": "https://boholislandnews.com/2026/11/25/asean-launches-expanded-digital-platform-for-research-collaboration-academic-mobility/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 54,
-            "id": "ombudsman-upholds-graft-charges-dismissal-of-ex-bohol-mayor--da44b9a4",
-            "title": "Ombudsman upholds graft charges, dismissal of ex-Bohol mayor, 5 officials over Christmas tree project",
-            "date": "2026-11-25",
-            "category": "crime",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Guindulman"
-            ],
-            "summary": "The Office of the Ombudsman has upheld its decision to file graft charges against former Guindulman, Bohol Mayor Albino M. Balo, five other municipal officials and a private contractor over alleged irregularities involving the conversion…",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/25/ombudsman-upholds-graft-charges-dismissal-of-ex-bohol-mayor-5-officials-over-christmas-tree-project/"
             },
             "notify": true
         }
