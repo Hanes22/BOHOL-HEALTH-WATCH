@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 245,
+    "max_seq": 246,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 246,
+            "id": "advocates-call-for-iwas-paputoxic-for-safe-pets-healthy-peop-34ede9c2",
+            "title": "Advocates call for ‘Iwas Paputoxic’ for safe pets, healthy people, clean air",
+            "date": "2026-12-29",
+            "category": "health",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "As the nation prepares to welcome 2027, animal welfare and environmental advocates joined forces to urge families and communities to skip firecrackers and fireworks to protect cats and dogs from noise trauma and save human health and the…",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2026/12/29/advocates-call-for-iwas-paputoxic-for-safe-pets-healthy-people-clean-air/"
+            },
+            "notify": true
+        },
         {
             "seq": 245,
             "id": "catigbian-mayor-threatens-arrest-of-sk-chairman-over-alleged-1540df3c",
@@ -3914,26 +3932,6 @@
             "source": {
                 "name": "Bohol Island News",
                 "url": "https://boholislandnews.com/2026/11/26/asemme10-concludes-in-panglao-highlights-stronger-asia-europe-education-cooperation/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 50,
-            "id": "3-72-million-worth-of-shabu-seized-in-ubay-buy-bust-2-arrest-c53ef7f6",
-            "title": "₱3.72 million worth of shabu seized in Ubay buy-bust; 2 arrested",
-            "date": "2026-11-26",
-            "category": "crime",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Ubay"
-            ],
-            "summary": "Police arrested two men and seized an estimated 547.48 grams of suspected shabu worth ₱3.72 million in a buy-bust operation in Barangay Tapon, Ubay, Bohol, on Tuesday night, Nov. 25.",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/26/%e2%82%b13-72-million-worth-of-shabu-seized-in-ubay-buy-bust-2-arrested/"
             },
             "notify": true
         }
