@@ -3563,7 +3563,7 @@
             "date": "2026-12-01",
             "category": "health",
             "trust": "news",
-            "alert": "watch",
+            "alert": "ended",
             "scope": "municipal",
             "municipalities": [
                 "Clarin",
@@ -3580,7 +3580,7 @@
             "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782627_122117534181537045_4452542018320831969_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFrAqc57LYqV1yMeRTGyC7u-IE6S3mG7Dn4gTpLeYbsOTmYf4XQn2p1MaeFr_4Mcl2zxnrwc67b69hWc_W90ekl&_nc_ohc=5uXy9aBJPUYQ7kNvwEssYuv&_nc_oc=Adr3wjkmpoR2Zw1TT_vAOwky5aRpY0aeXaky7mS7Wdd2SmsKVwb9yjv9x9-fygtxjMM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ewc7PUk8k8raK8_8kffOfg&_nc_tpa=Q5bMBQJ7ejvb2SWZVXQAXRsSNYEwLEIvqk0-_fKBrsLrI8JCaEhtGaJuaNWii80bWvBpBw8wU9FewVRgww&oh=00_AQbtY9_LBXPDa46XgyQol7ML5B8tUAxcZZEqT0uZV6eftQ&oe=6B3AE35E",
             "time": "2026-12-01T10:40:53+08:00",
             "via": "facebook",
-            "alertNote": "From a news report. Officials have not confirmed this here."
+            "alertNote": "No update for 30 days."
         },
         {
             "seq": 37,
@@ -3589,7 +3589,7 @@
             "date": "2026-12-01",
             "category": "health",
             "trust": "news",
-            "alert": "watch",
+            "alert": "ended",
             "scope": "municipal",
             "municipalities": [
                 "Clarin",
@@ -3606,7 +3606,7 @@
             "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935720746_122117533269537045_5096678300557888331_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYlpvmo-eeZGKkgWRGhqvTuKK5tNaXHmC4orm01pceYJIzD0jwu0H0YSrREIXfAvzDxFwJI_gEvIDAejIjXLb2&_nc_ohc=kEGcMgpT6ekQ7kNvwGO3txD&_nc_oc=AdqJmXwf2XLGpuUjfe4_-Gm5VZyhZ2YwFsjk_CqyDhOY2Ar7YQ_9q0IJzUMrxsmkh7U&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ewc7PUk8k8raK8_8kffOfg&_nc_tpa=Q5bMBQJ3vLd8RoHwMOEKpHhTr0fdP1SgdICbIYdxzIVyk0a3DMh6PIdosd7Tmid99qqqED-L4yaMOie1dQ&oh=00_AQbHk0Zug6MOTVI4DgWkAyVRCpaHwlIj9oBA81lmrhLOkQ&oe=6B3AE286",
             "time": "2026-12-01T10:35:59+08:00",
             "via": "facebook",
-            "alertNote": "From a news report. Officials have not confirmed this here."
+            "alertNote": "No update for 30 days."
         },
         {
             "seq": 36,
