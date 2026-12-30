@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 247,
+    "max_seq": 248,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 248,
+            "id": "cebu-and-bohol-families-turn-small-savings-into-livelihood-o-bb4c8987",
+            "title": "Cebu and Bohol families turn small savings into livelihood opportunities",
+            "date": "2026-12-30",
+            "category": "other",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "Cebu and Bohol families turn small savings into livelihood opportunities",
+            "facts": [],
+            "source": {
+                "name": "SunStar",
+                "url": "https://www.sunstar.com.ph/cebu/cebu-and-bohol-families-turn-small-savings-into-livelihood-opportunities"
+            },
+            "notify": true
+        },
         {
             "seq": 247,
             "id": "dmw-7-mibansay-sa-peso-managers-sa-bohol-batok-sa-illegal-re-f30030c7",
@@ -3910,26 +3928,6 @@
             "source": {
                 "name": "The Bohol Tribune",
                 "url": "https://theboholtribune.com/2026/11/29/peoples-tribune-8/"
-            },
-            "notify": true
-        },
-        {
-            "seq": 52,
-            "id": "two-butchered-green-sea-turtles-found-in-bohol-town-f13b9ddd",
-            "title": "Two butchered green sea turtles found in Bohol town",
-            "date": "2026-11-26",
-            "category": "crime",
-            "trust": "news",
-            "alert": null,
-            "scope": "municipal",
-            "municipalities": [
-                "Lila"
-            ],
-            "summary": "Authorities are investigating the discovery of two butchered green sea turtles in Barangay Tiguis, Lila, with police identifying a person of interest in connection with the incident.",
-            "facts": [],
-            "source": {
-                "name": "Bohol Island News",
-                "url": "https://boholislandnews.com/2026/11/26/two-butchered-green-sea-turtles-found-in-bohol-town/"
             },
             "notify": true
         }
