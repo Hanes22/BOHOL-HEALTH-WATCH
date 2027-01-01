@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 248,
+    "max_seq": 249,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -58,6 +58,24 @@
         }
     },
     "items": [
+        {
+            "seq": 249,
+            "id": "jin-air-resumes-seoul-panglao-flights-on-new-year-s-day-e576cd47",
+            "title": "Jin Air resumes Seoul-Panglao flights on New Year’s Day",
+            "date": "2027-01-02",
+            "category": "tourism",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "South Korean airline Jin Air has returned to Bohol-Panglao International Airport (TAG), restoring its air connection between Seoul, South Korea, and the island province at the start of 2027.",
+            "facts": [],
+            "source": {
+                "name": "Bohol Island News",
+                "url": "https://boholislandnews.com/2027/01/01/jin-air-resumes-seoul-panglao-flights-on-new-years-day/"
+            },
+            "notify": true
+        },
         {
             "seq": 248,
             "id": "cebu-and-bohol-families-turn-small-savings-into-livelihood-o-bb4c8987",
@@ -3912,24 +3930,6 @@
             },
             "notify": true,
             "alertNote": "No update for 14 days."
-        },
-        {
-            "seq": 29,
-            "id": "people-s-tribune-3cd93917",
-            "title": "PEOPLE’S TRIBUNE ",
-            "date": "2026-11-29",
-            "category": "health",
-            "trust": "news",
-            "alert": null,
-            "scope": "province",
-            "municipalities": [],
-            "summary": "Why Is the Dengue Death Rate So High? By Atty. Arthur C. Yap Secretary of Agriculture (2004–2005, 2006–2010) · Member,... The post PEOPLE’S TRIBUNE appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/29/peoples-tribune-8/"
-            },
-            "notify": true
         }
     ]
 }
