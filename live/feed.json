@@ -12,7 +12,7 @@
             }
         ]
     },
-    "max_seq": 249,
+    "max_seq": 250,
     "metrics": {
         "dengue": {
             "cases": 1883,
@@ -91,6 +91,24 @@
             "source": {
                 "name": "SunStar",
                 "url": "https://www.sunstar.com.ph/cebu/cebu-and-bohol-families-turn-small-savings-into-livelihood-opportunities"
+            },
+            "notify": true
+        },
+        {
+            "seq": 250,
+            "id": "no-clearance-yet-for-whale-shark-watching-in-bohol-b45f1545",
+            "title": "No clearance yet for whale shark watching in Bohol",
+            "date": "2026-12-29",
+            "category": "politics",
+            "trust": "news",
+            "alert": null,
+            "scope": "province",
+            "municipalities": [],
+            "summary": "TAGBILARAN CITY—Bohol Gov. Erico Aristotle Aumentado asserted that no whale shark watching operation has been authorized to resume without first securing the required certificate of compliance (COC). In a statement on Sunday, Aumentado…",
+            "facts": [],
+            "source": {
+                "name": "Philippine Daily Inquirer",
+                "url": "https://newsinfo.inquirer.net/2364836/no-clearance-yet-for-whale-shark-watching-in-bohol"
             },
             "notify": true
         },
@@ -3911,25 +3929,6 @@
                 "url": "https://boholislandnews.com/2026/11/29/bohol-bishops-urge-voters-to-reject-political-dynasties-uphold-public-trust/"
             },
             "notify": true
-        },
-        {
-            "seq": 30,
-            "id": "boholanos-voice-alarm-over-dengue-response-61e08e0a",
-            "title": "Boholanos voice alarm over dengue response",
-            "date": "2026-11-29",
-            "category": "health",
-            "trust": "news",
-            "alert": "ended",
-            "scope": "province",
-            "municipalities": [],
-            "summary": "BY DAVE SUAN ALBARADO Concerns are being raised over the Bohol provincial government’s handling of a dengue outbreak that has... The post Boholanos voice alarm over dengue response appeared first on Bohol Tribune.",
-            "facts": [],
-            "source": {
-                "name": "The Bohol Tribune",
-                "url": "https://theboholtribune.com/2026/11/29/boholanos-voice-alarm-over-dengue-response/"
-            },
-            "notify": true,
-            "alertNote": "No update for 14 days."
         }
     ]
 }
